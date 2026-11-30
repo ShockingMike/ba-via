@@ -11,7 +11,7 @@
 - Bản đầu đã thiết kế: **38/79** · đã code xong: **0/79**.
 - Theo trạng thái (mọi bản): Chưa làm 58 · Đang thiết kế 0 · Đã thiết kế 38 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **0/19** · quyết định đã chốt: **6/17**.
-- Cập nhật lúc: 2026-11-30 03:53.
+- Cập nhật lúc: 2026-11-30 03:55.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -58,11 +58,11 @@
 | 1.4e | Kỷ lục mới tại chỗ (thông báo nổi) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.4e.jpg) · [bấm thử](prototypes/1.4e.html) |
 | 1.4f | App tự chỉnh giữa buổi (thông báo) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.4f.jpg) · [bấm thử](prototypes/1.4f.html) |
 | 1.4g | Dừng buổi giữa chừng (xác nhận) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.4g.jpg) · [bấm thử](prototypes/1.4g.html) |
-| 1.5 | Buổi này thế nào? | Bản đầu | Đã thiết kế | Chờ duyệt · [ảnh](shots/1.5.jpg) · [bấm thử](prototypes/1.5.html) |
-| 1.6 | Xong buổi | Bản đầu | Đã thiết kế | Chờ duyệt · [ảnh](shots/1.6.jpg) · [bấm thử](prototypes/1.6.html) |
-| 1.6a | Nhận món: thanh đầy | Bản đầu | Đã thiết kế | Chờ duyệt · món "cả hội cùng nhận" để tới 2.3a · [ảnh](shots/1.6a.jpg) · [bấm thử](prototypes/1.6a.html) |
-| 1.6b | Chọn món kế tiếp (1 trong 3) | Bản đầu | Đã thiết kế | Chờ duyệt · [ảnh](shots/1.6b.jpg) · [bấm thử](prototypes/1.6b.html) |
-| 1.6c | Chạm mốc | Bản đầu | Đã thiết kế | Chờ duyệt · [ảnh](shots/1.6c.jpg) · [bấm thử](prototypes/1.6c.html) |
+| 1.5 | Buổi này thế nào? | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/1.5.jpg) · [bấm thử](prototypes/1.5.html) |
+| 1.6 | Xong buổi | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.6.jpg) · [bấm thử](prototypes/1.6.html) |
+| 1.6a | Nhận món: thanh đầy | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · món "cả hội cùng nhận" để tới 2.3a · [ảnh](shots/1.6a.jpg) · [bấm thử](prototypes/1.6a.html) |
+| 1.6b | Chọn món kế tiếp (1 trong 3) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.6b.jpg) · [bấm thử](prototypes/1.6b.html) |
+| 1.6c | Chạm mốc | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.6c.jpg) · [bấm thử](prototypes/1.6c.html) |
 | 1.7 | Buổi đi bộ | Bản đầu | Chưa làm |  |
 
 ### Nhánh 2: Nhóm (tổ)
@@ -233,3 +233,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-11-30: làm tiếp và thiết kế xong 1.5, 1.6 (làm lại từ v2), 1.6a, 1.6b, 1.6c. Hình mới đều là bản nháp chờ duyệt: dáng lau mồ hôi của cả ba, Găng ăn mừng nắm mào, 8 huy hiệu nỉ, mảnh nỉ, ảnh món đứng riêng, bản màu (đổi màu bằng xử lý ảnh). Chờ Fable chấm và người dùng duyệt.
 - 2026-11-30: vòng 2 sửa 1.5–1.6c theo lượt chấm mù (1.5: 7,5 · 1.6: 7 · 1.6a: 8 · 1.6b: 6,5 · 1.6c: 6,5): biểu tượng chuỗi tuần đổi thành ngọn lửa nỉ, khung tiêu đề và nhân vật cố định, ảnh món cắt đúng phần dễ đọc, kính bơi to hơn và viền mực, ba bạn đồng hành chồng nhau ở mọi mốc chuỗi tuần, 1.6a có nhịp ghép 3 khung, 1.6b có hộp đồ bỏ quên. Chụp đủ mọi trạng thái. Sửa dòng 147 checklist (dừng giữa chừng không có mảnh) và chữ "Gửi vào hội" trong 08-screen-plan. Chờ chấm lại.
 - 2026-11-30: vòng 3 hoàn thiện 1.5–1.6c sau lượt chấm lại (1.5: 8,5 · 1.6: 8 · 1.6a: 8,5 · 1.6b: 8 · 1.6c: 8). Số liệu 1.6 khớp 1.1 (giữa tuần 6 tuần liền, Toàn thân B; buổi đủ tuần lên 7), lời khen chỉ dựa trên số đã ghi, thẻ "Bài đã xếp hàng" khi mất mạng, cắt lại ảnh món, cốc trà đá có ống hút (ảnh riêng cho ô chọn), huy hiệu 100 buổi viền vàng, nhãn loại mốc ở 1.6c. Chờ người dùng duyệt.
+- 2026-11-30: người dùng duyệt 1.5, 1.6, 1.6a–c (Fable 8–8,5 sau 3 vòng).
