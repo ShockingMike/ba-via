@@ -183,3 +183,4 @@ Tổng hợp từ các lượt so mù màn 0.1–0.7 và bản v2. Người dự
 - **Dòng thông tin trong tấm trượt không dùng kiểu viên chọn chưa chọn** (viên trắng viền mảnh), để không trông như bấm được.
 - **Nhãn chỉ hiện khi khác thường:** "Sức bình thường" không lặp trên mọi thẻ; chỉ ghi khi mệt, đau, rút gọn.
 - **Mặt nạ mờ khi cuộn không được chạm nội dung lúc chưa cuộn:** lớp mờ phía trên chỉ bật khi danh sách đã cuộn (hoặc bắt đầu phía trên dòng đầu tiên).
+- **Ngày trên ô kỷ lục, chấm kỷ lục trên biểu đồ và câu "N tuần chưa có kỷ lục" lấy từ cùng một danh sách kỷ lục;** build script assert.
