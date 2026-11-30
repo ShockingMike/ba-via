@@ -11,7 +11,7 @@
 - Bản đầu đã thiết kế: **55/79** · đã code xong: **0/79**.
 - Theo trạng thái (mọi bản): Chưa làm 41 · Đang thiết kế 0 · Đã thiết kế 55 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **0/19** · quyết định đã chốt: **11/17**.
-- Cập nhật lúc: 2026-11-30 17:57.
+- Cập nhật lúc: 2026-11-30 18:00.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -99,13 +99,13 @@
 
 | Mã | Màn | Bản | Trạng thái | Ghi chú |
 |---|---|---|---|---|
-| 4.1 | Tiến độ (tổng quan) | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/4.1.jpg) · [bấm thử](prototypes/4.1.html) |
-| 4.2 | Lịch sử buổi tập | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/4.2.jpg) · [bấm thử](prototypes/4.2.html) |
-| 4.3 | Chi tiết một buổi | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/4.3.jpg) · [bấm thử](prototypes/4.3.html) |
-| 4.4 | Chi tiết bài tập | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/4.4.jpg) · [bấm thử](prototypes/4.4.html) |
-| 4.5 | Cân nặng | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/4.5.jpg) · [bấm thử](prototypes/4.5.html) |
+| 4.1 | Tiến độ (tổng quan) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/4.1.jpg) · [bấm thử](prototypes/4.1.html) |
+| 4.2 | Lịch sử buổi tập | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/4.2.jpg) · [bấm thử](prototypes/4.2.html) |
+| 4.3 | Chi tiết một buổi | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/4.3.jpg) · [bấm thử](prototypes/4.3.html) |
+| 4.4 | Chi tiết bài tập | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/4.4.jpg) · [bấm thử](prototypes/4.4.html) |
+| 4.5 | Cân nặng | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/4.5.jpg) · [bấm thử](prototypes/4.5.html) |
 | 4.6 | Tổng kết tuần | v1.1 | Chưa làm |  |
-| 4.7 | Huy hiệu | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/4.7.jpg) · [bấm thử](prototypes/4.7.html) |
+| 4.7 | Huy hiệu | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/4.7.jpg) · [bấm thử](prototypes/4.7.html) |
 | 4.8 | Số set theo nhóm cơ | v1.1 | Chưa làm |  |
 | 4.9 | Thư viện bài tập | v1.1 | Chưa làm |  |
 
@@ -258,3 +258,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-11-30: người dùng duyệt luồng Tủ đồ 3.1, 3.2, 3.3 và chốt theo đề xuất: tên bản màu (tím, xanh lá, hồng…) dùng như bản nháp; 0.14b hội Ba Đình đổi sang người khác hội Cầu Giấy (Hưng lập, Thảo, Nam, Ngọc); D5 Tiến độ nằm trong tab Tôi. Bắt đầu luồng 4 Tiến độ: 4.1, 4.2, 4.3, 4.4, 4.5, 4.7.
 - 2026-12-01 (Opus): thiết kế xong 4.1 (tổng quan: chuỗi tuần, ô phụ cố định không lặp số chính, mốc gần nhất, lịch 4 tuần, lỡ tuần không trách, nghỉ có phép trung tính), 4.2 (lịch sử theo tuần, số đầu danh sách khớp thẻ, chỉ gắn nhãn ngoại lệ: dừng giữa chừng, rút gọn, buổi phụ, đi bộ; tuần lỡ; hoàn tác sau xoá), 4.3 (chi tiết buổi, kỷ lục làm điểm nhấn, sửa set bằng tấm tăng giảm, bỏ thay đổi, xoá mềm báo hậu quả). Fable 7,5/6/6,5 → 8,5/8/8,5 sau 3 vòng. Một nguồn dữ liệu chung cho cả luồng 4. Tạm chọn (chờ người dùng): xoá có Hoàn tác + lấy lại trong 30 ngày; xoá buổi cũ được phép, báo chuỗi ngắn lại, món đã ghép giữ nguyên.
 - 2026-12-01 (Opus): thiết kế xong 4.4 (một biểu đồ tạ nặng nhất mỗi buổi, kỷ lục và chấm kỷ lục cùng một nguồn, Sức nâng 1 lần ước tính, Lần tới theo luật tăng tạ kép, sau báo đau giữ 2 buổi không đau rồi mới thử lại mức tạ cũ, bài không tạ tính giây, đang chững), 4.5 (cân nặng riêng tư, đường trung tính, sửa/xoá lần ghi, gõ số), 4.7 (8 huy hiệu nỉ, 3/8 khớp 4.1, chưa có dùng cách hiện khoá của tủ đồ, mốc gần nhất tính từ dữ liệu). Fable 8 / 8 / 8,5, sau đó sửa nốt. Số kỷ lục ở 4.1 thành 25 do chỉnh tiến trình tạ cho khớp luật. Luồng 4 bản đầu đã thiết kế hết; chờ duyệt.
+- 2026-12-01: người dùng duyệt luồng Tiến độ 4.1–4.5, 4.7 và chốt theo đề xuất: xoá buổi có Hoàn tác và lấy lại trong 30 ngày; được xoá buổi cũ, màn xác nhận nói chuỗi ngắn lại, món đã ghép giữ nguyên, chỉ bớt một mảnh; bài chững từ 3 tuần thì giữ tạ thêm 2 buổi rồi đổi số set/số lần (chờ vợ người dùng rà cùng phần đau); Khăn mặc đồ ở 4.1 để đợt render lại ảnh đại diện. Bắt đầu luồng 5 Tôi.
