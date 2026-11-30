@@ -10,8 +10,8 @@
 - Tổng: **96** màn, trong đó **79** thuộc bản đầu.
 - Bản đầu đã thiết kế: **49/79** · đã code xong: **0/79**.
 - Theo trạng thái (mọi bản): Chưa làm 47 · Đang thiết kế 0 · Đã thiết kế 49 · Đang code 0 · Xong 0.
-- Giai đoạn xong: **0/19** · quyết định đã chốt: **10/17**.
-- Cập nhật lúc: 2026-11-30 15:01.
+- Giai đoạn xong: **0/19** · quyết định đã chốt: **11/17**.
+- Cập nhật lúc: 2026-11-30 16:34.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -88,9 +88,9 @@
 
 | Mã | Màn | Bản | Trạng thái | Ghi chú |
 |---|---|---|---|---|
-| 3.1 | Tủ đồ | Bản đầu | Đã thiết kế | Fable 9/10 · Làm lại từ v2 · [ảnh](shots/3.1.jpg) · [bấm thử](prototypes/3.1.html) |
-| 3.2 | Chi tiết món | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/3.2.jpg) · [bấm thử](prototypes/3.2.html) |
-| 3.3 | Mặc thử | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/3.3.jpg) · [bấm thử](prototypes/3.3.html) |
+| 3.1 | Tủ đồ | Bản đầu | Đã thiết kế | Đã duyệt · Fable 9/10 · Làm lại từ v2 · [ảnh](shots/3.1.jpg) · [bấm thử](prototypes/3.1.html) |
+| 3.2 | Chi tiết món | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/3.2.jpg) · [bấm thử](prototypes/3.2.html) |
+| 3.3 | Mặc thử | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/3.3.jpg) · [bấm thử](prototypes/3.3.html) |
 | 3.3a | Bộ phối sẵn | v1.1 | Chưa làm |  |
 | 3.4 | Bộ sưu tập và các bộ đồ | v1.1 | Chưa làm |  |
 | 3.5 | Đồ theo mùa | Để sau | Chưa làm |  |
@@ -182,7 +182,7 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 | D2 | Vía mặc đồ đến được điện thoại bằng cách nào, và màu vía là bảng cố định hay tự do? | Render sẵn theo lớp + bảng 6 màu cố định mỗi giống. Cần người dùng xác nhận rằng lớp đồ render 3D riêng rồi ghép vẫn đúng yêu cầu "mặc thật, không dán 2D". Thử trong giai đoạn A1 trước khi làm hàng loạt. | Render theo lớp + 6 màu cố định mỗi bạn đồng hành (chốt 2026-11-21) |
 | D3 | Danh mục đồ và các mốc mở đồ theo thế giới Ba Vía là gì? | Viết lại theo đồ bỏ quên, MVP 12 món. Giữ mốc 4/12/26 tuần của tài liệu 06 và sửa chữ trong bản v2. | Đồ bỏ quên, MVP 12 món; giữ luật mảnh, mốc streak 4/12/26 tuần (chốt 2026-11-25) |
 | D4 | Bóng trong gương làm mẫu cho 90 bài bằng cách nào? | Phương án thứ ba, và vía là hình riêng đặt cạnh gương để ảnh gương dùng chung cho mọi giống. | 90 chuỗi, mỗi bài một chuỗi riêng. CHƯA làm: chỉ bắt đầu khi người dùng bảo. Màn 1.4a thiết kế bằng 1 chuỗi mẫu có sẵn (chốt 2026-11-25) |
-| D5 | Tiến độ (lịch sử, biểu đồ, cân nặng) nằm ở đâu? | Trong tab Tôi. Bốn tab đã được duyệt, và tiến độ không phải việc hằng ngày. |  |
+| D5 | Tiến độ (lịch sử, biểu đồ, cân nặng) nằm ở đâu? | Trong tab Tôi. Bốn tab đã được duyệt, và tiến độ không phải việc hằng ngày. | Trong tab Tôi: giữ thanh 4 tab đã duyệt, 4.1 mở từ 5.1 (chốt 2026-11-30, theo đề xuất) |
 | D6 | Có cho đổi giống vía sau khi đã nhận không? | Cho đổi có xác nhận. Tài liệu 06 đã quy định tủ đồ đi theo người. |  |
 | D7 | Chia sẻ hồ sơ phòng tập bằng cách nào sau khi đã bỏ chia sẻ ra ngoài? | Qua tổ trong app. File sao lưu vẫn chứa hồ sơ phòng nên không mất gì. Nếu chọn hướng này, bước vào tổ (0.14) nên chuyển lên trước bước tạo phòng (0.10) để người vào sau lấy được phòng ngay lần đầu. | Không chia sẻ ở bản đầu: ai cũng tự nhập phòng, 2.8 để sau, giữ thứ tự 0.10 → 0.14 (chốt 2026-11-30) |
 | D8 | Một người có được ở nhiều tổ cùng lúc không? | Một tổ ở MVP. Mô hình dữ liệu vẫn để tổ là danh sách để mở rộng sau. |  |
@@ -255,3 +255,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-11-30 (Opus): vòng 4 Tủ đồ (Fable 3.1: 8,5 · 3.2: 7,5 · 3.3: 8): 3.2 thẻ cao cố định, món không có hàng màu có khối Cách có (tiến độ + nghĩa của bậc), chuyện món chỉ gọn 2 dòng khi có hàng màu và có Xem thêm; ảnh chìa khoá cắt sát thẻ số 17, mũ lưỡi trai góc trên; 3.3 thêm khung Bản màu (Băng đô len, hàng màu hiện ngay), chấm nỉ xanh ngọc trên ô, nhãn bắp tay không bị cắt. Băng tay trên Khăn: chờ người dùng chọn chỗ đeo.
 - 2026-11-30 (Opus): người dùng chốt Băng tay "Hội mình" trên Khăn buộc quanh mép mũ trùm (Bình, Găng vẫn ở bắp tay). Sửa mesh trong items_d3.py (chỉ Khăn, theo bề mặt mũ trùm thật), render lại wear_d3/bangtay_khan, 3.2, 3.3 và 2.3a nhịp 2 (bỏ ô phóng to). Ghi vào danh mục 11.
 - 2026-11-30 (Opus): đánh bóng cuối Tủ đồ (Fable 3.1: 9 · 3.2: 8,5 · 3.3: 8,5): 3.2 khối Cách có gọn, món không có hàng màu thì Khăn to hơn, không còn khoảng trống trong thẻ; 3.3 hàng màu luôn có cho món đang chọn (món một màu ghi chỉ một màu, bản chưa có có khoá); nhãn Khăn buộc ở mép mũ; ảnh mũ lưỡi trai thấy lưỡi trai, ảnh băng tay là băng quấn tay.
+- 2026-11-30: người dùng duyệt luồng Tủ đồ 3.1, 3.2, 3.3 và chốt theo đề xuất: tên bản màu (tím, xanh lá, hồng…) dùng như bản nháp; 0.14b hội Ba Đình đổi sang người khác hội Cầu Giấy (Quang lập, Thảo, Nam, Ngọc); D5 Tiến độ nằm trong tab Tôi. Bắt đầu luồng 4 Tiến độ: 4.1, 4.2, 4.3, 4.4, 4.5, 4.7.
