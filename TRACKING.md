@@ -11,7 +11,7 @@
 - Bản đầu đã thiết kế: **49/79** · đã code xong: **0/79**.
 - Theo trạng thái (mọi bản): Chưa làm 47 · Đang thiết kế 0 · Đã thiết kế 49 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **0/19** · quyết định đã chốt: **11/17**.
-- Cập nhật lúc: 2026-11-30 16:34.
+- Cập nhật lúc: 2026-11-30 16:37.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -255,4 +255,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-11-30 (Opus): vòng 4 Tủ đồ (Fable 3.1: 8,5 · 3.2: 7,5 · 3.3: 8): 3.2 thẻ cao cố định, món không có hàng màu có khối Cách có (tiến độ + nghĩa của bậc), chuyện món chỉ gọn 2 dòng khi có hàng màu và có Xem thêm; ảnh chìa khoá cắt sát thẻ số 17, mũ lưỡi trai góc trên; 3.3 thêm khung Bản màu (Băng đô len, hàng màu hiện ngay), chấm nỉ xanh ngọc trên ô, nhãn bắp tay không bị cắt. Băng tay trên Khăn: chờ người dùng chọn chỗ đeo.
 - 2026-11-30 (Opus): người dùng chốt Băng tay "Hội mình" trên Khăn buộc quanh mép mũ trùm (Bình, Găng vẫn ở bắp tay). Sửa mesh trong items_d3.py (chỉ Khăn, theo bề mặt mũ trùm thật), render lại wear_d3/bangtay_khan, 3.2, 3.3 và 2.3a nhịp 2 (bỏ ô phóng to). Ghi vào danh mục 11.
 - 2026-11-30 (Opus): đánh bóng cuối Tủ đồ (Fable 3.1: 9 · 3.2: 8,5 · 3.3: 8,5): 3.2 khối Cách có gọn, món không có hàng màu thì Khăn to hơn, không còn khoảng trống trong thẻ; 3.3 hàng màu luôn có cho món đang chọn (món một màu ghi chỉ một màu, bản chưa có có khoá); nhãn Khăn buộc ở mép mũ; ảnh mũ lưỡi trai thấy lưỡi trai, ảnh băng tay là băng quấn tay.
-- 2026-11-30: người dùng duyệt luồng Tủ đồ 3.1, 3.2, 3.3 và chốt theo đề xuất: tên bản màu (tím, xanh lá, hồng…) dùng như bản nháp; 0.14b hội Ba Đình đổi sang người khác hội Cầu Giấy (Quang lập, Thảo, Nam, Ngọc); D5 Tiến độ nằm trong tab Tôi. Bắt đầu luồng 4 Tiến độ: 4.1, 4.2, 4.3, 4.4, 4.5, 4.7.
+- 2026-11-30: người dùng duyệt luồng Tủ đồ 3.1, 3.2, 3.3 và chốt theo đề xuất: tên bản màu (tím, xanh lá, hồng…) dùng như bản nháp; 0.14b hội Ba Đình đổi sang người khác hội Cầu Giấy (Hưng lập, Thảo, Nam, Ngọc); D5 Tiến độ nằm trong tab Tôi. Bắt đầu luồng 4 Tiến độ: 4.1, 4.2, 4.3, 4.4, 4.5, 4.7.
