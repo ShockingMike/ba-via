@@ -164,3 +164,8 @@ Tổng hợp từ các lượt so mù màn 0.1–0.7 và bản v2. Người dự
 - **Ghi chú trạng thái thụ động là dòng chú thích nhỏ**, không phải viên thuốc full bề ngang (trông như nút bị vô hiệu hoá). Chỉ hiện khi cần (ví dụ "Khoá máy vẫn đếm" chỉ ở đầu buổi).
 - **Dáng bạn đồng hành phải diễn đúng việc đang làm**, không chỉ đổi biểu cảm: đang đi thì bước dài thấy rõ (quay ba phần tư), tạm dừng thì ngồi nghỉ, nhập số thì cầm sổ nỉ.
 - Một thông tin chỉ nói một lần trên màn: không để tiêu đề, phụ đề, bong bóng và nút cùng nhắc một con số hay một trạng thái.
+
+## Màn xã hội, luồng Hội (từ lượt chấm 2.1–2.9, 2026-11-30)
+- **Con số phải khớp nhau trên mọi khung:** tổng ở thẻ thử thách bằng tổng các dòng trong bảng, và quy tắc tính được ghi ngay trên thẻ (ví dụ "Mục tiêu: 80% tổng lời hứa"). Script dựng phải `assert` điều này cho từng khung, không soát bằng mắt.
+- **Một mẫu cố định cho thông báo hệ thống và hành động xoá:** dải mất mạng luôn ở một chỗ (ngay dưới thanh trạng thái, không cuộn) trên mọi màn. Xoá không bao giờ là nút chính màu cam: nút chính là "Giữ lại", xoá là nút viền, chữ hổ phách, có biểu tượng thùng rác.
+- **Trên màn xã hội, nội dung của người thắng linh vật:** ở bảng tin và màn chi tiết, bạn đồng hành chỉ chiếm khoảng 15% chiều cao (≤ ~90px cạnh bong bóng). Một hành động là một thành phần: đập tay luôn là một viên thuốc (bàn tay, chữ, số ở bên phải), bài của chính mình hiện cùng viên đó nhưng không bấm được.

@@ -638,7 +638,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 #### 2.1 · Nhóm (bảng tổ)
 
-- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (v2)
+- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (2026-11-30, làm lại từ v2; trong app gọi là "hội", "đập tay")
 - **Mục đích:** Một màn cho cả tổ: tuần này ai giữ lời hứa đến đâu, thử thách chung, bảng tin.
 - **Nội dung:** Tên tổ, streak tổ "Cả tổ đủ 3 tuần liền"; Thử thách tuần: "Góp vía mở quạt trần 13/17 buổi"; Bảng tuần xếp theo % lời hứa của mỗi người, kèm avatar vía đang mặc đồ; Bảng tin: bài đăng buổi tập, kỷ lục, món mới; Nút "Cho vía" trên mỗi bài.
 - **Trạng thái và biến thể:** Có dữ liệu mới; Mất mạng: hiện dữ liệu lần cuối + giờ cập nhật; Tổ chỉ có 1 người: mời bạn (2.6); Đầu tuần, chưa ai tập; Bảng tin trống; Thành viên đang nghỉ có phép: hiện nhãn "nghỉ có phép", không tính vào xếp hạng; Chưa có tổ → 2.9; Đồng hạng.
@@ -650,7 +650,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 #### 2.1a · Cho vía (khoảnh khắc)
 
-- **Ưu tiên / trạng thái:** MVP · Chưa thiết kế
+- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (2026-11-30)
 - **Mục đích:** Phản hồi một chạm khi cổ vũ bài của bạn, và phía người nhận thấy mình được cho vía.
 - **Nội dung:** Giọt vía bay từ nút sang avatar của bạn, số vía tăng; Phía người nhận: lần mở app sau, vía ôm các giọt vía được cho.
 - **Trạng thái và biến thể:** Cho vía; Rút lại; Mất mạng: xếp hàng gửi sau; Người nhận xem lại ai đã cho vía.
@@ -662,7 +662,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 #### 2.2 · Chi tiết bài đăng
 
-- **Ưu tiên / trạng thái:** v1.1 · Chưa thiết kế
+- **Ưu tiên / trạng thái:** MVP (D10) · Đã thiết kế (2026-11-30)
 - **Mục đích:** Xem đầy đủ một bài trong bảng tin: buổi tập, kỷ lục, ai đã cho vía.
 - **Nội dung:** Avatar + tên người đăng và tên vía; Tóm tắt buổi: tên buổi, số phút, kỷ lục; Câu thoại của vía người đăng; Danh sách người đã cho vía.
 - **Trạng thái và biến thể:** Bài buổi tập; Bài kỷ lục; Bài món mới; Bài mốc của tổ; Bài của chính mình: có nút xoá.
@@ -733,7 +733,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 #### 2.6 · Mời vào tổ
 
-- **Ưu tiên / trạng thái:** MVP · Chưa thiết kế
+- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (2026-11-30)
 - **Mục đích:** Lấy mã tổ để gửi cho bạn.
 - **Nội dung:** Mã tổ cỡ lớn; Nút "Sao chép mã"; Hướng dẫn 2 dòng cho người được mời: cài app → nhập mã.
 - **Trạng thái và biến thể:** Tổ còn chỗ; Tổ đầy; Mất mạng: vẫn xem được mã đã lưu.
@@ -769,7 +769,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 #### 2.9 · Chưa có tổ
 
-- **Ưu tiên / trạng thái:** MVP · Chưa thiết kế
+- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (2026-11-30)
 - **Mục đích:** Tab Nhóm khi người dùng đang tập một mình: mời lập hoặc vào tổ.
 - **Nội dung:** Một câu: "Ba vía mới bằng một người. Rủ thêm bạn nhé."; Nút "Lập tổ mới" và "Vào tổ của bạn".
 - **Trạng thái và biến thể:** Chưa từng có tổ; Vừa rời tổ; Mất mạng.
