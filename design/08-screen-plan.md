@@ -83,7 +83,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 | ☐ | 1.4f | App tự chỉnh giữa buổi (thông báo) | MVP | Chưa thiết kế | Nói rõ khi app hạ tạ hoặc hạ vùng vì set đầu hụt nhiều, hoặc nâng lại khi làm dư. |
 | ☐ | 1.4g | Dừng buổi giữa chừng (xác nhận) | MVP | Chưa thiết kế | Cho thoát buổi mà không mất những gì đã ghi. |
 | ☐ | 1.5 | Buổi này thế nào? | MVP | Chưa thiết kế | Một câu hỏi sau buổi, bỏ qua được, làm dữ liệu cho lần tăng tạ sau. |
-| ☐ | 1.6 | Xong buổi | MVP | Đã thiết kế (v2) | Khen buổi tập trước, rồi mới tới mảnh đồ; mời gửi vào tổ. |
+| ☐ | 1.6 | Xong buổi | MVP | Đã thiết kế (v2) | Khen buổi tập trước, rồi mới tới mảnh đồ; mời gửi vào hội. |
 | ☐ | 1.6a | Nhận món: thanh đầy | MVP | Chưa thiết kế | Khoảnh khắc mở khoá khi mảnh cuối làm đầy thanh: món đồ về tủ và vía mặc ngay. |
 | ☐ | 1.6b | Chọn món kế tiếp (1 trong 3) | MVP | Chưa thiết kế | Sau khi nhận món, chọn món sẽ gom ở chu kỳ tới trong 3 món đang bày. |
 | ☐ | 1.6c | Chạm mốc | MVP | Chưa thiết kế | Ăn mừng mốc thật: streak 4/12/26 tuần, buổi thứ 10/50/100, số tuần đạt cộng dồn. |
@@ -577,21 +577,21 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 #### 1.6 · Xong buổi
 
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế (v2)
-- **Mục đích:** Khen buổi tập trước, rồi mới tới mảnh đồ; mời gửi vào tổ.
-- **Nội dung:** Lời khen gắn với buổi vừa tập: "Đủ tuần rồi, chủ ơi!"; Kỷ lục mới nếu có; Streak "6 tuần liền" và các ngày đã tập; Mảnh: món đang gom, "+1 mảnh", thanh 2/3; Một dòng chuyện của món đồ; Nút "Gửi vào nhóm"; Tấm xem trước bài đăng vào tổ, nút "Đăng".
-- **Trạng thái và biến thể:** Buổi thường: +1 mảnh; Buổi làm đủ tuần; Buổi vượt N: không có mảnh, nói rõ "tuần này đủ rồi"; Có kỷ lục / không có; Mảnh cuối: thanh đầy → 1.6a; Chạm mốc → 1.6c; Buổi vùng đỏ hoặc đi bộ; Chưa có tổ: ẩn nút gửi, mời lập tổ; Mất mạng: bài đăng xếp hàng chờ gửi; Tủ đồ đang tắt: chỉ có lời khen và streak; Buổi thứ hai trong ngày: không có mảnh.
+- **Mục đích:** Khen buổi tập trước, rồi mới tới mảnh đồ; mời gửi vào hội.
+- **Nội dung:** Lời khen gắn với buổi vừa tập: "Đủ tuần rồi, chủ ơi!"; Kỷ lục mới nếu có; Streak "7 tuần liền" (buổi làm đủ tuần nhích con số lên) và các ngày đã tập; Mảnh: món đang gom, "+1 mảnh", thanh 2/3; Một dòng chuyện của món đồ; Nút "Gửi vào hội"; Tấm xem trước bài đăng vào hội, nút "Đăng".
+- **Trạng thái và biến thể:** Buổi thường: +1 mảnh; Buổi làm đủ tuần; Buổi vượt N: không có mảnh, nói rõ "tuần này đủ rồi"; Có kỷ lục / không có; Mảnh cuối: thanh đầy → 1.6a; Chạm mốc → 1.6c; Buổi vùng đỏ hoặc đi bộ; Chưa có hội: ẩn nút gửi, mời lập hội; Mất mạng: bài đăng xếp hàng chờ gửi; Tủ đồ đang tắt: chỉ có lời khen và streak; Buổi thứ hai trong ngày: không có mảnh.
 - **Vào từ:** 1.5. **Đi tới:** → 1.6a, → 1.6c, hoặc → 1.1; đăng xong → 2.1.
 - **Khoảnh khắc của vía:** Vía nhảy ăn mừng; Khăn hất mũ trùm thành áo choàng (lần duy nhất bỏ mũ trùm). Vía sáng dần theo lời hứa tuần.
 - **Hình cần làm:** Có sẵn: kh_win, kh_win2, headband (băng đô). Cần mới: dáng ăn mừng của Bình (nắp bật) và Găng (mào nắm đấm); hình "mảnh" của từng món.
 - **Phụ thuộc:** 1.5.
-- **Ghi chú:** Thiếu ở bản v2: buổi vượt N, buổi không có kỷ lục, buổi vùng đỏ, chưa có tổ, mất mạng, tủ đồ tắt. Chia sẻ ra Zalo/Messenger đã bỏ: "gửi" nghĩa là đăng vào bảng tin của tổ.
+- **Ghi chú:** Thiếu ở bản v2: buổi vượt N, buổi không có kỷ lục, buổi vùng đỏ, chưa có hội, mất mạng, tủ đồ tắt. Chia sẻ ra Zalo/Messenger đã bỏ: "gửi" nghĩa là đăng vào bảng tin của hội.
 
 #### 1.6a · Nhận món: thanh đầy
 
 - **Ưu tiên / trạng thái:** MVP · Chưa thiết kế
 - **Mục đích:** Khoảnh khắc mở khoá khi mảnh cuối làm đầy thanh: món đồ về tủ và vía mặc ngay.
-- **Nội dung:** Các mảnh ghép lại thành món; Vía mặc món lên người; Tên món + mẩu chuyện về người để quên; Nút "Mặc luôn" và "Cất vào tủ"; Nút phụ "Khoe với tổ".
-- **Trạng thái và biến thể:** Món thường của lộ trình tuần; Món hiếm do chạm mốc; Món cả tổ cùng nhận (từ 2.3a); Bản màu của món đã có.
+- **Nội dung:** Các mảnh ghép lại thành món; Vía mặc món lên người; Tên món + mẩu chuyện về người để quên; Nút "Giữ nguyên" (món đã mặc sẵn) và "Cất vào tủ"; Nút phụ "Khoe với hội".
+- **Trạng thái và biến thể:** Món thường của lộ trình tuần; Món hiếm do chạm mốc; Món cả hội cùng nhận (từ 2.3a; để tới khi thiết kế 2.3a); Bản màu của món đã có.
 - **Vào từ:** 1.6 (thanh đầy), 1.6c, 2.3a. **Đi tới:** → 1.6b (nếu là món lộ trình) hoặc → 1.1.
 - **Khoảnh khắc của vía:** Vía lôi món đồ từ hộp ra, mặc vào, xoay một vòng khoe.
 - **Hình cần làm:** Cần mới cho MỖI món: mesh nỉ 3D gắn rig của cả ba giống + render mặc trên người (không dùng lớp 2D dán đè). Dáng "khoe đồ" dùng chung với 0.15.
@@ -614,7 +614,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 - **Ưu tiên / trạng thái:** MVP · Chưa thiết kế
 - **Mục đích:** Ăn mừng mốc thật: streak 4/12/26 tuần, buổi thứ 10/50/100, số tuần đạt cộng dồn.
-- **Nội dung:** Tên mốc và con số lớn; Huy hiệu; Nếu mốc có đồ: dẫn sang 1.6a; Nút "Gửi vào nhóm".
+- **Nội dung:** Tên mốc và con số lớn; Huy hiệu; Nếu mốc có đồ: dẫn sang 1.6a; Nút "Gửi vào hội".
 - **Trạng thái và biến thể:** Mốc streak; Mốc số buổi (chỉ huy hiệu, không có đồ); Mốc tuần đạt cộng dồn; Kỷ lục đầu tiên.
 - **Vào từ:** 1.6. **Đi tới:** → 1.6a hoặc → 1.1.
 - **Khoảnh khắc của vía:** Ba vía chồng lên nhau ăn mừng; mốc lớn thì vía sáng hết cỡ.

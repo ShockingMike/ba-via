@@ -144,7 +144,7 @@ Tổng hợp từ các lượt so mù màn 0.1–0.7 và bản v2. Người dự
 - Tên bài không được cắt bằng dấu ba chấm: đưa nút phụ (Hướng dẫn) vào góc khung gương thay vì đặt cạnh tên.
 - Lời bạn đồng hành nằm một dòng riêng dưới chấm set, không chen cạnh chấm set rồi bị cắt.
 - Hình tĩnh theo kiểu động tác phải khớp dụng cụ của bài (thanh đòn thì hình cầm thanh đòn, không phải tạ tay).
-- Dừng buổi giữa chừng: đã xong ít nhất 1 bài thì tính 1 buổi · 1 mảnh; chưa xong bài nào thì lưu nháp, chưa tính. Nói rõ trên tấm xác nhận.
+- Dừng buổi giữa chừng: đã xong ít nhất 1 bài thì tính 1 buổi nhưng không có mảnh; chưa xong bài nào thì lưu nháp, chưa tính. Nói rõ trên tấm xác nhận.
 - Thông báo kỷ lục là dải nổi tự tắt, không chặn đồng hồ nghỉ hay nút bên dưới.
 - Chuỗi có dấu % trong mã Python dùng toán tử % phải viết %% (lỗi "unsupported format character").
 - **Nút trong buổi tập tối thiểu 48pt** (nút −/+ 52pt, ±15s và X 46–48pt); không có hành động chỉ là chữ, mỗi hành động là chip có biểu tượng và chữ.
