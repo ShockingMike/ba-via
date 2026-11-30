@@ -184,3 +184,10 @@ Tổng hợp từ các lượt so mù màn 0.1–0.7 và bản v2. Người dự
 - **Nhãn chỉ hiện khi khác thường:** "Sức bình thường" không lặp trên mọi thẻ; chỉ ghi khi mệt, đau, rút gọn.
 - **Mặt nạ mờ khi cuộn không được chạm nội dung lúc chưa cuộn:** lớp mờ phía trên chỉ bật khi danh sách đã cuộn (hoặc bắt đầu phía trên dòng đầu tiên).
 - **Ngày trên ô kỷ lục, chấm kỷ lục trên biểu đồ và câu "N tuần chưa có kỷ lục" lấy từ cùng một danh sách kỷ lục;** build script assert.
+
+## Tôi (từ lượt chấm Fable 5.1–5.5, 2026-12-01)
+- **Bong bóng không nói "đã ghi/đã lưu" khi nút Lưu của trang còn chờ.** Một trang chỉ một kiểu lưu: hoặc áp dụng khi bấm xác nhận ở tấm trượt (không có Lưu trang), hoặc một nút Lưu cho cả trang.
+- **Màn nào nói bạn đồng hành đang mặc gì thì hình phải mặc đúng món đó.**
+- **Mục "Giữ nguyên" chỉ chứa thứ không đổi;** thứ thay đổi theo lựa chọn mới nằm ở mục riêng.
+- **Số trong bảng giải thích (khoảng số lần, thời gian nghỉ) sinh từ cùng nguồn với màn tập** (1.3, 4.4), không gõ tay.
+- **Một chấm một nghĩa trên cùng màn:** chấm "đang chọn" của tab và chấm "cần chú ý" của dòng không được trùng kiểu.
