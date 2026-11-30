@@ -624,7 +624,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 #### 1.7 · Buổi đi bộ
 
-- **Ưu tiên / trạng thái:** MVP · Chưa thiết kế
+- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (2026-11-30)
 - **Mục đích:** Ghi một buổi đi bộ 20–30 phút thay cho buổi tạ ở ngày vùng đỏ hoặc ngày cardio.
 - **Nội dung:** Đồng hồ đếm phút hoặc nhập số phút đã đi; Nút "Xong".
 - **Trạng thái và biến thể:** Đang đếm; Nhập tay sau khi đi; Dưới 20 phút: vẫn ghi, có tính buổi đạt hay không theo D9.

@@ -158,3 +158,9 @@ Tổng hợp từ các lượt so mù màn 0.1–0.7 và bản v2. Người dự
 - **Không hỏi câu cài đặt giữa set**: chỉ hỏi lúc nghỉ hoặc lúc xem trước.
 - **Không chèn nút giữa câu chữ**: nút nằm một dòng riêng.
 - Dừng buổi sau ít nhất 1 bài: tính 1 buổi (chuỗi tuần, lời hứa) nhưng không có mảnh đồ; 0 bài là nháp, không tính.
+
+## Buổi đi bộ (từ lượt chấm 1.7)
+- **Rời giữa chừng luôn mời lưu phần đã làm:** tấm xác nhận thoát có nút chính "Ghi N phút", nút phụ "Đi tiếp", chữ nhỏ "Thoát, không lưu". Chỉ khi chưa có gì để ghi mới bỏ nút Ghi.
+- **Ghi chú trạng thái thụ động là dòng chú thích nhỏ**, không phải viên thuốc full bề ngang (trông như nút bị vô hiệu hoá). Chỉ hiện khi cần (ví dụ "Khoá máy vẫn đếm" chỉ ở đầu buổi).
+- **Dáng bạn đồng hành phải diễn đúng việc đang làm**, không chỉ đổi biểu cảm: đang đi thì bước dài thấy rõ (quay ba phần tư), tạm dừng thì ngồi nghỉ, nhập số thì cầm sổ nỉ.
+- Một thông tin chỉ nói một lần trên màn: không để tiêu đề, phụ đề, bong bóng và nút cùng nhắc một con số hay một trạng thái.
