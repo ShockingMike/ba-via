@@ -11,7 +11,7 @@
 - Bản đầu đã thiết kế: **47/79** · đã code xong: **0/79**.
 - Theo trạng thái (mọi bản): Chưa làm 49 · Đang thiết kế 0 · Đã thiết kế 47 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **0/19** · quyết định đã chốt: **10/17**.
-- Cập nhật lúc: 2026-11-30 11:41.
+- Cập nhật lúc: 2026-11-30 12:47.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -72,13 +72,13 @@
 | 2.1 | Hội (bảng hội) | Bản đầu | Đã thiết kế | Đã duyệt · Làm lại từ v2 · Fable 8,5/10 · [ảnh](shots/2.1.jpg) · [bấm thử](prototypes/2.1.html) |
 | 2.1a | Đập tay (khoảnh khắc) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/2.1a.jpg) · [bấm thử](prototypes/2.1a.html) |
 | 2.2 | Chi tiết bài đăng | Bản đầu | Đã thiết kế | Đã duyệt · Có bình luận (D10) · Fable 8,5/10 · [ảnh](shots/2.2.jpg) · [bấm thử](prototypes/2.2.html) |
-| 2.3 | Thử thách tuần của hội | Bản đầu | Đã thiết kế | Fable 8,5/10 · cảnh quạt trần là bản nháp render · [ảnh](shots/2.3.jpg) · [bấm thử](prototypes/2.3.html) |
-| 2.3a | Cả hội làm được rồi (ăn mừng) | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/2.3a.jpg) · [bấm thử](prototypes/2.3a.html) |
+| 2.3 | Thử thách tuần của hội | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · cảnh quạt trần là bản nháp render · [ảnh](shots/2.3.jpg) · [bấm thử](prototypes/2.3.html) |
+| 2.3a | Cả hội làm được rồi (ăn mừng) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/2.3a.jpg) · [bấm thử](prototypes/2.3a.html) |
 | 2.4 | Streak của tổ | v1.1 | Chưa làm |  |
-| 2.5 | Thành viên | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/2.5.jpg) · [bấm thử](prototypes/2.5.html) |
+| 2.5 | Thành viên | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/2.5.jpg) · [bấm thử](prototypes/2.5.html) |
 | 2.5a | Hồ sơ bạn tập | v1.1 | Chưa làm |  |
 | 2.6 | Mời vào hội | Bản đầu | Đã thiết kế | Đã duyệt · Fable 9/10 · [ảnh](shots/2.6.jpg) · [bấm thử](prototypes/2.6.html) |
-| 2.7 | Cài đặt hội | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/2.7.jpg) · [bấm thử](prototypes/2.7.html) |
+| 2.7 | Cài đặt hội | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/2.7.jpg) · [bấm thử](prototypes/2.7.html) |
 | 2.8 | Phòng tập của tổ | Để sau | Chưa làm |  |
 | 2.9 | Chưa có hội | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/2.9.jpg) · [bấm thử](prototypes/2.9.html) |
 | 2.10 | Mảnh ký ức (mùa truyện "Ai để quên?") | Để sau | Chưa làm |  |
@@ -248,3 +248,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-11-30 (Opus): sửa 2.3, 2.3a, 2.5, 2.7 theo lượt chấm mù Fable (2.3: 6,5 · 2.3a: 7 · 2.5: 6,5 · 2.7: 6). Chốt: thử thách hoãn thì tuần mới tính lại từ 0, tuần trước chỉ là một dòng trung tính. 2.3a tách hai nhịp (cảnh + tên, rồi băng tay). 2.7 có Chia sẻ mã là nút chính của thẻ mã, Rời hội thành dòng chữ hổ phách, 3 dáng Khăn mới (cầm bút dạ, chăm chú, cầm nhãn mới). Thêm khung hội 10 người, khung có người 0 buổi và nghỉ có phép, 2.7 mất mạng. Nhãn nghỉ có phép đổi sang kem trung tính. 2.1 nối sang 2.3, 2.5, 2.7. Thêm 2 luật vào review-checklist.
 - 2026-11-30 (Opus): vòng 3 luồng Hội sau lượt chấm Fable (2.3: 8 · 2.3a: 7,5 · 2.5: 8 · 2.7: 8): 2.3a Khăn khoác áo choàng đeo băng tay thật (render mới); thanh thử thách có vạch ngăn, chữ cái đầu tên dưới mỗi đoạn, hai đoạn cạnh nhau không trùng màu; dải tuần ghi số buổi của cả hội mỗi ngày; 2.7 bỏ dòng Áo đội, mất mạng ẩn nút sửa; 2.5 sửa khoảng cách đáy.
 - 2026-11-30 (Opus): đánh bóng cuối luồng Hội sau lượt chấm Fable (2.3: 8,5 · 2.3a: 8 · 2.5: 8 · 2.7: 8): 2.5 nhãn hội đủ 10 người lên đầu màn; 2.3 bỏ chữ cái dưới thanh, Khoa đổi sang Găng xanh trời; 2.3a băng tay lộ rõ (giấu nhãn áo choàng), ô phóng to 140px, cảnh cao hơn; 2.7 một sân khấu cố định cho mọi trạng thái, Rời hội ghim đáy.
+- 2026-11-30: người dùng duyệt 2.3, 2.3a, 2.5, 2.7 và chốt theo đề xuất: người nghỉ phép và người góp 0 buổi vẫn nhận thưởng cả hội; người lập hội rời thì quyền chuyển cho người vào sớm nhất; chỉ người lập hội đổi tên hội; người vào giữa tuần không đổi mục tiêu tuần đó (tính từ tuần sau); 0.14b đổi sang một hội khác để không trùng Cầu Giấy do Hà lập.
