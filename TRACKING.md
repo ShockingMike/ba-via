@@ -8,10 +8,10 @@
 
 <!-- SUMMARY:START -->
 - Tổng: **96** màn, trong đó **79** thuộc bản đầu.
-- Bản đầu đã thiết kế: **49/79** · đã code xong: **0/79**.
-- Theo trạng thái (mọi bản): Chưa làm 47 · Đang thiết kế 0 · Đã thiết kế 49 · Đang code 0 · Xong 0.
+- Bản đầu đã thiết kế: **52/79** · đã code xong: **0/79**.
+- Theo trạng thái (mọi bản): Chưa làm 44 · Đang thiết kế 0 · Đã thiết kế 52 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **0/19** · quyết định đã chốt: **11/17**.
-- Cập nhật lúc: 2026-11-30 16:37.
+- Cập nhật lúc: 2026-11-30 17:28.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -99,9 +99,9 @@
 
 | Mã | Màn | Bản | Trạng thái | Ghi chú |
 |---|---|---|---|---|
-| 4.1 | Tiến độ (tổng quan) | Bản đầu | Chưa làm |  |
-| 4.2 | Lịch sử buổi tập | Bản đầu | Chưa làm |  |
-| 4.3 | Chi tiết một buổi | Bản đầu | Chưa làm |  |
+| 4.1 | Tiến độ (tổng quan) | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/4.1.jpg) · [bấm thử](prototypes/4.1.html) |
+| 4.2 | Lịch sử buổi tập | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/4.2.jpg) · [bấm thử](prototypes/4.2.html) |
+| 4.3 | Chi tiết một buổi | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/4.3.jpg) · [bấm thử](prototypes/4.3.html) |
 | 4.4 | Chi tiết bài tập | Bản đầu | Chưa làm |  |
 | 4.5 | Cân nặng | Bản đầu | Chưa làm |  |
 | 4.6 | Tổng kết tuần | v1.1 | Chưa làm |  |
@@ -256,3 +256,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-11-30 (Opus): người dùng chốt Băng tay "Hội mình" trên Khăn buộc quanh mép mũ trùm (Bình, Găng vẫn ở bắp tay). Sửa mesh trong items_d3.py (chỉ Khăn, theo bề mặt mũ trùm thật), render lại wear_d3/bangtay_khan, 3.2, 3.3 và 2.3a nhịp 2 (bỏ ô phóng to). Ghi vào danh mục 11.
 - 2026-11-30 (Opus): đánh bóng cuối Tủ đồ (Fable 3.1: 9 · 3.2: 8,5 · 3.3: 8,5): 3.2 khối Cách có gọn, món không có hàng màu thì Khăn to hơn, không còn khoảng trống trong thẻ; 3.3 hàng màu luôn có cho món đang chọn (món một màu ghi chỉ một màu, bản chưa có có khoá); nhãn Khăn buộc ở mép mũ; ảnh mũ lưỡi trai thấy lưỡi trai, ảnh băng tay là băng quấn tay.
 - 2026-11-30: người dùng duyệt luồng Tủ đồ 3.1, 3.2, 3.3 và chốt theo đề xuất: tên bản màu (tím, xanh lá, hồng…) dùng như bản nháp; 0.14b hội Ba Đình đổi sang người khác hội Cầu Giấy (Hưng lập, Thảo, Nam, Ngọc); D5 Tiến độ nằm trong tab Tôi. Bắt đầu luồng 4 Tiến độ: 4.1, 4.2, 4.3, 4.4, 4.5, 4.7.
+- 2026-12-01 (Opus): thiết kế xong 4.1 (tổng quan: chuỗi tuần, ô phụ cố định không lặp số chính, mốc gần nhất, lịch 4 tuần, lỡ tuần không trách, nghỉ có phép trung tính), 4.2 (lịch sử theo tuần, số đầu danh sách khớp thẻ, chỉ gắn nhãn ngoại lệ: dừng giữa chừng, rút gọn, buổi phụ, đi bộ; tuần lỡ; hoàn tác sau xoá), 4.3 (chi tiết buổi, kỷ lục làm điểm nhấn, sửa set bằng tấm tăng giảm, bỏ thay đổi, xoá mềm báo hậu quả). Fable 7,5/6/6,5 → 8,5/8/8,5 sau 3 vòng. Một nguồn dữ liệu chung cho cả luồng 4. Tạm chọn (chờ người dùng): xoá có Hoàn tác + lấy lại trong 30 ngày; xoá buổi cũ được phép, báo chuỗi ngắn lại, món đã ghép giữ nguyên.

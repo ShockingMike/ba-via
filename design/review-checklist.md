@@ -175,3 +175,11 @@ Tổng hợp từ các lượt so mù màn 0.1–0.7 và bản v2. Người dự
 ## Tủ đồ (từ lượt chấm Fable 3.1–3.3, 2026-11-30)
 - **Món được nói tới phải thấy được trên sân khấu chuẩn:** cùng cỡ, cùng họ dáng, mắt mở. Món bị che (ví dụ băng tay dưới mũ trùm của Khăn) thì dựng một dáng chuẩn để lộ món đó, không đổi sang dáng khác cỡ hay nhắm mắt. Ảnh món đứng riêng phải là render sạch, góc ba phần tư, đọc ra đúng món (kính bơi ra kính, vương miện ra vương miện).
 - **Một cách hiện món chưa có cho cả app:** hình thật làm mờ, khoá ở một góc cố định, một dòng cách lấy; chỉ món Huyền thoại là bóng nỉ. **Không có nút chính bị khoá mà không có bước tiếp theo:** thay bằng hành động làm được ("Xem cách có", "Mặc phần đã có").
+
+## Tiến độ (từ lượt chấm Fable 4.1–4.3, 2026-12-01)
+- **Số ở đầu danh sách phải bằng số thẻ bên dưới.** Loại nào không tính (buổi đi bộ, buổi phụ cùng ngày) thì gọi tên ngay trong dòng đầu; build script phải assert.
+- **Không lặp số chính trong các ô phụ ngay dưới nó.** Ô nào bằng số chính thì ẩn hoặc thay bằng một thông tin khác (ví dụ mốc tiếp theo). Các ô phụ giữ cùng thứ tự, cùng nội dung ở mọi trạng thái.
+- **Xoá trên màn chỉ để xem nằm trong menu thêm hoặc là một dòng chữ cuối danh sách,** không phải nút cố định ở thanh dưới.
+- **Dòng thông tin trong tấm trượt không dùng kiểu viên chọn chưa chọn** (viên trắng viền mảnh), để không trông như bấm được.
+- **Nhãn chỉ hiện khi khác thường:** "Sức bình thường" không lặp trên mọi thẻ; chỉ ghi khi mệt, đau, rút gọn.
+- **Mặt nạ mờ khi cuộn không được chạm nội dung lúc chưa cuộn:** lớp mờ phía trên chỉ bật khi danh sách đã cuộn (hoặc bắt đầu phía trên dòng đầu tiên).
