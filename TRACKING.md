@@ -11,7 +11,7 @@
 - Bản đầu đã thiết kế: **43/79** · đã code xong: **0/79**.
 - Theo trạng thái (mọi bản): Chưa làm 53 · Đang thiết kế 0 · Đã thiết kế 43 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **0/19** · quyết định đã chốt: **10/17**.
-- Cập nhật lúc: 2026-11-30 08:16.
+- Cập nhật lúc: 2026-11-30 09:50.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -69,18 +69,18 @@
 
 | Mã | Màn | Bản | Trạng thái | Ghi chú |
 |---|---|---|---|---|
-| 2.1 | Hội (bảng hội) | Bản đầu | Đã thiết kế | Làm lại từ v2 · Fable 8,5/10 · [ảnh](shots/2.1.jpg) · [bấm thử](prototypes/2.1.html) |
-| 2.1a | Đập tay (khoảnh khắc) | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/2.1a.jpg) · [bấm thử](prototypes/2.1a.html) |
-| 2.2 | Chi tiết bài đăng | Bản đầu | Đã thiết kế | Có bình luận (D10) · Fable 8,5/10 · [ảnh](shots/2.2.jpg) · [bấm thử](prototypes/2.2.html) |
+| 2.1 | Hội (bảng hội) | Bản đầu | Đã thiết kế | Đã duyệt · Làm lại từ v2 · Fable 8,5/10 · [ảnh](shots/2.1.jpg) · [bấm thử](prototypes/2.1.html) |
+| 2.1a | Đập tay (khoảnh khắc) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/2.1a.jpg) · [bấm thử](prototypes/2.1a.html) |
+| 2.2 | Chi tiết bài đăng | Bản đầu | Đã thiết kế | Đã duyệt · Có bình luận (D10) · Fable 8,5/10 · [ảnh](shots/2.2.jpg) · [bấm thử](prototypes/2.2.html) |
 | 2.3 | Thử thách tuần của tổ | Bản đầu | Chưa làm |  |
 | 2.3a | Tổ làm được rồi (ăn mừng) | Bản đầu | Chưa làm |  |
 | 2.4 | Streak của tổ | v1.1 | Chưa làm |  |
 | 2.5 | Thành viên | Bản đầu | Chưa làm |  |
 | 2.5a | Hồ sơ bạn tập | v1.1 | Chưa làm |  |
-| 2.6 | Mời vào hội | Bản đầu | Đã thiết kế | Fable 9/10 · [ảnh](shots/2.6.jpg) · [bấm thử](prototypes/2.6.html) |
+| 2.6 | Mời vào hội | Bản đầu | Đã thiết kế | Đã duyệt · Fable 9/10 · [ảnh](shots/2.6.jpg) · [bấm thử](prototypes/2.6.html) |
 | 2.7 | Cài đặt tổ | Bản đầu | Chưa làm |  |
 | 2.8 | Phòng tập của tổ | Để sau | Chưa làm |  |
-| 2.9 | Chưa có hội | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/2.9.jpg) · [bấm thử](prototypes/2.9.html) |
+| 2.9 | Chưa có hội | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/2.9.jpg) · [bấm thử](prototypes/2.9.html) |
 | 2.10 | Mảnh ký ức (mùa truyện "Ai để quên?") | Để sau | Chưa làm |  |
 | 2.11 | Chọc bạn và thi 1-1 | Để sau | Chưa làm |  |
 
@@ -243,3 +243,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-11-30 (Opus): vòng 2 luồng Hội theo lượt chấm mù (2.9: 7,5 · 2.6: 7 · 2.1: 6 · 2.1a: 7,5 · 2.2: 6,5). 2.6 theo 0.14a: nút chính Chia sẻ mã, nút phụ Sao chép mã, ba nút đứng yên. Thử thách ghi "Mục tiêu: 80% tổng lời hứa", người nghỉ có phép không tính vào mục tiêu, xếp hạng, chuỗi hội (tạm, chờ người dùng xác nhận); script dựng kiểm tra số khớp mọi khung. 2.1 có tâm điểm số chuỗi tuần của hội cạnh ba bạn đồng hành chồng nhau. Một kiểu nút đập tay ở mọi chỗ. Xoá không bao giờ là nút cam. 2.2 bạn đồng hành nhỏ lại. Dải mất mạng một chỗ cố định. Hộp trống ở 2.9 bỏ chữ, dáng mới theo trạng thái. Thêm 3 luật vào review-checklist. Chờ chấm lại.
 - 2026-11-30 (Opus): vòng 3 luồng Hội theo lượt chấm lại (2.9: 8 · 2.6: 8,5 · 2.1: 7,5 · 2.1a: 8 · 2.2: 8). 2.1: tâm điểm gọn lại (khoảng 150px, số chuỗi tuần và hàng bạn đồng hành của đúng các thành viên cùng một hàng; đầu tuần dáng sẵn sàng), thấy đủ 6 dòng xếp hạng ngay màn đầu, thử thách đổi tên "Góp buổi bật quạt trần cho phòng tập". 2.2: một hàng trả lời nhanh gắn trên ô viết ở mọi trạng thái, hàng ai đã đập tay ngay trong bài, mốc hội dùng hàng bạn đồng hành của cả hội. Bài của chủ ghi "4 đập tay ›". 2.1a: hiệu ứng đập tay nằm trên nút. 2.6 hội đầy chỉ còn Xong. 2.9: bỏ chữ trên mọi hộp, nút chính sát nội dung. Chờ chấm lại.
 - 2026-11-30 (Opus): vòng 4 luồng Hội, đánh bóng sau lượt chấm (2.9: 8 · 2.6: 9 · 2.1: 8,5 · 2.1a: 8,5 · 2.2: 8,5): 2.9 bong bóng và cảnh cố định ngay dưới phụ đề ở mọi trạng thái, mất mạng giữ hai nút (chờ mạng); 2.2 bạn đồng hành cùng một vị trí, trả lời nhanh cho bài của chủ không tự khen, mốc hội có huy hiệu ngọn lửa; hàng bạn đồng hành tối đa 4 kèm "+2"; đập tay: chùm nỉ và số nảy nằm trên nút, không đè chữ.
+- 2026-11-30: người dùng duyệt 2.9, 2.6, 2.1, 2.1a, 2.2 và chốt theo đề xuất: người nghỉ có phép không tính vào mục tiêu thử thách và chuỗi hội; mục tiêu thử thách 80% tổng lời hứa (tạm); 2.6 giữ "Chia sẻ mã" (chỉ gửi mã mời qua bảng chia sẻ của máy); bài kỷ lục không ghi số kg; bình luận bị báo ẩn với người báo và báo cho người lập hội; biểu tượng đập tay là bàn tay nỉ vàng. Nợ: ô dòng tự viết ở tấm "Gửi vào hội" 1.6, tab Hội ở 1.1 chưa nối 2.1, trùng tên Hà ở 0.14b.
