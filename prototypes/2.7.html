@@ -685,7 +685,7 @@ window.CLOCK2="<svg width=\"12\" height=\"12\" viewBox=\"0 0 20 20\" fill=\"none
     var home=sc.querySelector('.navbar .tab[data-icon="hoi"]');
     sc.addEventListener('navtab',function(e){var k=e.detail.icon;if(k==='hoi')return;
       toast16(sc,k==='homnay'?'Bản mẫu: sang 1.1.':'Bản mẫu: sang 3.1.');clearTimeout(sc._nt);sc._nt=setTimeout(function(){TaNhoNav.select(home,true)},1500)});
-    var orb=sc.querySelector('.navg .orb');if(orb)orb.addEventListener('click',function(){toast16(sc,'Bản mẫu: tab Tôi chưa có bản thiết kế.')});
+    var orb=sc.querySelector('.navg .orb');if(orb)orb.addEventListener('click',function(){toast16(sc,'Bản mẫu: sang 5.1.')});
     sc.querySelectorAll('[data-todo]').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();toast16(sc,'Bản mẫu: màn '+b.dataset.todo+' chưa có bản thiết kế.')})});
     sc.querySelectorAll('.sh2 .scrim14,.sh2 .close2').forEach(function(b){b.addEventListener('click',function(){b.closest('.sh2').hidden=true})});
     var body=sc.querySelector('.sc2');

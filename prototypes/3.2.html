@@ -644,7 +644,7 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     sc.addEventListener('navtab',function(e){var k=e.detail.icon;if(k==='tudo')return;
       var home=sc.querySelector('.navbar .tab[data-icon="tudo"]');
       toast16(sc,k==='homnay'?'Bản mẫu: sang 1.1.':'Bản mẫu: sang 2.1.');clearTimeout(sc._nt);sc._nt=setTimeout(function(){TaNhoNav.select(home,true)},1500)});
-    var orb=sc.querySelector('.navg .orb');if(orb)orb.addEventListener('click',function(){toast16(sc,'Bản mẫu: tab Tôi chưa có bản thiết kế.')});
+    var orb=sc.querySelector('.navg .orb');if(orb)orb.addEventListener('click',function(){toast16(sc,'Bản mẫu: sang 5.1.')});
     sc.querySelectorAll('[data-todo]').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();toast16(sc,b.dataset.todo)})});
     var body=sc.querySelector('.sc2');
     if(body){body.addEventListener('scroll',function(){sc.classList.toggle('scrolled',body.scrollTop>150)});

@@ -8,10 +8,10 @@
 
 <!-- SUMMARY:START -->
 - Tổng: **96** màn, trong đó **79** thuộc bản đầu.
-- Bản đầu đã thiết kế: **62/79** · đã code xong: **0/79**.
-- Theo trạng thái (mọi bản): Chưa làm 34 · Đang thiết kế 0 · Đã thiết kế 62 · Đang code 0 · Xong 0.
+- Bản đầu đã thiết kế: **66/79** · đã code xong: **0/79**.
+- Theo trạng thái (mọi bản): Chưa làm 30 · Đang thiết kế 0 · Đã thiết kế 66 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **0/19** · quyết định đã chốt: **12/17**.
-- Cập nhật lúc: 2026-11-30 20:01.
+- Cập nhật lúc: 2026-11-30 20:30.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -119,12 +119,12 @@
 | 5.4 | Phòng tập của tôi | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/5.4.jpg) · [bấm thử](prototypes/5.4.html) |
 | 5.4a | Chi tiết phòng tập | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/5.4a.jpg) · [bấm thử](prototypes/5.4a.html) |
 | 5.5 | Bạn đồng hành của tôi | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/5.5.jpg) · [bấm thử](prototypes/5.5.html) |
-| 5.6 | Sao lưu | Bản đầu | Chưa làm |  |
-| 5.6a | Khôi phục từ file | Bản đầu | Chưa làm |  |
+| 5.6 | Sao lưu | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/5.6.jpg) · [bấm thử](prototypes/5.6.html) |
+| 5.6a | Khôi phục từ file | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/5.6a.jpg) · [bấm thử](prototypes/5.6a.html) |
 | 5.7 | Sức khoẻ và vùng đau | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/5.7.jpg) · [bấm thử](prototypes/5.7.html) |
-| 5.8 | Cài đặt | Bản đầu | Chưa làm |  |
+| 5.8 | Cài đặt | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/5.8.jpg) · [bấm thử](prototypes/5.8.html) |
 | 5.9 | Thông báo | v1.1 | Chưa làm |  |
-| 5.10 | Giới thiệu và lưu ý y tế | Bản đầu | Chưa làm |  |
+| 5.10 | Giới thiệu và lưu ý y tế | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/5.10.jpg) · [bấm thử](prototypes/5.10.html) |
 | 5.11 | Bài ưa dùng và bài đã loại | v1.1 | Chưa làm |  |
 
 ### Nhánh 6: Hệ thống và tình huống đặc biệt
@@ -262,3 +262,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-12-01: chốt D6 (cho đổi bạn đồng hành, có xác nhận) và 5.6 Sao lưu dùng lại hình hộp đồ có sẵn, không render mới.
 - 2026-12-01 (Opus, đêm): thiết kế xong 5.1 (tab Tôi: bạn đồng hành mặc đồ, thẻ Tiến độ, Giữ dữ liệu: sao lưu và nối Google, chưa sao lưu, chưa thêm vào màn hình chính, chế độ nhẹ; quả cầu Tôi được chọn có vòng mực mảnh), 5.2 (sửa hồ sơ bằng tấm trượt, lưu khi xác nhận; bảng mục tiêu lấy từ cùng mẫu buổi với 1.3/4.4; đổi trình độ hai bước), 5.3 (sửa lời hứa và số phút từ tuần sau; Giữ nguyên / Thay đổi; món đang gom giữ số mảnh cũ), 5.5 (đổi tên, màu có hoàn tác, đổi bạn đồng hành có xác nhận, màu đi theo). Fable 8–8,5 sau 3 vòng. Tạm chọn chờ người dùng: lưu khi xác nhận tấm trượt; đổi bạn giữ màu, tên mới gợi ý; món đang gom giữ số mảnh cũ; số phút cũng có hiệu lực từ tuần sau; cân nặng chỉ sửa ở 4.5. Render đêm 01/12 (bản nháp, blender/out/via/night1201): kính bơi mới, bản màu nỉ thật, Khăn mặc đồ các dáng và 6 màu, hội 10 người mặc đồ, tổ hợp 3.3, phương án nắp hộp huy hiệu, rèm, nhà kho, ảnh món to hơn.
 - 2026-12-01 (Opus, đêm): thiết kế xong 5.4 (phòng tập: hai phòng, một phòng, xoá có hoàn tác, nhãn Lần trước), 5.4a (dụng cụ và mức tạ của phòng, bỏ tích thấy ngay số bài bớt đi, không xoá được phòng duy nhất), 5.7 (sức khoẻ: 7 câu sàng lọc giữ nguyên chữ 0.8, chế độ nhẹ có nút tắt, gối trái, theo dõi vùng đau, quá 14 ngày khuyên đi khám, câu 115 ở chú thích riêng; không bao giờ lên hội). Fable 8 / 8 / 8 rồi sửa nốt. Không có chia sẻ phòng (D7).
+- 2026-12-01 (Opus, đêm): thiết kế xong 5.6 (sao lưu: trong file có gì, Đã tạo file → Đã cất xong, trình duyệt không lưu được thì chép bản sao lưu), 5.6a (khôi phục từ file hoặc dán bản đã chép, máy trống không hỏi, máy có dữ liệu mặc định Gộp, file hỏng, kết quả gộp, khôi phục xong nhập lại mã hội hoặc tự nối nếu có Google), 5.8 (cài đặt: công tắc mới, nghỉ theo mục tiêu bài chính/bài phụ, tủ đồ bật tắt, kỷ lục cho hội thấy, ẩn mục máy không hỗ trợ), 5.10 (giới thiệu: ba bạn, lưu ý y tế, nguồn chính có link, dữ liệu nằm ở đâu, có bản mới). Fable 8–7,5 → 8,5. Quả cầu Tôi ở 1.1, 2.x, 3.x nối sang 5.1. Luồng 5 bản đầu đã thiết kế hết; chờ duyệt.
