@@ -11,7 +11,7 @@
 - Bản đầu đã thiết kế: **39/79** · đã code xong: **0/79**.
 - Theo trạng thái (mọi bản): Chưa làm 57 · Đang thiết kế 0 · Đã thiết kế 39 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **0/19** · quyết định đã chốt: **6/17**.
-- Cập nhật lúc: 2026-11-30 05:50.
+- Cập nhật lúc: 2026-11-30 06:22.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -63,7 +63,7 @@
 | 1.6a | Nhận món: thanh đầy | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · món "cả hội cùng nhận" để tới 2.3a · [ảnh](shots/1.6a.jpg) · [bấm thử](prototypes/1.6a.html) |
 | 1.6b | Chọn món kế tiếp (1 trong 3) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.6b.jpg) · [bấm thử](prototypes/1.6b.html) |
 | 1.6c | Chạm mốc | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.6c.jpg) · [bấm thử](prototypes/1.6c.html) |
-| 1.7 | Buổi đi bộ | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/1.7.jpg) · [bấm thử](prototypes/1.7.html) |
+| 1.7 | Buổi đi bộ | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/1.7.jpg) · [bấm thử](prototypes/1.7.html) |
 
 ### Nhánh 2: Nhóm (tổ)
 
@@ -237,3 +237,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-11-30: thiết kế 1.7 Buổi đi bộ (14 trạng thái: mở từ 1.2b và từ 1.1 ngày nghỉ, đang đếm, mở lại sau khoá máy, tạm dừng, chạm 20 và 30 phút, nhập tay, dưới 20 phút vẫn ghi, quên bấm Xong, thoát không lưu, Bình, Găng). Một màn nhiều chế độ, bấm thử chạy đồng hồ thật. Bình và Găng có dáng đi bộ mới với khăn vắt vai (bản nháp, chờ duyệt). Chờ Fable chấm.
 - 2026-11-30: vòng 2 sửa 1.7 theo lượt chấm mù (Fable 7/10): thoát giữa chừng mời "Ghi N phút", thẻ mở đầu nhẹ lời hơn, dáng đi bộ bước dài và dáng ngồi nghỉ mới cho cả ba (khăn vắt vai thấy nếp gấp), đường nỉ dưới chân, Khăn cầm sổ nỉ khi nhập phút, mốc 20 phút có dấu tick và chùm nỉ nhỏ, nút thành "Ghi N phút" từ 20 phút, bỏ các chỗ lặp. Thêm 4 luật vào review-checklist. Chờ chấm lại.
 - 2026-11-30: vòng 3 hoàn thiện 1.7 (Fable 8,5/10): Khăn bước đi thấy rõ hai chân và mở mắt, sổ nỉ hạ xuống ngực, Bình quay ba phần tư thấy mặt, nhân vật nhỏ lại 8% và cách lề, bong bóng cùng một độ cao, dáng ngồi nghỉ to hơn, sửa chữ thẻ mở đầu và tấm dưới 20 phút, chùm nỉ toả ra xa viên nỉ.
+- 2026-11-30: người dùng duyệt 1.7 (Fable 8,5/10). Nợ: 1.1 ngày nghỉ chưa có nút sang đi bộ (1.7); dáng đi bộ, ngồi, cầm sổ mới chỉ có màu mặc định.
