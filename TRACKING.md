@@ -10,8 +10,8 @@
 - Tổng: **96** màn, trong đó **79** thuộc bản đầu.
 - Bản đầu đã thiết kế: **55/79** · đã code xong: **0/79**.
 - Theo trạng thái (mọi bản): Chưa làm 41 · Đang thiết kế 0 · Đã thiết kế 55 · Đang code 0 · Xong 0.
-- Giai đoạn xong: **0/19** · quyết định đã chốt: **11/17**.
-- Cập nhật lúc: 2026-11-30 18:00.
+- Giai đoạn xong: **0/19** · quyết định đã chốt: **12/17**.
+- Cập nhật lúc: 2026-11-30 18:02.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -183,7 +183,7 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 | D3 | Danh mục đồ và các mốc mở đồ theo thế giới Ba Vía là gì? | Viết lại theo đồ bỏ quên, MVP 12 món. Giữ mốc 4/12/26 tuần của tài liệu 06 và sửa chữ trong bản v2. | Đồ bỏ quên, MVP 12 món; giữ luật mảnh, mốc streak 4/12/26 tuần (chốt 2026-11-25) |
 | D4 | Bóng trong gương làm mẫu cho 90 bài bằng cách nào? | Phương án thứ ba, và vía là hình riêng đặt cạnh gương để ảnh gương dùng chung cho mọi giống. | 90 chuỗi, mỗi bài một chuỗi riêng. CHƯA làm: chỉ bắt đầu khi người dùng bảo. Màn 1.4a thiết kế bằng 1 chuỗi mẫu có sẵn (chốt 2026-11-25) |
 | D5 | Tiến độ (lịch sử, biểu đồ, cân nặng) nằm ở đâu? | Trong tab Tôi. Bốn tab đã được duyệt, và tiến độ không phải việc hằng ngày. | Trong tab Tôi: giữ thanh 4 tab đã duyệt, 4.1 mở từ 5.1 (chốt 2026-11-30, theo đề xuất) |
-| D6 | Có cho đổi giống vía sau khi đã nhận không? | Cho đổi có xác nhận. Tài liệu 06 đã quy định tủ đồ đi theo người. |  |
+| D6 | Có cho đổi giống vía sau khi đã nhận không? | Cho đổi có xác nhận. Tài liệu 06 đã quy định tủ đồ đi theo người. | Cho đổi bạn đồng hành, có xác nhận; tủ đồ, mảnh, chuỗi đi theo người (chốt 2026-12-01) |
 | D7 | Chia sẻ hồ sơ phòng tập bằng cách nào sau khi đã bỏ chia sẻ ra ngoài? | Qua tổ trong app. File sao lưu vẫn chứa hồ sơ phòng nên không mất gì. Nếu chọn hướng này, bước vào tổ (0.14) nên chuyển lên trước bước tạo phòng (0.10) để người vào sau lấy được phòng ngay lần đầu. | Không chia sẻ ở bản đầu: ai cũng tự nhập phòng, 2.8 để sau, giữ thứ tự 0.10 → 0.14 (chốt 2026-11-30) |
 | D8 | Một người có được ở nhiều tổ cùng lúc không? | Một tổ ở MVP. Mô hình dữ liệu vẫn để tổ là danh sách để mở rộng sau. |  |
 | D9 | Buổi đi bộ 20–30 phút ở ngày vùng đỏ có tính là buổi đạt và cho mảnh không? | Có. Nếu không, người mệt sẽ cố tập tạ để khỏi thiệt, ngược với luật chống tập quá sức. | Không: buổi đi bộ không giữ streak, không cho mảnh, không tính thứ hạng (chốt 2026-11-25) |
@@ -259,3 +259,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-12-01 (Opus): thiết kế xong 4.1 (tổng quan: chuỗi tuần, ô phụ cố định không lặp số chính, mốc gần nhất, lịch 4 tuần, lỡ tuần không trách, nghỉ có phép trung tính), 4.2 (lịch sử theo tuần, số đầu danh sách khớp thẻ, chỉ gắn nhãn ngoại lệ: dừng giữa chừng, rút gọn, buổi phụ, đi bộ; tuần lỡ; hoàn tác sau xoá), 4.3 (chi tiết buổi, kỷ lục làm điểm nhấn, sửa set bằng tấm tăng giảm, bỏ thay đổi, xoá mềm báo hậu quả). Fable 7,5/6/6,5 → 8,5/8/8,5 sau 3 vòng. Một nguồn dữ liệu chung cho cả luồng 4. Tạm chọn (chờ người dùng): xoá có Hoàn tác + lấy lại trong 30 ngày; xoá buổi cũ được phép, báo chuỗi ngắn lại, món đã ghép giữ nguyên.
 - 2026-12-01 (Opus): thiết kế xong 4.4 (một biểu đồ tạ nặng nhất mỗi buổi, kỷ lục và chấm kỷ lục cùng một nguồn, Sức nâng 1 lần ước tính, Lần tới theo luật tăng tạ kép, sau báo đau giữ 2 buổi không đau rồi mới thử lại mức tạ cũ, bài không tạ tính giây, đang chững), 4.5 (cân nặng riêng tư, đường trung tính, sửa/xoá lần ghi, gõ số), 4.7 (8 huy hiệu nỉ, 3/8 khớp 4.1, chưa có dùng cách hiện khoá của tủ đồ, mốc gần nhất tính từ dữ liệu). Fable 8 / 8 / 8,5, sau đó sửa nốt. Số kỷ lục ở 4.1 thành 25 do chỉnh tiến trình tạ cho khớp luật. Luồng 4 bản đầu đã thiết kế hết; chờ duyệt.
 - 2026-12-01: người dùng duyệt luồng Tiến độ 4.1–4.5, 4.7 và chốt theo đề xuất: xoá buổi có Hoàn tác và lấy lại trong 30 ngày; được xoá buổi cũ, màn xác nhận nói chuỗi ngắn lại, món đã ghép giữ nguyên, chỉ bớt một mảnh; bài chững từ 3 tuần thì giữ tạ thêm 2 buổi rồi đổi số set/số lần (chờ vợ người dùng rà cùng phần đau); Khăn mặc đồ ở 4.1 để đợt render lại ảnh đại diện. Bắt đầu luồng 5 Tôi.
+- 2026-12-01: chốt D6 (cho đổi bạn đồng hành, có xác nhận) và 5.6 Sao lưu dùng lại hình hộp đồ có sẵn, không render mới.
