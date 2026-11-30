@@ -112,9 +112,9 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 | Duyệt | Mã | Màn | Ưu tiên | Trạng thái | Mục đích |
 |---|---|---|---|---|---|
-| ☐ | 3.1 | Tủ đồ | MVP | Đã thiết kế (v2) | Xem vía đang mặc gì, các món đã có, món đang gom và món chưa mở. |
-| ☐ | 3.2 | Chi tiết món | MVP | Chưa thiết kế | Xem kỹ một món: chuyện của nó, cách mở, bản màu. |
-| ☐ | 3.3 | Mặc thử | MVP | Chưa thiết kế | Thay đồ toàn màn hình theo từng ô trang bị. |
+| ☐ | 3.1 | Tủ đồ | MVP | Đã thiết kế (2026-11-30, làm lại) | Xem vía đang mặc gì, các món đã có, món đang gom và món chưa mở. |
+| ☐ | 3.2 | Chi tiết món | MVP | Đã thiết kế (2026-11-30) | Xem kỹ một món: chuyện của nó, cách mở, bản màu. |
+| ☐ | 3.3 | Mặc thử | MVP | Đã thiết kế (2026-11-30) | Thay đồ toàn màn hình theo từng ô trang bị. |
 | ☐ | 3.3a | Bộ phối sẵn | v1.1 | Chưa thiết kế | Lưu tối đa 3 bộ phối để đổi nhanh. |
 | ☐ | 3.4 | Bộ sưu tập và các bộ đồ | v1.1 | Chưa thiết kế | Thấy tiến độ sưu tập và các bộ theo chủ đề; đủ bộ thì có dáng ăn mừng riêng. |
 | ☐ | 3.5 | Đồ theo mùa | Về sau | Chưa thiết kế | Món theo dịp (Tết, hè, Trung thu) mở trong 4 tuần và năm nào cũng quay lại. |
@@ -806,7 +806,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 #### 3.1 · Tủ đồ
 
-- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (v2)
+- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (2026-11-30, làm lại; bản bấm thử `prototypes/3.1.html`). Điều kiện mở món theo danh mục 11, không theo v2.
 - **Mục đích:** Xem vía đang mặc gì, các món đã có, món đang gom và món chưa mở.
 - **Nội dung:** Vía toàn thân mặc đồ thật, tên vía, "Đang mặc 2 món"; Nút "Mặc thử"; Món đã có (nhãn "Của chủ"): chạm để mặc hoặc cởi; Món đang gom với thanh mảnh 2/3; Món chưa có: bóng mờ + một câu điều kiện; "Một món, ba dáng người": cùng món trên Khăn, Bình, Găng.
 - **Trạng thái và biến thể:** Mới có bộ khởi đầu; Có món vừa nhận (chấm mới); Món mùa chưa tới mùa: "Quay lại vào dịp Tết" (về sau); Hết món thường: bày bản màu; Tủ đồ đang tắt trong cài đặt: tab vẫn có, chỉ để mặc đồ đã có.
@@ -818,7 +818,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 #### 3.2 · Chi tiết món
 
-- **Ưu tiên / trạng thái:** MVP · Chưa thiết kế
+- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (2026-11-30)
 - **Mục đích:** Xem kỹ một món: chuyện của nó, cách mở, bản màu.
 - **Nội dung:** Món xoay trên vía hoặc đứng riêng; Mẩu chuyện về người để quên; Bậc: thường / hiếm / huyền thoại và cách lấy; Bản màu đã có và chưa có; Nút "Mặc" / "Cởi".
 - **Trạng thái và biến thể:** Đã có; Đang gom: thanh mảnh; Chưa có: điều kiện mở; Món cả tổ cùng nhận.
@@ -830,7 +830,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 #### 3.3 · Mặc thử
 
-- **Ưu tiên / trạng thái:** MVP · Chưa thiết kế
+- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (2026-11-30)
 - **Mục đích:** Thay đồ toàn màn hình theo từng ô trang bị.
 - **Nội dung:** Vía lớn ở giữa, đổi đồ ngay khi chạm; Các ô: đầu (ô riêng thay mũ), mặt, thân, chân, phụ kiện, nền; Nút "Mặc bộ này".
 - **Trạng thái và biến thể:** Mặc thử món chưa có (chỉ xem); Hai phụ kiện khác điểm gắn; Mũ kín đầu: bản riêng cho từng giống.

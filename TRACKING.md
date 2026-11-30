@@ -8,10 +8,10 @@
 
 <!-- SUMMARY:START -->
 - Tổng: **96** màn, trong đó **79** thuộc bản đầu.
-- Bản đầu đã thiết kế: **47/79** · đã code xong: **0/79**.
-- Theo trạng thái (mọi bản): Chưa làm 49 · Đang thiết kế 0 · Đã thiết kế 47 · Đang code 0 · Xong 0.
+- Bản đầu đã thiết kế: **49/79** · đã code xong: **0/79**.
+- Theo trạng thái (mọi bản): Chưa làm 47 · Đang thiết kế 0 · Đã thiết kế 49 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **0/19** · quyết định đã chốt: **10/17**.
-- Cập nhật lúc: 2026-11-30 12:47.
+- Cập nhật lúc: 2026-11-30 15:01.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -88,9 +88,9 @@
 
 | Mã | Màn | Bản | Trạng thái | Ghi chú |
 |---|---|---|---|---|
-| 3.1 | Tủ đồ | Bản đầu | Đã thiết kế | Bản v2 · [ảnh](shots/3.1.jpg) · [bấm thử](prototypes/v2.html) |
-| 3.2 | Chi tiết món | Bản đầu | Chưa làm |  |
-| 3.3 | Mặc thử | Bản đầu | Chưa làm |  |
+| 3.1 | Tủ đồ | Bản đầu | Đã thiết kế | Fable 9/10 · Làm lại từ v2 · [ảnh](shots/3.1.jpg) · [bấm thử](prototypes/3.1.html) |
+| 3.2 | Chi tiết món | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/3.2.jpg) · [bấm thử](prototypes/3.2.html) |
+| 3.3 | Mặc thử | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/3.3.jpg) · [bấm thử](prototypes/3.3.html) |
 | 3.3a | Bộ phối sẵn | v1.1 | Chưa làm |  |
 | 3.4 | Bộ sưu tập và các bộ đồ | v1.1 | Chưa làm |  |
 | 3.5 | Đồ theo mùa | Để sau | Chưa làm |  |
@@ -249,3 +249,9 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-11-30 (Opus): vòng 3 luồng Hội sau lượt chấm Fable (2.3: 8 · 2.3a: 7,5 · 2.5: 8 · 2.7: 8): 2.3a Khăn khoác áo choàng đeo băng tay thật (render mới); thanh thử thách có vạch ngăn, chữ cái đầu tên dưới mỗi đoạn, hai đoạn cạnh nhau không trùng màu; dải tuần ghi số buổi của cả hội mỗi ngày; 2.7 bỏ dòng Áo đội, mất mạng ẩn nút sửa; 2.5 sửa khoảng cách đáy.
 - 2026-11-30 (Opus): đánh bóng cuối luồng Hội sau lượt chấm Fable (2.3: 8,5 · 2.3a: 8 · 2.5: 8 · 2.7: 8): 2.5 nhãn hội đủ 10 người lên đầu màn; 2.3 bỏ chữ cái dưới thanh, Khoa đổi sang Găng xanh trời; 2.3a băng tay lộ rõ (giấu nhãn áo choàng), ô phóng to 140px, cảnh cao hơn; 2.7 một sân khấu cố định cho mọi trạng thái, Rời hội ghim đáy.
 - 2026-11-30: người dùng duyệt 2.3, 2.3a, 2.5, 2.7 và chốt theo đề xuất: người nghỉ phép và người góp 0 buổi vẫn nhận thưởng cả hội; người lập hội rời thì quyền chuyển cho người vào sớm nhất; chỉ người lập hội đổi tên hội; người vào giữa tuần không đổi mục tiêu tuần đó (tính từ tuần sau); 0.14b đổi sang một hội khác để không trùng Cầu Giấy do Hà lập.
+- 2026-11-30 (Opus): thiết kế xong luồng Tủ đồ: 3.1 làm lại từ v2 (chia theo vùng Đầu · Cổ và bụng · Tay · Chân, điều kiện theo danh mục 11, bộ khởi đầu, nhãn Mới, bản màu từ tuần 7, tủ đồ tắt, Bình/Găng, Một món ba dáng người), 3.2 (đã có Mặc/Cởi, đang gom, chưa có, món mốc, Băng tay cả hội, bản màu có/chưa có), 3.3 (mặc thử đổi ngay, cùng chỗ thì thay nhau, xem thử món chưa có không lưu được, khoảnh khắc riêng: Khăn hất mũ lộ băng tay, nắp Bình bật mũ đi theo, Găng nắm đấm). Render mới trong Blender (bản nháp): bộ đồ chồng thật trên rig, bản màu thật (đổi chất nỉ), kính bơi render lại bằng mesh mới. Sửa nợ: 0.14b hội vào bằng mã đổi thành Hội Tạ Nhỏ Ba Đình (Minh lập). Chờ Fable chấm.
+- 2026-11-30 (Opus): sửa luồng Tủ đồ theo lượt chấm mù Fable (3.1: 6,5 · 3.2: 6 · 3.3: 7,5): số đếm theo 12 món, Băng tay sang hàng riêng "Đồ của hội"; băng tay thấy rõ trên sân khấu chuẩn (dáng áo choàng mới, mắt mở); ảnh món góc ba phần tư to hơn, nền ô tô màu; một cách hiện món chưa có (mờ + khoá ở góc, chỉ Huyền thoại là bóng nỉ); một tên "Mặc thử"; Cởi là nút phụ, có nhãn Đang mặc; không còn nút chính bị khoá (Xem cách có, Mặc phần đã có); nhãn Mới màu hồng riêng. Chốt: món mốc vẫn về khi tủ đồ tắt (giữ im, bật lại thì thấy). 1.1 và 2.x: chạm tab Tủ đồ sang 3.1. Thêm 2 luật vào review-checklist.
+- 2026-11-30 (Opus): vòng 3 Tủ đồ sau lượt chấm Fable (3.1: 8 · 3.2: 7,5 · 3.3: 8): băng tay trên Khăn thử dáng chuẩn vẫy tay (mũ trùm vẫn che gần hết, chờ người dùng quyết chỗ đeo khác); ảnh cốc đứng thẳng, mũ thấy lưỡi trai, chìa khoá không cắt dây; 3.2 sân khấu một chiều cao, chuyện món gọn 2 dòng chạm để mở, nhãn trạng thái Chưa có / Đang mặc; 3.3 chấm nỉ trên ô có món đang mặc, hàng bản màu của món đang chọn (băng đô đổi màu thật, bản chưa có chỉ mặc thử).
+- 2026-11-30 (Opus): vòng 4 Tủ đồ (Fable 3.1: 8,5 · 3.2: 7,5 · 3.3: 8): 3.2 thẻ cao cố định, món không có hàng màu có khối Cách có (tiến độ + nghĩa của bậc), chuyện món chỉ gọn 2 dòng khi có hàng màu và có Xem thêm; ảnh chìa khoá cắt sát thẻ số 17, mũ lưỡi trai góc trên; 3.3 thêm khung Bản màu (Băng đô len, hàng màu hiện ngay), chấm nỉ xanh ngọc trên ô, nhãn bắp tay không bị cắt. Băng tay trên Khăn: chờ người dùng chọn chỗ đeo.
+- 2026-11-30 (Opus): người dùng chốt Băng tay "Hội mình" trên Khăn buộc quanh mép mũ trùm (Bình, Găng vẫn ở bắp tay). Sửa mesh trong items_d3.py (chỉ Khăn, theo bề mặt mũ trùm thật), render lại wear_d3/bangtay_khan, 3.2, 3.3 và 2.3a nhịp 2 (bỏ ô phóng to). Ghi vào danh mục 11.
+- 2026-11-30 (Opus): đánh bóng cuối Tủ đồ (Fable 3.1: 9 · 3.2: 8,5 · 3.3: 8,5): 3.2 khối Cách có gọn, món không có hàng màu thì Khăn to hơn, không còn khoảng trống trong thẻ; 3.3 hàng màu luôn có cho món đang chọn (món một màu ghi chỉ một màu, bản chưa có có khoá); nhãn Khăn buộc ở mép mũ; ảnh mũ lưỡi trai thấy lưỡi trai, ảnh băng tay là băng quấn tay.

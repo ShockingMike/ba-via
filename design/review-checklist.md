@@ -171,3 +171,7 @@ Tổng hợp từ các lượt so mù màn 0.1–0.7 và bản v2. Người dự
 - **Trên màn xã hội, nội dung của người thắng linh vật:** ở bảng tin và màn chi tiết, bạn đồng hành chỉ chiếm khoảng 15% chiều cao (≤ ~90px cạnh bong bóng). Một hành động là một thành phần: đập tay luôn là một viên thuốc (bàn tay, chữ, số ở bên phải), bài của chính mình hiện cùng viên đó nhưng không bấm được.
 - **Mỗi màn có người phải có khung hội đủ 10 người** và khung có người 0 buổi, người nghỉ có phép: tên không tràn, hình không co lại bé tí, số vẫn khớp.
 - **Một màu một nghĩa, một tuần một khung:** màu tím nhạt là "Hiếm" thì "Nghỉ có phép" dùng nhãn kem/xám trung tính; mỗi thành viên một cặp bạn đồng hành + màu riêng trong 10 người. Một khung chỉ nói về một tuần (tuần trước chỉ là một dòng trung tính, con số to là tuần này).
+
+## Tủ đồ (từ lượt chấm Fable 3.1–3.3, 2026-11-30)
+- **Món được nói tới phải thấy được trên sân khấu chuẩn:** cùng cỡ, cùng họ dáng, mắt mở. Món bị che (ví dụ băng tay dưới mũ trùm của Khăn) thì dựng một dáng chuẩn để lộ món đó, không đổi sang dáng khác cỡ hay nhắm mắt. Ảnh món đứng riêng phải là render sạch, góc ba phần tư, đọc ra đúng món (kính bơi ra kính, vương miện ra vương miện).
+- **Một cách hiện món chưa có cho cả app:** hình thật làm mờ, khoá ở một góc cố định, một dòng cách lấy; chỉ món Huyền thoại là bóng nỉ. **Không có nút chính bị khoá mà không có bước tiếp theo:** thay bằng hành động làm được ("Xem cách có", "Mặc phần đã có").
