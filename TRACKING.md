@@ -8,10 +8,10 @@
 
 <!-- SUMMARY:START -->
 - Tổng: **96** màn, trong đó **79** thuộc bản đầu.
-- Bản đầu đã thiết kế: **43/79** · đã code xong: **0/79**.
-- Theo trạng thái (mọi bản): Chưa làm 53 · Đang thiết kế 0 · Đã thiết kế 43 · Đang code 0 · Xong 0.
+- Bản đầu đã thiết kế: **47/79** · đã code xong: **0/79**.
+- Theo trạng thái (mọi bản): Chưa làm 49 · Đang thiết kế 0 · Đã thiết kế 47 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **0/19** · quyết định đã chốt: **10/17**.
-- Cập nhật lúc: 2026-11-30 09:50.
+- Cập nhật lúc: 2026-11-30 11:41.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -72,13 +72,13 @@
 | 2.1 | Hội (bảng hội) | Bản đầu | Đã thiết kế | Đã duyệt · Làm lại từ v2 · Fable 8,5/10 · [ảnh](shots/2.1.jpg) · [bấm thử](prototypes/2.1.html) |
 | 2.1a | Đập tay (khoảnh khắc) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/2.1a.jpg) · [bấm thử](prototypes/2.1a.html) |
 | 2.2 | Chi tiết bài đăng | Bản đầu | Đã thiết kế | Đã duyệt · Có bình luận (D10) · Fable 8,5/10 · [ảnh](shots/2.2.jpg) · [bấm thử](prototypes/2.2.html) |
-| 2.3 | Thử thách tuần của tổ | Bản đầu | Chưa làm |  |
-| 2.3a | Tổ làm được rồi (ăn mừng) | Bản đầu | Chưa làm |  |
+| 2.3 | Thử thách tuần của hội | Bản đầu | Đã thiết kế | Fable 8,5/10 · cảnh quạt trần là bản nháp render · [ảnh](shots/2.3.jpg) · [bấm thử](prototypes/2.3.html) |
+| 2.3a | Cả hội làm được rồi (ăn mừng) | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/2.3a.jpg) · [bấm thử](prototypes/2.3a.html) |
 | 2.4 | Streak của tổ | v1.1 | Chưa làm |  |
-| 2.5 | Thành viên | Bản đầu | Chưa làm |  |
+| 2.5 | Thành viên | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/2.5.jpg) · [bấm thử](prototypes/2.5.html) |
 | 2.5a | Hồ sơ bạn tập | v1.1 | Chưa làm |  |
 | 2.6 | Mời vào hội | Bản đầu | Đã thiết kế | Đã duyệt · Fable 9/10 · [ảnh](shots/2.6.jpg) · [bấm thử](prototypes/2.6.html) |
-| 2.7 | Cài đặt tổ | Bản đầu | Chưa làm |  |
+| 2.7 | Cài đặt hội | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/2.7.jpg) · [bấm thử](prototypes/2.7.html) |
 | 2.8 | Phòng tập của tổ | Để sau | Chưa làm |  |
 | 2.9 | Chưa có hội | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/2.9.jpg) · [bấm thử](prototypes/2.9.html) |
 | 2.10 | Mảnh ký ức (mùa truyện "Ai để quên?") | Để sau | Chưa làm |  |
@@ -244,3 +244,7 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-11-30 (Opus): vòng 3 luồng Hội theo lượt chấm lại (2.9: 8 · 2.6: 8,5 · 2.1: 7,5 · 2.1a: 8 · 2.2: 8). 2.1: tâm điểm gọn lại (khoảng 150px, số chuỗi tuần và hàng bạn đồng hành của đúng các thành viên cùng một hàng; đầu tuần dáng sẵn sàng), thấy đủ 6 dòng xếp hạng ngay màn đầu, thử thách đổi tên "Góp buổi bật quạt trần cho phòng tập". 2.2: một hàng trả lời nhanh gắn trên ô viết ở mọi trạng thái, hàng ai đã đập tay ngay trong bài, mốc hội dùng hàng bạn đồng hành của cả hội. Bài của chủ ghi "4 đập tay ›". 2.1a: hiệu ứng đập tay nằm trên nút. 2.6 hội đầy chỉ còn Xong. 2.9: bỏ chữ trên mọi hộp, nút chính sát nội dung. Chờ chấm lại.
 - 2026-11-30 (Opus): vòng 4 luồng Hội, đánh bóng sau lượt chấm (2.9: 8 · 2.6: 9 · 2.1: 8,5 · 2.1a: 8,5 · 2.2: 8,5): 2.9 bong bóng và cảnh cố định ngay dưới phụ đề ở mọi trạng thái, mất mạng giữ hai nút (chờ mạng); 2.2 bạn đồng hành cùng một vị trí, trả lời nhanh cho bài của chủ không tự khen, mốc hội có huy hiệu ngọn lửa; hàng bạn đồng hành tối đa 4 kèm "+2"; đập tay: chùm nỉ và số nảy nằm trên nút, không đè chữ.
 - 2026-11-30: người dùng duyệt 2.9, 2.6, 2.1, 2.1a, 2.2 và chốt theo đề xuất: người nghỉ có phép không tính vào mục tiêu thử thách và chuỗi hội; mục tiêu thử thách 80% tổng lời hứa (tạm); 2.6 giữ "Chia sẻ mã" (chỉ gửi mã mời qua bảng chia sẻ của máy); bài kỷ lục không ghi số kg; bình luận bị báo ẩn với người báo và báo cho người lập hội; biểu tượng đập tay là bàn tay nỉ vàng. Nợ: ô dòng tự viết ở tấm "Gửi vào hội" 1.6, tab Hội ở 1.1 chưa nối 2.1, trùng tên Hà ở 0.14b.
+- 2026-11-30 (Opus): thiết kế xong 2.3 (thử thách tuần: cảnh quạt trần trước/sau, thanh chia màu từng người, Ai góp gì không xếp hạng, ngày còn lại ghi bằng thứ, hoãn sang tuần sau), 2.3a (ăn mừng: quạt quay, bạn đồng hành cả hội chồng lên nhau với tới công tắc, ai góp cũng ghi tên, nhận Băng tay "Hội mình" sang 1.6a), 2.5 (thành viên: lời hứa và chuỗi tuần, người mới, nghỉ có phép, hội đủ 10), 2.7 (cài đặt hội: sửa tên, đổi mã, rời hội có xác nhận, áo đội Sắp có). Cảnh quạt trần render mới trong Blender (bản nháp). Sửa nợ: 1.6 tấm Gửi vào hội có ô thêm một dòng (D10); 1.1 chạm tab Hội sang 2.1; 0.14b đổi thành viên trùng tên Hà thành Ngọc. Chờ Fable chấm.
+- 2026-11-30 (Opus): sửa 2.3, 2.3a, 2.5, 2.7 theo lượt chấm mù Fable (2.3: 6,5 · 2.3a: 7 · 2.5: 6,5 · 2.7: 6). Chốt: thử thách hoãn thì tuần mới tính lại từ 0, tuần trước chỉ là một dòng trung tính. 2.3a tách hai nhịp (cảnh + tên, rồi băng tay). 2.7 có Chia sẻ mã là nút chính của thẻ mã, Rời hội thành dòng chữ hổ phách, 3 dáng Khăn mới (cầm bút dạ, chăm chú, cầm nhãn mới). Thêm khung hội 10 người, khung có người 0 buổi và nghỉ có phép, 2.7 mất mạng. Nhãn nghỉ có phép đổi sang kem trung tính. 2.1 nối sang 2.3, 2.5, 2.7. Thêm 2 luật vào review-checklist.
+- 2026-11-30 (Opus): vòng 3 luồng Hội sau lượt chấm Fable (2.3: 8 · 2.3a: 7,5 · 2.5: 8 · 2.7: 8): 2.3a Khăn khoác áo choàng đeo băng tay thật (render mới); thanh thử thách có vạch ngăn, chữ cái đầu tên dưới mỗi đoạn, hai đoạn cạnh nhau không trùng màu; dải tuần ghi số buổi của cả hội mỗi ngày; 2.7 bỏ dòng Áo đội, mất mạng ẩn nút sửa; 2.5 sửa khoảng cách đáy.
+- 2026-11-30 (Opus): đánh bóng cuối luồng Hội sau lượt chấm Fable (2.3: 8,5 · 2.3a: 8 · 2.5: 8 · 2.7: 8): 2.5 nhãn hội đủ 10 người lên đầu màn; 2.3 bỏ chữ cái dưới thanh, Khoa đổi sang Găng xanh trời; 2.3a băng tay lộ rõ (giấu nhãn áo choàng), ô phóng to 140px, cảnh cao hơn; 2.7 một sân khấu cố định cho mọi trạng thái, Rời hội ghim đáy.

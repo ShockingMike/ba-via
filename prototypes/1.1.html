@@ -353,7 +353,7 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     sc.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){toast(ts,'Bản mẫu: sang '+b.dataset.go+'.')})});
     sc.querySelectorAll('.strip').forEach(function(b){b.addEventListener('click',function(){toast(ts,'Bản mẫu: sang 6.11.')})});
     var NAME={hoi:'Hội',tudo:'Tủ đồ'},home=sc.querySelector('.navbar .tab[data-icon="homnay"]');
-    sc.addEventListener('navtab',function(e){var k=e.detail.icon;if(k==='homnay')return;toast(ts,'Bản mẫu: tab '+NAME[k]+' chưa có bản thiết kế.');clearTimeout(sc._nt);sc._nt=setTimeout(function(){TaNhoNav.select(home,true)},1500)});
+    sc.addEventListener('navtab',function(e){var k=e.detail.icon;if(k==='homnay')return;toast(ts,k==='hoi'?'Bản mẫu: sang 2.1.':'Bản mẫu: tab '+NAME[k]+' chưa có bản thiết kế.');clearTimeout(sc._nt);sc._nt=setTimeout(function(){TaNhoNav.select(home,true)},1500)});
     var orb=sc.querySelector('.navg .orb');if(orb)orb.addEventListener('click',function(){toast(ts,'Bản mẫu: tab Tôi chưa có bản thiết kế.')});
   });
 })();

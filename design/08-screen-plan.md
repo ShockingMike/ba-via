@@ -674,7 +674,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 #### 2.3 · Thử thách tuần của tổ
 
-- **Ưu tiên / trạng thái:** MVP · Chưa thiết kế
+- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (2026-11-30)
 - **Mục đích:** Chi tiết mục tiêu chung tuần này và ai đã góp bao nhiêu buổi.
 - **Nội dung:** Tên thử thách theo thế giới: "Góp vía mở quạt trần"; Thanh 13/17 buổi; Mỗi thành viên góp mấy buổi (không xếp hạng); Phần thưởng cả tổ cùng nhận; Còn mấy ngày trong tuần (ghi bằng thứ, không đồng hồ đếm ngược).
 - **Trạng thái và biến thể:** Đang chạy; Đã đủ → 2.3a; Hết tuần chưa đủ: "hoãn sang tuần sau", không có chữ thua; Mất mạng.
@@ -686,7 +686,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 #### 2.3a · Tổ làm được rồi (ăn mừng)
 
-- **Ưu tiên / trạng thái:** MVP · Chưa thiết kế
+- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (2026-11-30)
 - **Mục đích:** Ăn mừng khi cả tổ đủ buổi: phòng tập đổi khác và cả tổ cùng nhận thưởng.
 - **Nội dung:** Cảnh việc lớn xảy ra: quạt trần quay; Danh sách cả tổ, ai cũng được ghi tên; Món thưởng cả tổ cùng nhận, kể cả người góp ít.
 - **Trạng thái và biến thể:** Xem lần đầu; Xem lại từ bảng tin; Mở khi thử thách xong lúc mình vắng.
@@ -710,7 +710,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 #### 2.5 · Thành viên
 
-- **Ưu tiên / trạng thái:** MVP · Chưa thiết kế
+- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (2026-11-30)
 - **Mục đích:** Danh sách người trong tổ và vía của họ.
 - **Nội dung:** Mỗi dòng: avatar vía đang mặc đồ, tên người dùng, tên vía, lời hứa N buổi/tuần, streak; Nút "Mời bạn".
 - **Trạng thái và biến thể:** Tổ đầy (10 người); Có người mới vào; Có người đang nghỉ có phép.
@@ -745,7 +745,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 #### 2.7 · Cài đặt tổ
 
-- **Ưu tiên / trạng thái:** MVP · Chưa thiết kế
+- **Ưu tiên / trạng thái:** MVP · Đã thiết kế (2026-11-30)
 - **Mục đích:** Đổi tên tổ, rời tổ, và (về sau) đặt tên, màu cho áo đội.
 - **Nội dung:** Tên tổ; Rời tổ (có xác nhận); Đổi mã tổ (người lập tổ); Áo đội: tên và màu do tổ đặt (v1.1).
 - **Trạng thái và biến thể:** Người lập tổ; Thành viên; Xác nhận rời tổ.
