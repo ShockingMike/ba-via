@@ -539,13 +539,13 @@ document.querySelectorAll('.screen.w4b').forEach(function(sc){
   }
   /* one question per step, a tap answers and moves on after a short beat (no Tiếp per step) */
   function adv(){clearTimeout(sc._t);sc._t=setTimeout(function(){st=st==='place'?(area==='none'?'res':'level'):st==='level'?'type':'res';render()},380)}
-  function next(){toast14(sc,sc.classList.contains('warn')?'Bản mẫu: mở hướng dẫn an toàn (6.2, chưa thiết kế).':'Bản mẫu: về 1.4.')}
+  function next(){toast14(sc,sc.classList.contains('warn')?'Bản mẫu: sang 6.2.':'Bản mẫu: về 1.4.')}
   function prev(){st=st==='res'?(area==='none'?'place':'type'):st==='type'?'level':'place';render()}
   sc.querySelectorAll('.arc,.hs').forEach(function(c){c.addEventListener('click',function(){area=c.dataset.a;render();adv()})});
   sc.querySelectorAll('.lvc').forEach(function(c){c.addEventListener('click',function(){level=+c.dataset.l;render();adv()})});
   sc.querySelectorAll('.kdc').forEach(function(c){c.addEventListener('click',function(){kind=c.dataset.k;render();adv()})});
   go.addEventListener('click',next);q('.sb').addEventListener('click',prev);alt.addEventListener('click',function(){toast14(sc,'Bản mẫu: về 1.4.')});
-  q('.dgo').addEventListener('click',function(){toast14(sc,'Bản mẫu: mở hướng dẫn an toàn (6.1, chưa thiết kế).')});
+  q('.dgo').addEventListener('click',function(){toast14(sc,'Bản mẫu: sang 6.1.')});
   q('.scrim14').addEventListener('click',function(){toast14(sc,'Bản mẫu: về 1.4.')});
   render();
 });

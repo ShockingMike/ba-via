@@ -193,3 +193,12 @@ Tổng hợp từ các lượt so mù màn 0.1–0.7 và bản v2. Người dự
 - **Một chấm một nghĩa trên cùng màn:** chấm "đang chọn" của tab và chấm "cần chú ý" của dòng không được trùng kiểu.
 - **Câu an toàn về triệu chứng cấp cứu (115) nằm ở chú thích riêng hoặc tấm lời khuyên,** không nhét vào thẻ của một chỗ đau khác.
 - **Mỗi đường xuất dữ liệu dự phòng phải có đường nhập tương ứng** (chép văn bản thì phải có "Dán bản sao lưu"), cùng đợt thiết kế.
+
+## Tình huống đặc biệt (từ lượt chấm Fable 6.1–6.4, 2026-12-01)
+- **Màn an toàn mở từ nhiều chỗ phải đổi chữ theo chỗ người dùng đến** (đang tập thì "đặt tạ xuống", từ check-in thì "hôm nay chưa tập vội").
+- **Bạn đồng hành không nói chi tiết mà người dùng chưa đưa** (chọn "Đi xa" thì không nói "đi công tác").
+- **Mức tạ nhẹ đi sinh từ một luật duy nhất theo nấc tạ của phòng, và build assert.** "Một nấc" phải là đúng một nấc ở mọi bài.
+- **Câu an toàn (115, "nên đi khám") không bao giờ nằm dưới lớp mờ cuộn hay nút ghim lúc chưa cuộn.**
+- **Màn không hiện dữ liệu mà app chỉ biết sau một bước người dùng chưa làm** (ví dụ tên hội trước khi đăng nhập Google).
+- **Cách gỡ lỗi đưa ra ở màn lỗi không được làm mất dữ liệu mới hơn chính cái lỗi** (chép dữ liệu hiện tại ra trước, rồi mới khôi phục từ file cũ).
+- **Một hình một nghĩa trong cả app:** Khăn trong hộp không đồng thời là màn trống, mất mạng, màn chờ.

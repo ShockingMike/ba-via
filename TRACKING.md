@@ -8,10 +8,10 @@
 
 <!-- SUMMARY:START -->
 - Tổng: **96** màn, trong đó **79** thuộc bản đầu.
-- Bản đầu đã thiết kế: **66/79** · đã code xong: **0/79**.
-- Theo trạng thái (mọi bản): Chưa làm 30 · Đang thiết kế 0 · Đã thiết kế 66 · Đang code 0 · Xong 0.
+- Bản đầu đã thiết kế: **79/79** · đã code xong: **0/79**.
+- Theo trạng thái (mọi bản): Chưa làm 17 · Đang thiết kế 0 · Đã thiết kế 79 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **0/19** · quyết định đã chốt: **12/17**.
-- Cập nhật lúc: 2026-11-30 20:30.
+- Cập nhật lúc: 2026-11-30 22:53.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -131,22 +131,22 @@
 
 | Mã | Màn | Bản | Trạng thái | Ghi chú |
 |---|---|---|---|---|
-| 6.1 | Dừng ngay: dấu hiệu nguy hiểm | Bản đầu | Chưa làm |  |
-| 6.2 | Nên đi khám | Bản đầu | Chưa làm |  |
-| 6.3 | Xin tuần nghỉ có phép | Bản đầu | Chưa làm |  |
-| 6.4 | Quay lại sau khi vắng | Bản đầu | Chưa làm |  |
+| 6.1 | Dừng ngay: dấu hiệu nguy hiểm | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/6.1.jpg) · [bấm thử](prototypes/6.1.html) |
+| 6.2 | Nên đi khám | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/6.2.jpg) · [bấm thử](prototypes/6.2.html) |
+| 6.3 | Xin tuần nghỉ có phép | Bản đầu | Đã thiết kế | Fable 9/10 · [ảnh](shots/6.3.jpg) · [bấm thử](prototypes/6.3.html) |
+| 6.4 | Quay lại sau khi vắng | Bản đầu | Đã thiết kế | Fable 9/10 · [ảnh](shots/6.4.jpg) · [bấm thử](prototypes/6.4.html) |
 | 6.5 | Gợi ý tuần giảm tải | v1.1 | Chưa làm |  |
 | 6.6 | Bắt đầu lại sau nghỉ dài | v1.1 | Chưa làm |  |
 | 6.7 | Gợi ý giảm số buổi | v1.1 | Chưa làm |  |
-| 6.8 | Hết giai đoạn học kỹ thuật | Bản đầu | Chưa làm |  |
-| 6.9 | Mất mạng và đồng bộ | Bản đầu | Chưa làm |  |
-| 6.10 | Máy mất dữ liệu | Bản đầu | Chưa làm |  |
-| 6.11 | Nhắc sao lưu | Bản đầu | Chưa làm |  |
-| 6.12 | Buổi dở dang | Bản đầu | Chưa làm |  |
-| 6.13 | Bộ trạng thái trống | Bản đầu | Chưa làm |  |
-| 6.14 | Bộ thông báo lỗi | Bản đầu | Chưa làm |  |
-| 6.15 | Có bản mới | Bản đầu | Chưa làm |  |
-| 6.16 | Màn chờ mở app | Bản đầu | Chưa làm |  |
+| 6.8 | Hết giai đoạn học kỹ thuật | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/6.8.jpg) · [bấm thử](prototypes/6.8.html) |
+| 6.9 | Mất mạng và đồng bộ | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/6.9.jpg) · [bấm thử](prototypes/6.9.html) |
+| 6.10 | Máy mất dữ liệu | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/6.10.jpg) · [bấm thử](prototypes/6.10.html) |
+| 6.11 | Nhắc sao lưu | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/6.11.jpg) · [bấm thử](prototypes/6.11.html) |
+| 6.12 | Buổi dở dang | Bản đầu | Đã thiết kế | Fable 9/10 · [ảnh](shots/6.12.jpg) · [bấm thử](prototypes/6.12.html) |
+| 6.13 | Bộ trạng thái trống | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/6.13.jpg) · [bấm thử](prototypes/6.13.html) |
+| 6.14 | Bộ thông báo lỗi | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/6.14.jpg) · [bấm thử](prototypes/6.14.html) |
+| 6.15 | Có bản mới | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/6.15.jpg) · [bấm thử](prototypes/6.15.html) |
+| 6.16 | Màn chờ mở app | Bản đầu | Đã thiết kế | Fable 8,5/10 · chưa đẩy lên: bản mẫu nhúng logo cuối, chờ người dùng đồng ý |
 
 ## Lộ trình
 
@@ -263,3 +263,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-12-01 (Opus, đêm): thiết kế xong 5.1 (tab Tôi: bạn đồng hành mặc đồ, thẻ Tiến độ, Giữ dữ liệu: sao lưu và nối Google, chưa sao lưu, chưa thêm vào màn hình chính, chế độ nhẹ; quả cầu Tôi được chọn có vòng mực mảnh), 5.2 (sửa hồ sơ bằng tấm trượt, lưu khi xác nhận; bảng mục tiêu lấy từ cùng mẫu buổi với 1.3/4.4; đổi trình độ hai bước), 5.3 (sửa lời hứa và số phút từ tuần sau; Giữ nguyên / Thay đổi; món đang gom giữ số mảnh cũ), 5.5 (đổi tên, màu có hoàn tác, đổi bạn đồng hành có xác nhận, màu đi theo). Fable 8–8,5 sau 3 vòng. Tạm chọn chờ người dùng: lưu khi xác nhận tấm trượt; đổi bạn giữ màu, tên mới gợi ý; món đang gom giữ số mảnh cũ; số phút cũng có hiệu lực từ tuần sau; cân nặng chỉ sửa ở 4.5. Render đêm 01/12 (bản nháp, blender/out/via/night1201): kính bơi mới, bản màu nỉ thật, Khăn mặc đồ các dáng và 6 màu, hội 10 người mặc đồ, tổ hợp 3.3, phương án nắp hộp huy hiệu, rèm, nhà kho, ảnh món to hơn.
 - 2026-12-01 (Opus, đêm): thiết kế xong 5.4 (phòng tập: hai phòng, một phòng, xoá có hoàn tác, nhãn Lần trước), 5.4a (dụng cụ và mức tạ của phòng, bỏ tích thấy ngay số bài bớt đi, không xoá được phòng duy nhất), 5.7 (sức khoẻ: 7 câu sàng lọc giữ nguyên chữ 0.8, chế độ nhẹ có nút tắt, gối trái, theo dõi vùng đau, quá 14 ngày khuyên đi khám, câu 115 ở chú thích riêng; không bao giờ lên hội). Fable 8 / 8 / 8 rồi sửa nốt. Không có chia sẻ phòng (D7).
 - 2026-12-01 (Opus, đêm): thiết kế xong 5.6 (sao lưu: trong file có gì, Đã tạo file → Đã cất xong, trình duyệt không lưu được thì chép bản sao lưu), 5.6a (khôi phục từ file hoặc dán bản đã chép, máy trống không hỏi, máy có dữ liệu mặc định Gộp, file hỏng, kết quả gộp, khôi phục xong nhập lại mã hội hoặc tự nối nếu có Google), 5.8 (cài đặt: công tắc mới, nghỉ theo mục tiêu bài chính/bài phụ, tủ đồ bật tắt, kỷ lục cho hội thấy, ẩn mục máy không hỗ trợ), 5.10 (giới thiệu: ba bạn, lưu ý y tế, nguồn chính có link, dữ liệu nằm ở đâu, có bản mới). Fable 8–7,5 → 8,5. Quả cầu Tôi ở 1.1, 2.x, 3.x nối sang 5.1. Luồng 5 bản đầu đã thiết kế hết; chờ duyệt.
+- 2026-12-01 (Opus, đêm): thiết kế xong luồng 6 bản đầu: 6.1 Dừng ngay (chữ đổi theo chỗ mở, một nút Gọi 115, đỏ chỉ nghĩa cấp cứu), 6.2 Nên đi khám (lịch sử đau chung với 5.7, ba lựa chọn sau khi khám), 6.3 Xin tuần nghỉ có phép (tạm: bắt đầu 1 phép, cứ 4 tuần đủ thêm 1, tối đa 2; hết phép vẫn nghỉ được nhưng chuỗi tính lại; hội không thấy lý do), 6.4 Quay lại sau khi vắng (một luật nhẹ tạ theo nấc dụng cụ, không đếm ngày vắng), 6.8 Hết học kỹ thuật (khoảng số lần giữ nguyên), 6.9 Mất mạng, 6.10 Máy mất dữ liệu, 6.11 Nhắc sao lưu, 6.12 Buổi dở dang, 6.13 bộ màn trống, 6.14 bộ lỗi (không bao giờ đỏ, chép dữ liệu ra trước), 6.15 Có bản mới (không hiện khi đang tập), 6.16 Màn chờ (chỉ trên máy, chờ đồng ý đẩy logo). Fable 7,5–8,5 → 8–9 sau 3 vòng. Nối: 1.4b sang 6.1/6.2, 5.1 thêm Xin nghỉ có phép, 1.1 B bỏ số tuần vắng, 1.1 U buổi dở hôm qua mặc định kết thúc. Tất cả màn bản đầu đã thiết kế; chờ duyệt luồng 5 và 6. Nội dung sức khoẻ 6.1/6.2 là bản nháp chờ rà chuyên môn (D16).
