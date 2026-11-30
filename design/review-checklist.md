@@ -191,3 +191,4 @@ Tổng hợp từ các lượt so mù màn 0.1–0.7 và bản v2. Người dự
 - **Mục "Giữ nguyên" chỉ chứa thứ không đổi;** thứ thay đổi theo lựa chọn mới nằm ở mục riêng.
 - **Số trong bảng giải thích (khoảng số lần, thời gian nghỉ) sinh từ cùng nguồn với màn tập** (1.3, 4.4), không gõ tay.
 - **Một chấm một nghĩa trên cùng màn:** chấm "đang chọn" của tab và chấm "cần chú ý" của dòng không được trùng kiểu.
+- **Câu an toàn về triệu chứng cấp cứu (115) nằm ở chú thích riêng hoặc tấm lời khuyên,** không nhét vào thẻ của một chỗ đau khác.

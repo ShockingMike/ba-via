@@ -8,10 +8,10 @@
 
 <!-- SUMMARY:START -->
 - Tổng: **96** màn, trong đó **79** thuộc bản đầu.
-- Bản đầu đã thiết kế: **59/79** · đã code xong: **0/79**.
-- Theo trạng thái (mọi bản): Chưa làm 37 · Đang thiết kế 0 · Đã thiết kế 59 · Đang code 0 · Xong 0.
+- Bản đầu đã thiết kế: **62/79** · đã code xong: **0/79**.
+- Theo trạng thái (mọi bản): Chưa làm 34 · Đang thiết kế 0 · Đã thiết kế 62 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **0/19** · quyết định đã chốt: **12/17**.
-- Cập nhật lúc: 2026-11-30 19:48.
+- Cập nhật lúc: 2026-11-30 20:01.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -116,12 +116,12 @@
 | 5.1 | Tôi | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/5.1.jpg) · [bấm thử](prototypes/5.1.html) |
 | 5.2 | Sửa hồ sơ | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/5.2.jpg) · [bấm thử](prototypes/5.2.html) |
 | 5.3 | Sửa lịch tập | Bản đầu | Đã thiết kế | Fable 8,5/10 · [ảnh](shots/5.3.jpg) · [bấm thử](prototypes/5.3.html) |
-| 5.4 | Phòng tập của tôi | Bản đầu | Chưa làm |  |
-| 5.4a | Chi tiết phòng tập | Bản đầu | Chưa làm |  |
+| 5.4 | Phòng tập của tôi | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/5.4.jpg) · [bấm thử](prototypes/5.4.html) |
+| 5.4a | Chi tiết phòng tập | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/5.4a.jpg) · [bấm thử](prototypes/5.4a.html) |
 | 5.5 | Bạn đồng hành của tôi | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/5.5.jpg) · [bấm thử](prototypes/5.5.html) |
 | 5.6 | Sao lưu | Bản đầu | Chưa làm |  |
 | 5.6a | Khôi phục từ file | Bản đầu | Chưa làm |  |
-| 5.7 | Sức khoẻ và vùng đau | Bản đầu | Chưa làm |  |
+| 5.7 | Sức khoẻ và vùng đau | Bản đầu | Đã thiết kế | Fable 8/10 · [ảnh](shots/5.7.jpg) · [bấm thử](prototypes/5.7.html) |
 | 5.8 | Cài đặt | Bản đầu | Chưa làm |  |
 | 5.9 | Thông báo | v1.1 | Chưa làm |  |
 | 5.10 | Giới thiệu và lưu ý y tế | Bản đầu | Chưa làm |  |
@@ -261,3 +261,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-12-01: người dùng duyệt luồng Tiến độ 4.1–4.5, 4.7 và chốt theo đề xuất: xoá buổi có Hoàn tác và lấy lại trong 30 ngày; được xoá buổi cũ, màn xác nhận nói chuỗi ngắn lại, món đã ghép giữ nguyên, chỉ bớt một mảnh; bài chững từ 3 tuần thì giữ tạ thêm 2 buổi rồi đổi số set/số lần (chờ vợ người dùng rà cùng phần đau); Khăn mặc đồ ở 4.1 để đợt render lại ảnh đại diện. Bắt đầu luồng 5 Tôi.
 - 2026-12-01: chốt D6 (cho đổi bạn đồng hành, có xác nhận) và 5.6 Sao lưu dùng lại hình hộp đồ có sẵn, không render mới.
 - 2026-12-01 (Opus, đêm): thiết kế xong 5.1 (tab Tôi: bạn đồng hành mặc đồ, thẻ Tiến độ, Giữ dữ liệu: sao lưu và nối Google, chưa sao lưu, chưa thêm vào màn hình chính, chế độ nhẹ; quả cầu Tôi được chọn có vòng mực mảnh), 5.2 (sửa hồ sơ bằng tấm trượt, lưu khi xác nhận; bảng mục tiêu lấy từ cùng mẫu buổi với 1.3/4.4; đổi trình độ hai bước), 5.3 (sửa lời hứa và số phút từ tuần sau; Giữ nguyên / Thay đổi; món đang gom giữ số mảnh cũ), 5.5 (đổi tên, màu có hoàn tác, đổi bạn đồng hành có xác nhận, màu đi theo). Fable 8–8,5 sau 3 vòng. Tạm chọn chờ người dùng: lưu khi xác nhận tấm trượt; đổi bạn giữ màu, tên mới gợi ý; món đang gom giữ số mảnh cũ; số phút cũng có hiệu lực từ tuần sau; cân nặng chỉ sửa ở 4.5. Render đêm 01/12 (bản nháp, blender/out/via/night1201): kính bơi mới, bản màu nỉ thật, Khăn mặc đồ các dáng và 6 màu, hội 10 người mặc đồ, tổ hợp 3.3, phương án nắp hộp huy hiệu, rèm, nhà kho, ảnh món to hơn.
+- 2026-12-01 (Opus, đêm): thiết kế xong 5.4 (phòng tập: hai phòng, một phòng, xoá có hoàn tác, nhãn Lần trước), 5.4a (dụng cụ và mức tạ của phòng, bỏ tích thấy ngay số bài bớt đi, không xoá được phòng duy nhất), 5.7 (sức khoẻ: 7 câu sàng lọc giữ nguyên chữ 0.8, chế độ nhẹ có nút tắt, gối trái, theo dõi vùng đau, quá 14 ngày khuyên đi khám, câu 115 ở chú thích riêng; không bao giờ lên hội). Fable 8 / 8 / 8 rồi sửa nốt. Không có chia sẻ phòng (D7).
