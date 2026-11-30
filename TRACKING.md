@@ -10,8 +10,8 @@
 - Tổng: **96** màn, trong đó **79** thuộc bản đầu.
 - Bản đầu đã thiết kế: **39/79** · đã code xong: **0/79**.
 - Theo trạng thái (mọi bản): Chưa làm 57 · Đang thiết kế 0 · Đã thiết kế 39 · Đang code 0 · Xong 0.
-- Giai đoạn xong: **0/19** · quyết định đã chốt: **6/17**.
-- Cập nhật lúc: 2026-11-30 06:22.
+- Giai đoạn xong: **0/19** · quyết định đã chốt: **10/17**.
+- Cập nhật lúc: 2026-11-30 06:24.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -71,7 +71,7 @@
 |---|---|---|---|---|
 | 2.1 | Nhóm (bảng tổ) | Bản đầu | Đã thiết kế | Bản v2 · [ảnh](shots/2.1.jpg) · [bấm thử](prototypes/v2.html) |
 | 2.1a | Cho vía (khoảnh khắc) | Bản đầu | Chưa làm |  |
-| 2.2 | Chi tiết bài đăng | v1.1 | Chưa làm |  |
+| 2.2 | Chi tiết bài đăng | Bản đầu | Chưa làm |  |
 | 2.3 | Thử thách tuần của tổ | Bản đầu | Chưa làm |  |
 | 2.3a | Tổ làm được rồi (ăn mừng) | Bản đầu | Chưa làm |  |
 | 2.4 | Streak của tổ | v1.1 | Chưa làm |  |
@@ -79,7 +79,7 @@
 | 2.5a | Hồ sơ bạn tập | v1.1 | Chưa làm |  |
 | 2.6 | Mời vào tổ | Bản đầu | Chưa làm |  |
 | 2.7 | Cài đặt tổ | Bản đầu | Chưa làm |  |
-| 2.8 | Phòng tập của tổ | Bản đầu | Chưa làm |  |
+| 2.8 | Phòng tập của tổ | Để sau | Chưa làm |  |
 | 2.9 | Chưa có tổ | Bản đầu | Chưa làm |  |
 | 2.10 | Mảnh ký ức (mùa truyện "Ai để quên?") | Để sau | Chưa làm |  |
 | 2.11 | Chọc bạn và thi 1-1 | Để sau | Chưa làm |  |
@@ -184,12 +184,12 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 | D4 | Bóng trong gương làm mẫu cho 90 bài bằng cách nào? | Phương án thứ ba, và vía là hình riêng đặt cạnh gương để ảnh gương dùng chung cho mọi giống. | 90 chuỗi, mỗi bài một chuỗi riêng. CHƯA làm: chỉ bắt đầu khi người dùng bảo. Màn 1.4a thiết kế bằng 1 chuỗi mẫu có sẵn (chốt 2026-11-25) |
 | D5 | Tiến độ (lịch sử, biểu đồ, cân nặng) nằm ở đâu? | Trong tab Tôi. Bốn tab đã được duyệt, và tiến độ không phải việc hằng ngày. |  |
 | D6 | Có cho đổi giống vía sau khi đã nhận không? | Cho đổi có xác nhận. Tài liệu 06 đã quy định tủ đồ đi theo người. |  |
-| D7 | Chia sẻ hồ sơ phòng tập bằng cách nào sau khi đã bỏ chia sẻ ra ngoài? | Qua tổ trong app. File sao lưu vẫn chứa hồ sơ phòng nên không mất gì. Nếu chọn hướng này, bước vào tổ (0.14) nên chuyển lên trước bước tạo phòng (0.10) để người vào sau lấy được phòng ngay lần đầu. |  |
+| D7 | Chia sẻ hồ sơ phòng tập bằng cách nào sau khi đã bỏ chia sẻ ra ngoài? | Qua tổ trong app. File sao lưu vẫn chứa hồ sơ phòng nên không mất gì. Nếu chọn hướng này, bước vào tổ (0.14) nên chuyển lên trước bước tạo phòng (0.10) để người vào sau lấy được phòng ngay lần đầu. | Không chia sẻ ở bản đầu: ai cũng tự nhập phòng, 2.8 để sau, giữ thứ tự 0.10 → 0.14 (chốt 2026-11-30) |
 | D8 | Một người có được ở nhiều tổ cùng lúc không? | Một tổ ở MVP. Mô hình dữ liệu vẫn để tổ là danh sách để mở rộng sau. |  |
 | D9 | Buổi đi bộ 20–30 phút ở ngày vùng đỏ có tính là buổi đạt và cho mảnh không? | Có. Nếu không, người mệt sẽ cố tập tạ để khỏi thiệt, ngược với luật chống tập quá sức. | Không: buổi đi bộ không giữ streak, không cho mảnh, không tính thứ hạng (chốt 2026-11-25) |
-| D10 | Bài đăng trong tổ: có lời tự viết và bình luận không? | MVP chỉ thẻ tự sinh + cho vía. Nhóm đã có chỗ nói chuyện riêng; bình luận kéo theo việc kiểm duyệt và thông báo. |  |
-| D11 | Ai đặt mục tiêu thử thách tuần của tổ? | App tự đặt. Con số phần trăm chỉnh sau khi thử với nhóm thật. |  |
-| D12 | Streak tổ tính tuần đạt khi nào? | Từ 80% số người đạt, và người nghỉ có phép không tính. Tổ 3 người thì nghĩa là cả ba. |  |
+| D10 | Bài đăng trong tổ: có lời tự viết và bình luận không? | MVP chỉ thẻ tự sinh + cho vía. Nhóm đã có chỗ nói chuyện riêng; bình luận kéo theo việc kiểm duyệt và thông báo. | Có cả lời tự viết và bình luận: 2.2 Chi tiết bài đăng vào bản đầu, có xoá bình luận của mình, báo bình luận, thông báo (chốt 2026-11-30) |
+| D11 | Ai đặt mục tiêu thử thách tuần của tổ? | App tự đặt. Con số phần trăm chỉnh sau khi thử với nhóm thật. | App tự đặt theo tổng lời hứa, tỉ lệ chỉnh sau khi thử nhóm thật (chốt 2026-11-30) |
+| D12 | Streak tổ tính tuần đạt khi nào? | Từ 80% số người đạt, và người nghỉ có phép không tính. Tổ 3 người thì nghĩa là cả ba. | Tất cả mọi người trong hội đạt mục tiêu riêng (chốt 2026-11-30) |
 | D13 | Trong nhóm có ai kiêng chuyện hồn vía không? | Hỏi cả nhóm trước khi viết chữ cho onboarding. Chỉ cần một người thấy gở là đổi tên gọi. |  |
 | D14 | Có cho code phần không có giao diện (B0 thử iPhone, B1 rules engine) song song với thiết kế không? | Có. Quy tắc "chưa duyệt thiết kế thì chưa code" vẫn giữ cho mọi thứ có giao diện. | Không: thiết kế xong hết rồi mới code (chốt 2026-11-21) |
 | D15 | Các con số còn là giả định của hệ thống động lực | Giữ các con số của tài liệu, ghi vào file cấu hình, chỉnh sau vòng thử 4 tuần. |  |
@@ -238,3 +238,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-11-30: vòng 2 sửa 1.7 theo lượt chấm mù (Fable 7/10): thoát giữa chừng mời "Ghi N phút", thẻ mở đầu nhẹ lời hơn, dáng đi bộ bước dài và dáng ngồi nghỉ mới cho cả ba (khăn vắt vai thấy nếp gấp), đường nỉ dưới chân, Khăn cầm sổ nỉ khi nhập phút, mốc 20 phút có dấu tick và chùm nỉ nhỏ, nút thành "Ghi N phút" từ 20 phút, bỏ các chỗ lặp. Thêm 4 luật vào review-checklist. Chờ chấm lại.
 - 2026-11-30: vòng 3 hoàn thiện 1.7 (Fable 8,5/10): Khăn bước đi thấy rõ hai chân và mở mắt, sổ nỉ hạ xuống ngực, Bình quay ba phần tư thấy mặt, nhân vật nhỏ lại 8% và cách lề, bong bóng cùng một độ cao, dáng ngồi nghỉ to hơn, sửa chữ thẻ mở đầu và tấm dưới 20 phút, chùm nỉ toả ra xa viên nỉ.
 - 2026-11-30: người dùng duyệt 1.7 (Fable 8,5/10). Nợ: 1.1 ngày nghỉ chưa có nút sang đi bộ (1.7); dáng đi bộ, ngồi, cầm sổ mới chỉ có màu mặc định.
+- 2026-11-30: chốt D7 (không chia sẻ phòng ở bản đầu, 2.8 để sau), D10 (có lời tự viết và bình luận, 2.2 vào bản đầu), D11 (app tự đặt mục tiêu thử thách), D12 (chuỗi hội cần tất cả mọi người đạt).
