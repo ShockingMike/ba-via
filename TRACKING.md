@@ -11,7 +11,7 @@
 - Bản đầu đã thiết kế: **79/79** · đã code xong: **0/79**.
 - Theo trạng thái (mọi bản): Chưa làm 17 · Đang thiết kế 0 · Đã thiết kế 79 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **0/19** · quyết định đã chốt: **12/17**.
-- Cập nhật lúc: 2026-12-01 05:13.
+- Cập nhật lúc: 2026-12-01 05:44.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -267,3 +267,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-12-01: người dùng duyệt luồng 5 (5.1–5.8, 5.10) và luồng 6 (6.1–6.4, 6.8–6.16) theo đề xuất, kể cả các luật tạm (phép nghỉ, cách lưu, đổi bạn đồng hành, đổi số buổi, gộp khi khôi phục). Đồng ý đẩy 6.16 có logo. Sửa 1.2 (ốm: "Xin nghỉ có phép thì chuỗi tuần vẫn giữ" cho khớp 6.3), 0.4 "bảng tổ" → "bảng hội", 5.6 và 6.14 "trang web" → "app".
 - 2026-12-01: người dùng chọn render đêm 01/12: nắp hộp huy hiệu 4.7 = lid_c (nắp trên hộp "Đồ bỏ quên"); cảnh 2.3 = rèm a (vàng mù tạt) + kho b (kệ và bảng treo); thay hết render mới (kính bơi mới, màu nỉ thật, ba bạn mặc đồ đủ 6 màu) vào các màn đã duyệt, kể cả 5.5.
 - 2026-12-01 (Opus): thay render đêm 01/12 vào 16 màn đã duyệt: 1.6–1.6c (bản màu thật, kính bơi mới), 2.1–2.9 (kính bơi mới trên avatar Hà, Linh; 2.3a chồng người mặc đồ, sửa đầu Hà bị cắt ở hội 10 người), 3.3 (thêm 20 bộ mặc thử và 15 bản màu, ảnh chuyển AVIF cho vừa 1,3 MB; còn 92 bộ "chưa render"), 4.1 (Khăn mặc bộ 3.1), 5.5 (bỏ vầng màu, xem trước màu bằng hình mặc đồ thật). Fable soát mù, các lỗi do việc thay đã sửa. Chưa gắn: rèm a và kho b (2.3 cần chữ cho thử thách thứ hai), lid_c (4.7 cần nắp theo từng số huy hiệu).
+- 2026-12-01: TẠM DỪNG theo lời người dùng. Đang dở: (1) sửa Băng tay "Hội mình" (lỗi: trên Khăn là miếng đỏ chìa ra như cờ, không quấn mép mũ trùm; trên chồng người gần như không thấy), agent đã sửa dở blender/via/wardrobe_d3/items_d3.py (_bangtay_hood), chưa render xong, cần soát lại trước khi dùng; (2) làm lại cảnh 2.3a theo ý người dùng chọn "Mỗi người một góc phòng" (quạt quay, cả hội tản ra quanh phòng, mỗi người một việc; render 3D thật, không ghép ảnh), mới bắt đầu, chưa có ảnh. Bản 2.3a đang trên web vẫn là chồng người cũ.
