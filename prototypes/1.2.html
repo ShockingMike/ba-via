@@ -556,7 +556,7 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
         z=zone();sc.dataset.zone=z;var c=q('.res');
         if(z==='green'){m='rgreen';c.querySelector('b').textContent='Sức bình thường';c.querySelector('h3').textContent='Tập đúng kế hoạch';c.querySelector('p').textContent='Bài nào thấy nhẹ, '+who+' tăng tạ một nấc.';line='Ngon lành! Vào thôi chủ.';cta.textContent='Vào tập'}
         else if(z==='yellow'){m='ryellow';c.querySelector('b').textContent='Hơi mệt';c.querySelector('h3').textContent='Tập nhẹ hơn một chút';c.querySelector('p').textContent='Mỗi bài bớt 1 lượt (set), tạ giữ nguyên. Hôm nay không tăng tạ, cũng không tính là hụt.';line='Hơi mệt thì tập vừa sức thôi.';cta.textContent='Vào tập'}
-        else if(z==='sick'){m='sick';c.querySelector('b').textContent='Đang ốm';c.querySelector('h3').textContent='Nghỉ cho khoẻ đã';c.querySelector('p').textContent='Ốm có sốt thì tập không giúp gì. '+who+' ghi là nghỉ có phép, chuỗi tuần vẫn giữ.';line='Chủ uống nước ấm, ngủ sớm nhé.';cta.textContent='Nghỉ hôm nay'}
+        else if(z==='sick'){m='sick';c.querySelector('b').textContent='Đang ốm';c.querySelector('h3').textContent='Nghỉ cho khoẻ đã';c.querySelector('p').textContent='Ốm có sốt thì tập không giúp gì. Xin nghỉ có phép thì chuỗi tuần vẫn giữ.';line='Chủ uống nước ấm, ngủ sớm nhé.';cta.textContent='Nghỉ hôm nay'}
         else{toast(ts,'Bản mẫu: sang 1.2b.')}
         alt.hidden=false;alt.textContent='Trả lời lại';
       }
