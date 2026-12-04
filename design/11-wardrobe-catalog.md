@@ -25,7 +25,7 @@
 
 Ba điều cần chủ dự án biết trước khi chọn (chi tiết ở mục 8):
 1. **Số mảnh không ghi theo món.** Theo tài liệu 06, một món thường cần N mảnh, N là lời hứa tuần của từng người. "3 mảnh" của Băng đô len trên màn 0.15 là vì bản mẫu có N = 3. Món mốc và món kỷ lục không cần mảnh.
-2. **6 món thường hết ở tuần 6.** Sau đó lộ trình tuần chỉ còn bản màu (luật 6, tài liệu 06) cho tới khi có đợt món mới.
+2. **Bản màu chỉ bắt đầu sau khi gom đủ 6 món thường (người tập đều: tuần 7).** Từ lúc đó lộ trình tuần chỉ còn bản màu (luật 6, tài liệu 06) cho tới khi có đợt món mới.
 3. **Món "cả hội cùng nhận"** (màn 1.6a, 3.1) không có trong 12 món; đề xuất nằm ở mục dự bị.
 
 ## 1. Ô trang bị cho ba bạn đồng hành
@@ -191,7 +191,7 @@ Giả định tuần nào cũng đạt lời hứa. Chạm kỷ lục đầu ti�
 | Tuần 5 | Chọn 1 trong 2 món thường còn lại | 8 |
 | Tuần 6 | Món thường cuối cùng | 9 |
 | Kỷ lục đầu tiên | Tạ lon sữa tự đúc | 10 |
-| Tuần 7–11 | Bản màu của món thường đã có (xem câu hỏi 2, mục 8) | 10 |
+| Sau khi gom đủ 6 món thường (người tập đều: tuần 7–11) | Bản màu của món thường đã có (xem câu hỏi 2, mục 8) | 10 |
 | Tuần 12 | Huy chương "Tiến bộ nhất" 2009 | 11 |
 | Tuần 26 | Vương miện giấy sinh nhật | 12 |
 
@@ -215,7 +215,7 @@ Cái giá của việc có 4 món ở ô đầu: Vương miện giấy và Kính
 | Món | Ô | Hợp với bậc | Chuyện | Lưu ý |
 |---|---|---|---|---|
 | **Quạt nhựa phòng không điều hoà** | cầm tay | thường | Phòng có một cái quạt trần và mười hai người. Chiếc quạt này từng là của người đứng xa quạt trần nhất. | Dễ dựng nhất trong các món dự bị: một đĩa dẹt và một cán. Bóng dáng to, đọc tốt hơn cốc trà đá. Mặt quạt để trơn, không in quảng cáo. |
-| **Băng tay "Hội mình"** | bắp tay (ô mới, trên `upper_arm`) | hiếm · cả hội cùng nhận | Băng đội trưởng của một đội bóng phủi tan từ lâu, cả đội để lại một lúc. | Lấp chỗ trống "món cả hội cùng nhận khi xong thử thách hội". Mặc chung được với băng cổ tay. Tay Bình rất mảnh (r 0.025), cần thử. |
+| **Băng tay "Hội mình"** | bắp tay (ô mới, trên `upper_arm`) | hiếm · cả hội cùng nhận | Băng đội trưởng của một đội bóng phủi đã tan từ lâu, cả đội để lại cùng lúc. | Lấp chỗ trống "món cả hội cùng nhận khi xong thử thách hội". Mặc chung được với băng cổ tay. Tay Bình rất mảnh (r 0.025), cần thử. |
 | **Mũ bảo hiểm nửa đầu** | đầu | thường | Ai đó về bằng xe của bạn, mũ ở lại. Sáng hôm sau đi làm mới nhớ. | Rất Việt Nam, nhưng là mũ kín chóp: Khăn và Bình đội được, Găng thì không (năm ngón). Găng phải treo mũ ở khuỷu tay, tức là ba thiết kế khác nhau. |
 | **Áo mưa giấy** | thân (ô mới) | hiếm · mùa mưa | Trời tạnh trước khi tập xong, nên không ai nhớ mình có mang áo mưa. | Đã có tên trong bản v2 ("Mùa mưa mới có"). Khó nhất: nỉ không trong suốt được, áo trùm che mất khăn trùm, nắp và mào ngón, nên cần ba thiết kế riêng. Nên để sau MVP. |
 
@@ -228,7 +228,7 @@ Cái giá của việc có 4 món ở ô đầu: Vương miện giấy và Kính
 | # | Câu hỏi | Đề xuất |
 |---|---|---|
 | 1 | Chọn bộ ba mốc streak: A, B hay C (mục 4)? | A |
-| 2 | 6 món thường hết ở tuần 6. Từ tuần 7 bày bản màu (luật có sẵn), hay thêm món thường vào đợt đầu? | Giữ 12 món, tuần 7 trở đi là bản màu; đợt sau thêm 4–5 món (ưu tiên quạt nhựa) |
+| 2 | 6 món thường hết ở tuần 6. Từ tuần 7 bày bản màu (luật có sẵn), hay thêm món thường vào đợt đầu? | Giữ 12 món; bản màu bắt đầu sau khi gom đủ 6 món thường (người tập đều: tuần 7) (chốt 2026-12-04: theo số món, không theo tuần lịch); đợt sau thêm 4–5 món (ưu tiên quạt nhựa) |
 | 3 | Món "cả hội cùng nhận" có nằm trong 12 món không? Nếu có thì bỏ món nào? | Để ngoài 12 món; dùng Băng tay "Hội mình" khi làm thử thách hội |
 | 4 | Giữ tên bậc "huyền thoại" cho mốc 12 và 26 tuần, hay gọi chung là "mốc streak"? | Giữ ba bậc thường / hiếm / huyền thoại như tài liệu 06 |
 | 5 | Kỷ lục đầu tiên có gắn với một món không (tài liệu 08 đang ghi là có)? | Có: Tạ lon sữa tự đúc |
