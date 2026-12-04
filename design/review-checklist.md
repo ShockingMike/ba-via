@@ -202,3 +202,33 @@ Tổng hợp từ các lượt so mù màn 0.1–0.7 và bản v2. Người dự
 - **Màn không hiện dữ liệu mà app chỉ biết sau một bước người dùng chưa làm** (ví dụ tên hội trước khi đăng nhập Google).
 - **Cách gỡ lỗi đưa ra ở màn lỗi không được làm mất dữ liệu mới hơn chính cái lỗi** (chép dữ liệu hiện tại ra trước, rồi mới khôi phục từ file cũ).
 - **Một hình một nghĩa trong cả app:** Khăn trong hộp không đồng thời là màn trống, mất mạng, màn chờ.
+
+## Vòng 8 (từ lượt chấm Fable 1.6, 1.6a, 2.3, 2.3a, 3.2, 3.3, 2026-12-04)
+- **Soát nhãn giặt của Khăn ở mọi render mới:** nhãn trắng chìa ra ở hông trái đọc thành "miếng trắng"; render Khăn luôn giấu nhãn ra sau (`KHAN_TAG=180` hoặc `--tag 180`), không xoá bằng xử lý ảnh.
+- **Ảnh nhỏ của món phải đọc ra đúng hình món:** băng tay là một vòng kín nhìn ba phần tư thấy chữ C (không phải dải phẳng trông như cờ, cũng không phải cốc sâu); chìa khoá phải thấy rõ hình chìa (đầu tròn có lỗ, thân, răng) chứ không chỉ thẻ số trông như huy chương.
+- **Hai món cạnh nhau trên cùng một tay phải có khe hở thấy được ở cỡ điện thoại** (băng tay và băng cổ tay của Khăn), không đọc thành ba sọc của một món.
+- **Ảnh món không bị cắt ở mép ô** (mũ, huy chương): khung lại ảnh trọn món ba phần tư.
+- **Món cầm tay phải đủ to và cầm ra trước,** thấy rõ các bộ phận (hai lon, thanh giữa), không là một mẩu nằm nửa sau mũ trùm.
+- **Soát mắt ở cỡ thật:** không có viền trắng của lòng trắng lộ trên mí (lỗi decal ở chỗ mặt cong).
+- **Ảnh chụp sau khi chạm phải chờ hiệu ứng chuyển xong:** soát bằng mắt từng ảnh chạm, không có bóng mờ hai hình chồng nhau (shootpage tắt transition cho ảnh chạm).
+- **Sân khấu cố định giữa các trạng thái** của cùng màn (1.6_K, 3.2): nhân vật đứng cùng chân đế, thẻ và nút cùng toạ độ; trạng thái thiếu một thẻ thì thay bằng thẻ báo cùng khung.
+- Không viết "Buổi thứ 2" khi trên màn có chip ngày T2: dễ đọc thành Thứ Hai; dùng "2/3 buổi" như 1.1.
+- **Mức ăn mừng theo mức chuyện:** buổi thường vui vừa, kỷ lục giơ tay reo; dáng to nhất (Khăn hất mũ) để dành cho đủ tuần và mốc.
+- **Khung tĩnh giữa một hiệu ứng vẫn là một màn đủ:** có nhân vật để đuôi bong bóng chỉ vào, nút ở đúng chỗ, không bỏ trống nửa dưới; dùng render nỉ thay cho hình phẳng.
+- **Ảnh món cắt sát không để dây, đai bị cắt thẳng ở mép:** làm mờ dần mép hoặc dùng ảnh trọn món.
+- **Chuyện của món tối đa 3 dòng, cắt ở ranh giới từ** rồi thêm "…" và "Xem thêm"; mở ra thì lớn lên trong ô cố định, không đẩy nút chính xuống thanh home.
+- **Một bộ phận nhân vật nhìn từ mặt dưới (nắp Bình lật) dễ bị đọc thành mẫu khác:** giữa các màn liền nhau chọn dáng thấy cùng một mặt.
+- **Một cặp động từ cho một món, theo chỗ đeo:** Đội (mũ, băng đô, vương miện), Đeo (kính, cổ, tay), Đi (tất, dép), Cầm (đồ cầm); bỏ ra luôn là Tháo. "Mặc" chỉ dùng cho cả bộ và "Mặc thử".
+- **Món và bản màu chủ đang có lấy từ một hằng số chung cho cả luồng;** khung ở thời điểm khác thì ghi thời điểm trong chú thích.
+- **Dòng thông tin dưới khay và tab đang mở luôn theo món vừa chạm** hoặc món bong bóng đang nói tới; món một màu thì ẩn ô màu.
+- **Bong bóng là lời bạn đồng hành nói** (tối đa khoảng 32 ký tự mỗi câu), không phải ghi chú kỹ thuật kiểu "băng vẫn ở bắp tay".
+- **Thẻ trong khay ôm nội dung;** ô màu chạm được tối thiểu 44px.
+- **Thanh chia theo người:** màu đoạn thanh = màu bạn đồng hành của người đó (hội 10 người có thể trùng màu, khi đó hai đoạn cạnh nhau phải có khe hở và nhãn riêng); viên nỉ trong dòng cùng màu với đoạn thanh; nhãn dưới đoạn ≥ 12px màu mực.
+- **Câu chữ dài ra thì đo lại nút chính:** cùng toạ độ với các khung khác và không đè thanh home; bớt phần tường trống của cảnh, không đẩy nút xuống.
+- **Ảnh render dùng chung ở nhiều màn không được thay bằng bản mặc đồ cùng tên** (màn onboarding chưa có đồ); render bản mặc đồ ra tên mới rồi chỉ trỏ màn cần.
+- **Một khái niệm một từ giữa các màn liền nhau** (2.3 "Nghỉ có phép" / "Chưa tập" thì 2.3a cũng vậy), trừ câu người dùng đã duyệt.
+- **Cùng một nhân vật ở các màn liền nhau mặc cùng bộ** (Khăn của Hà có kính bơi, dép vàng ở 2.3 như ở 2.3a, 2.5), trừ khi màn có lý do riêng ghi trong chú thích.
+- **Một trạng thái một dáng:** không dùng cùng một dáng cho các bong bóng có cảm xúc khác nhau.
+- **Phần thưởng là nhân vật chính của khung nhận thưởng:** món phải chiếm đủ chỗ để đọc ra (đèn rọi, dáng khoe), không chỉ vài phần trăm khung.
+- **Số liệu trên chip và tiêu đề cùng khung phải bằng nhau** (52 phút ở cả hai), lấy từ một nguồn.
+- **Một nhãn mất mạng chuẩn cho cả app** (dải mất mạng), không thêm viên thứ hai nói lại cùng ý.

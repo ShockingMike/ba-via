@@ -219,7 +219,7 @@ Cái giá của việc có 4 món ở ô đầu: Vương miện giấy và Kính
 | **Mũ bảo hiểm nửa đầu** | đầu | thường | Ai đó về bằng xe của bạn, mũ ở lại. Sáng hôm sau đi làm mới nhớ. | Rất Việt Nam, nhưng là mũ kín chóp: Khăn và Bình đội được, Găng thì không (năm ngón). Găng phải treo mũ ở khuỷu tay, tức là ba thiết kế khác nhau. |
 | **Áo mưa giấy** | thân (ô mới) | hiếm · mùa mưa | Trời tạnh trước khi tập xong, nên không ai nhớ mình có mang áo mưa. | Đã có tên trong bản v2 ("Mùa mưa mới có"). Khó nhất: nỉ không trong suốt được, áo trùm che mất khăn trùm, nắp và mào ngón, nên cần ba thiết kế riêng. Nên để sau MVP. |
 
-**Chốt 2026-11-30 (người dùng):** Khăn buộc Băng tay "Hội mình" quanh mép mũ trùm (mũ trùm che bắp tay ở mọi dáng); Bình và Găng vẫn đeo ở bắp tay.
+**Đổi 2026-12-03 (người dùng):** Khăn cũng đeo Băng tay ở cánh tay, ngay dưới vạt mũ trùm, chỗ tay lộ ra; không buộc ở mép mũ nữa. ~~**Chốt 2026-11-30 (người dùng):** Khăn buộc Băng tay "Hội mình" quanh mép mũ trùm (mũ trùm che bắp tay ở mọi dáng); Bình và Găng vẫn đeo ở bắp tay.~~
 
 Đã cân nhắc và loại: chiếc găng tay phải (là nút thắt giữa mùa truyện của Găng, không làm món đồ), khăn mặt in hoa (trên Khăn thành khăn đội khăn), bình nước (trên Bình thành bình cầm bình; cốc trà đá đã giữ được trò đùa này ở mức nhẹ), đai lưng tập tạ và găng hở ngón của tài liệu 06 (đồ của người tập giỏi, không phải đồ bỏ quên vui).
 
