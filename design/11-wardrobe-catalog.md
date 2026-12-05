@@ -215,7 +215,7 @@ Cái giá của việc có 4 món ở ô đầu: Vương miện giấy và Kính
 | Món | Ô | Hợp với bậc | Chuyện | Lưu ý |
 |---|---|---|---|---|
 | **Quạt nhựa phòng không điều hoà** | cầm tay | thường | Phòng có một cái quạt trần và mười hai người. Chiếc quạt này từng là của người đứng xa quạt trần nhất. | Dễ dựng nhất trong các món dự bị: một đĩa dẹt và một cán. Bóng dáng to, đọc tốt hơn cốc trà đá. Mặt quạt để trơn, không in quảng cáo. |
-| **Băng tay "Hội mình"** | bắp tay (ô mới, trên `upper_arm`) | hiếm · cả hội cùng nhận | Băng đội trưởng của một đội bóng phủi đã tan từ lâu, cả đội để lại cùng lúc. | Lấp chỗ trống "món cả hội cùng nhận khi xong thử thách hội". Mặc chung được với băng cổ tay. Tay Bình rất mảnh (r 0.025), cần thử. |
+| **Băng tay "Hội mình"** | bắp tay (ô mới, trên `upper_arm`) | hiếm · cả hội cùng nhận | Băng đội trưởng của một đội bóng phủi tan rã từ lâu, cả đội cùng để lại. | Lấp chỗ trống "món cả hội cùng nhận khi xong thử thách hội". Mặc chung được với băng cổ tay. Tay Bình rất mảnh (r 0.025), cần thử. |
 | **Mũ bảo hiểm nửa đầu** | đầu | thường | Ai đó về bằng xe của bạn, mũ ở lại. Sáng hôm sau đi làm mới nhớ. | Rất Việt Nam, nhưng là mũ kín chóp: Khăn và Bình đội được, Găng thì không (năm ngón). Găng phải treo mũ ở khuỷu tay, tức là ba thiết kế khác nhau. |
 | **Áo mưa giấy** | thân (ô mới) | hiếm · mùa mưa | Trời tạnh trước khi tập xong, nên không ai nhớ mình có mang áo mưa. | Đã có tên trong bản v2 ("Mùa mưa mới có"). Khó nhất: nỉ không trong suốt được, áo trùm che mất khăn trùm, nắp và mào ngón, nên cần ba thiết kế riêng. Nên để sau MVP. |
 
