@@ -1026,6 +1026,8 @@ Song song: Đợt 5 và Đợt 7 không đụng màn của nhau trừ 5.1 và 5.
 
 ## 6. Cần người dùng
 
+> **Đã chốt 2026-12-06:** CN1 theo A, CN2 theo B. Cả hai đã vào sổ luật (12-system-rules.md R2.5–R2.6, R8.17, R17.8, R17.10, R17.35; xem mục 22 của sổ luật). Mục này không còn chặn đợt nào.
+
 Chỉ hai việc sổ luật chưa chốt mà là lựa chọn sản phẩm thật. Các chỗ hở khác ở mục 7 đều có đề xuất tạm, không cần hỏi trước khi làm.
 
 | Mã | Câu hỏi | Phương án | Đề xuất | Chặn đợt |
@@ -1035,31 +1037,30 @@ Chỉ hai việc sổ luật chưa chốt mà là lựa chọn sản phẩm th�
 
 ## 7. Lỗ hổng sổ luật
 
-Mỗi dòng: chỗ hở, kế hoạch đang tạm làm gì. Người dùng xem rồi ghi vào mục 20 của sổ luật nếu đồng ý.
+> **Đã đóng hết 2026-12-06.** Người dùng nhận đề xuất tạm của kế hoạch này cho cả 21 chỗ (L3 là CN1, L13 là CN2). Mỗi chỗ đã thành luật trong 12-system-rules.md, ghi "(chốt 2026-12-06, theo đề xuất kế hoạch màn)"; L6–L8 còn chờ người rà chuyên môn. Bảng đối chiếu L → luật nằm ở mục 22 của sổ luật. Bản bảng cũ của mục này nằm trong lịch sử git.
 
-| Mã | Luật | Chỗ hở | Kế hoạch tạm làm |
-|---|---|---|---|
-| L1 | R16.2, R12.2 | Thứ tự màn tự hiện chưa có chỗ cho các màn mới: 1.2c (R17.29), máy chỉ xem (R13.8), dải bị gỡ hoặc tự rời hội (R8.14, R8.9), 6.17 (R17.23), hỏi lại sức khoẻ sau 12 tháng (R17.11), món chờ tới Thứ Hai (R4.8), màn 1.6x chưa xem (R12.2), dải giờ máy lùi (R1.5) | Màn chặn: 6.14, 6.10, 5.6b H, 6.1 E, 6.12, 1.6x chưa xem (gồm món chờ Thứ Hai), 1.2c, 6.4, 6.8, 6.17, 2.3a, 2.1a. Dải: giờ máy lùi, bị gỡ hoặc tự rời hội, 6.15, 6.11, hỏi lại sức khoẻ 12 tháng. Vẫn tối đa một màn chặn và một dải mỗi lần mở |
-| L2 | R17.29 | "Lần mở app kế tiếp" khác với 1.2 P đã duyệt (hỏi ở đầu check-in) | 1.2c tự hiện lúc mở app; chủ bỏ qua thì 1.2 hỏi lại ở bước đầu |
-| L3 | R17.10, R8.17 | Nhãn hội của tuần chờ bác sĩ | Mục 6, CN1 |
-| L4 | R17.13, R17.20 | Mục tiêu chọn ở 0.6 (trước 0.8) có thể bị khoá sau đó; chế độ nhẹ cũng có thể bật giữa chừng (5.8 F, 6.1 H). Sổ luật không nói mục tiêu nào thay vào | Mỗi lần chế độ nhẹ bật hoặc chủ khai mang bầu mà mục tiêu đang bị khoá: hiện tấm 0.8a G cho chủ tự chọn lại trong các mục tiêu còn lại. Hết khoá thì không tự đổi lại; chủ đổi ở 5.2 |
-| L5 | R17.8, R17.13, R17.14 | "Bài hướng dẫn kỹ thuật không tạ" và "tập cơ đáy chậu" chưa có chỗ: 4.9 Thư viện là bản 1.1, và `research/exercises.json` không có bài cơ đáy chậu nào | Học động tác dùng 1.3 H (bài của buổi đầu, mở 1.4a L). Bài cơ đáy chậu cần thêm vào exercises.json kèm nguồn, qua D16; tới lúc đó 0.8a B, S chỉ nói "đi bộ nhẹ" |
-| L6 | R17.13 | Luật "bỏ bài nằm ngửa từ tuần 13" cần biết tuần thai, nhưng không có câu nào hỏi | Câu phụ 0.8 P hỏi thêm "Chủ đang ở tuần thai thứ mấy?", app tự đếm tiếp |
-| L7 | R17.13, R17.14 | Không có đường từ "đang mang bầu" sang "đã sinh" | 5.7 J có nút "Tôi đã sinh em bé", mở lại câu phụ 7 (phần đã sinh) |
-| L8 | R17.14 | Chưa có chỗ để báo són tiểu, nặng tức vùng chậu, bụng còn hở sau 8 tuần | Người sau sinh thấy thêm một dòng ở 1.4b (khung S) và 6.2 G |
-| L9 | R17.35, R17.8, R17.23, R6.7 | Sau 6.1 chọn "Đã đi khám" thì vào chế độ nào, ra theo dòng nào của R17.23, và "dặn nghỉ thêm" chọn sẵn lý do gì (R6.7 chỉ nói 6.2 chọn Chấn thương) | Theo R17.8: vào chế độ nhẹ. Ra theo dòng thứ hai của R17.23 (cùng nhóm dấu hiệu với câu 3, 4). 6.1 H có thêm "Cho tập bình thường": ra ngay, qua 2 tuần chuyển tiếp. "Dặn nghỉ thêm" chọn sẵn Ốm |
-| L10 | R17.11 | Dải hỏi lại sức khoẻ sau 12 tháng: bấm "Để sau" thì bao lâu hỏi lại? | 3 ngày, như 6.11; đưa vào bảng cấu hình |
-| L11 | R17.39, R17.44 | "Nghỉ nhiều năm thì coi là người mới" (học kỹ thuật đủ) và "trên 180 ngày: học kỹ thuật rút gọn 4 buổi" giao nhau; không có mốc "nhiều năm" | 0.6: nghỉ 6 tháng tới 2 năm theo R17.44; hơn 2 năm theo R17.39. Mốc 2 năm vào bảng cấu hình |
-| L12 | R8.15 | Người lập hội vắng 3 tuần mất quyền; khi họ quay lại có lấy lại quyền không | Không tự trả lại (bản đầu không có nút trao quyền) |
-| L13 | R2.6, Q1 | Báo đau 1–2 rồi dừng vẫn có mảnh | Mục 6, CN2 |
-| L14 | R15.1, F8 | R15.1 viết "Nút chính 'Chia sẻ mã'" mà không nói màn nào; F8 lại muốn 0.14a có nút chính "Tiếp" | R15.1 áp cho 2.6; 0.14a theo F8 ("Chia sẻ mã" là nút phụ). Nên ghi rõ phạm vi trong R15.1 |
-| L15 | R4.8, R12.2 | Món chờ tới Thứ Hai: chưa nói 1.6a và 1.6b chạy lúc nào | 1.6 Y báo lúc đầy thanh; 1.6a M rồi 1.6b chạy ở lần mở app đầu tiên từ 00:00 Thứ Hai, trong hàng chạy lại của R12.2 |
-| L16 | R17.27 | Đau 9–10: "vẫn đi bộ nhẹ được nếu vùng đau không cản" nhưng không nói vùng nào cản | Để chủ tự quyết: nút "Đi bộ nhẹ, nếu chỗ đau không cản" |
-| L17 | R13.8 | Máy cũ đang có buổi tập dở thì thành "chỉ xem" lúc nào | Buổi đang mở được tập xong và gửi như thường, rồi máy mới khoá thành chỉ xem |
-| L18 | R8.4, mục 19 | Tên hội dài tối đa bao nhiêu chưa có trong bảng cấu hình (bản mẫu 0.14a, 2.7 đang để 16) | 16 ký tự, thêm vào bảng cấu hình |
-| L19 | R6.10, R17.10 | Tuần chờ bác sĩ có tính là "tuần ốm" để mời 6.2 ở tuần thứ hai liền không | Không: người này đã được mời đi khám ở 0.8a và 6.1 |
-| L20 | R17.33–R17.35, R17.28 | Mở 6.1 từ một nút "Dừng ngay" trơn thì app không biết chủ thuộc nhóm nào, mà R17.35 (chỉ đi bộ tới khi đi khám) chỉ áp cho đau ngực, chóng mặt, khó thở quá mức, tim đập loạn, ngất; nhóm ba chỉ dừng chỗ đó | Mỗi nhóm ở 6.1 có một việc riêng: "Gọi 115", "Kết thúc buổi" (hai nhóm này kích hoạt R17.35), "Dừng chỗ này" (6.1 N, không kích hoạt). "Không có dấu hiệu nào, quay lại" không kích hoạt gì. Đi từ "Ngực" ở 1.2a, 1.4b thì coi là nhóm gọi 115 |
-| L21 | R14.4, R14.5 | "Khôi phục dữ liệu chỉ hiện sau khi đã cài" nằm trong mục iPhone; chưa rõ áp cho Android không | Chỉ áp cho iPhone (0.1 A); Android vẫn hiện dòng lấy lại dữ liệu trong trình duyệt |
+| Mã | Luật nay ghi ở |
+|---|---|
+| L1 | R16.2 (kèm R8.9, R8.14, R12.2, R13.8) |
+| L2 | R17.29 |
+| L3 | CN1: R8.17, R17.8, R17.10, R17.35 |
+| L4 | R17.20, R17.13 |
+| L5 | R17.8, R17.13, R17.14 |
+| L6, L7 | R17.13 |
+| L8 | R17.14 |
+| L9 | R17.35, R6.7, R6.8 |
+| L10 | R17.11 |
+| L11 | R17.39, R17.44 |
+| L12 | R8.15 |
+| L13 | CN2: R2.5, R2.6 |
+| L14 | R15.1 |
+| L15 | R4.8, R12.2 |
+| L16 | R17.27 |
+| L17 | R13.8 |
+| L18 | R8.4 |
+| L19 | R6.10, R17.10 |
+| L20 | R17.34 |
+| L21 | R14.4 |
 
 ## 8. Màn không cần sửa
 

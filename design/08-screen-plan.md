@@ -943,7 +943,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 5)
 - **Mục đích:** Xem lại, sửa hoặc xoá một buổi: từng bài, từng set, buổi được tính thế nào.
 - **Nội dung:** Đầu màn: tên, ngày, phòng, số phút, chip "Trước buổi" và "Sau buổi" (chạm để sửa câu trả lời 1.5), dòng "tính gì"; Mỗi bài một thẻ, set là viên số lần; Sửa ở góc trên: chạm set để chỉnh, thêm và xoá set, "Lưu thay đổi"; Dòng "Sửa số không tạo kỷ lục hay quà mới."; Xoá là dòng chữ cuối danh sách.
-- **Trạng thái và biến thể:** A buổi thường; B buổi có kỷ lục; C buổi rút gọn; D, G buổi báo đau rồi dừng: tính 1 buổi, có 1 mảnh; E, H, I đang sửa; K huỷ khi đang có thay đổi; F, J xác nhận xoá: thêm "Huy hiệu và quà đã nhận vẫn giữ." và "Lấy lại trong 30 ngày ở Cài đặt › Buổi đã xoá."; L buổi đi bộ (mới); M hỏi lại khi số nhảy quá 2 nấc (mới).
+- **Trạng thái và biến thể:** A buổi thường; B buổi có kỷ lục; C buổi rút gọn; D, G buổi báo đau rồi dừng: tính 1 buổi, có 1 mảnh nếu đau từ mức 3 (hoặc nhói, tê, lan) hoặc kết thúc qua 6.1, báo 1–2 rồi dừng thì không có mảnh (R2.6); E, H, I đang sửa; K huỷ khi đang có thay đổi; F, J xác nhận xoá: thêm "Huy hiệu và quà đã nhận vẫn giữ." và "Lấy lại trong 30 ngày ở Cài đặt › Buổi đã xoá."; L buổi đi bộ (mới); M hỏi lại khi số nhảy quá 2 nấc (mới).
 - **Vào từ:** 4.2; 1.1 D. **Đi tới:** → 4.4, → 4.2, → 5.8a.
 - **Khoảnh khắc của vía:** Không có bạn đồng hành.
 - **Hình cần làm:** Không cần hình mới.

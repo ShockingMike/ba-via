@@ -33,7 +33,7 @@ Ngày: 2026-12-06. **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `C
 | Kế hoạch buổi | Danh sách bài app ra cho buổi, sau khi đã chỉnh theo check-in, thời lượng và đổi bài |
 | Buổi trọn | Buổi kết thúc theo đường thường, tức là sau bài cuối của kế hoạch buổi |
 | Buổi dừng | Buổi kết thúc trước bài cuối, khi đã xong ít nhất 1 bài |
-| Buổi dừng vì an toàn | Buổi dừng mà trong buổi đó chủ đã báo đau ở 1.4b, hoặc buổi kết thúc qua 6.1 |
+| Buổi dừng vì an toàn | Buổi dừng mà trong buổi đó chủ đã báo đau ở 1.4b từ mức 3 trở lên (hoặc đau nhói, tê, lan ở mức nào cũng vậy), hoặc buổi kết thúc qua 6.1 (R2.6) |
 | Nháp | Buổi đã mở nhưng chưa xong bài nào |
 | Buổi tính | Buổi tạ được tính vào lời hứa tuần (R2.1–R2.3) |
 | Tập thêm | Buổi tạ không được tính: vượt N trong tuần, hoặc là buổi thứ hai trong ngày. Vẫn ghi vào lịch sử |
@@ -67,8 +67,13 @@ Ngày: 2026-12-06. **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `C
 - **R2.2** Mỗi ngày tối đa 1 buổi tính. Chỉ buổi tạ đã tính mới chiếm suất trong ngày; đi bộ và nháp không chiếm. Buổi tạ thứ hai trong ngày là Tập thêm: vào lịch sử, không tính vào lời hứa, không có mảnh. [CLAUDE, Q6]
 - **R2.3** Mỗi tuần tối đa N buổi tính, với N là lời hứa của tuần đó. Buổi tính xếp theo giờ bắt đầu; từ buổi thứ N+1 là Tập thêm. [Q8, Q14, Q19, 06]
 - **R2.4** Buổi trọn có mảnh (R4.2). Buổi rút gọn 3 bài do check-in vẫn là buổi trọn nếu đi hết 3 bài đó. [06, CLAUDE]
-- **R2.5** Buổi dừng (bấm "Xong buổi tại đây" ở 1.4g, hoặc tự kết thúc ở R2.8) tính 1 buổi: giữ chuỗi, tính vào lời hứa tuần. Buổi tự bỏ dở thì không có mảnh. [CLAUDE]
-- **R2.6** (đổi 2026-12-06) Buổi dừng vì an toàn có mảnh như buổi trọn: dừng sau khi đã báo đau ở 1.4b trong chính buổi đó, hoặc kết thúc qua 6.1. Không ai được thưởng vì giấu đau. [Q1]
+- **R2.5** Buổi dừng (bấm "Xong buổi tại đây" ở 1.4g, hoặc tự kết thúc ở R2.8) tính 1 buổi: giữ chuỗi, tính vào lời hứa tuần. Buổi tự bỏ dở thì không có mảnh. Buổi dừng mà trong buổi chỉ báo đau âm ỉ mức 1–2 cũng là tự bỏ dở. [CLAUDE; chốt 2026-12-06 (CN2): phần mức 1–2]
+- **R2.6** (đổi 2026-12-06) Buổi dừng vì an toàn có mảnh như buổi trọn. Buổi dừng là vì an toàn khi có một trong ba điều sau trong chính buổi đó:
+  - đã báo đau ở 1.4b từ mức 3 trở lên;
+  - đã báo đau nhói, buốt, tê hoặc lan, ở mức nào cũng vậy;
+  - buổi kết thúc qua 6.1.
+  
+  Không ai được thưởng vì giấu đau, và cũng không ai lấy được mảnh bằng cách báo "hơi ê" rồi dừng: báo từ mức 3 kéo theo hạ tạ ở buổi sau (R17.31), còn mức 1–2 thì không. [Q1; chốt 2026-12-06 (CN2): ngưỡng mức 3]
 - **R2.7** Dừng vì an toàn khi chưa xong bài nào thì vẫn là nháp (R2.1): không tính, không có mảnh. App không coi đó là thất bại và hỏi thăm một câu ở lần mở sau. [mới, theo 08 mục 6.1]
 - **R2.8** (đổi 2026-12-06) Tự kết thúc:
   - Buổi đã xong ít nhất 1 bài mà 3 tiếng **(cấu hình)** không ghi set thì tự kết thúc.
@@ -134,6 +139,8 @@ Ngày: 2026-12-06. **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `C
 - **R4.8** Trần cứng: mỗi tuần tối đa 1 lần thanh đầy, tức 1 món thường hoặc 1 bản màu.
 
   Nếu có mảnh làm đầy thanh lần thứ hai trong cùng tuần, món đó chờ, tới 00:00 Thứ Hai tuần sau mới vào tủ. Món mốc, món kỷ lục và băng tay nằm ngoài trần này. [CLAUDE, F1, 11]
+
+  Món chờ: 1.6 báo ngay lúc thanh đầy rằng món về tủ vào Thứ Hai. 1.6a rồi 1.6b chạy ở lần mở app đầu tiên từ 00:00 Thứ Hai, trong hàng chạy lại của R12.2. (chốt 2026-12-06, theo đề xuất kế hoạch màn)
 - **R4.9** Mảnh không bao giờ mất và không có hạn. Tuần hụt, tuần nghỉ, vắng lâu: mảnh đã có vẫn còn đó. Ngoại lệ duy nhất là xoá buổi (R12.4). [06, CLAUDE]
 - **R4.10** Mảnh nhận trong lúc chủ chưa chọn món kế tiếp vẫn được giữ, và cộng vào món ngay khi chọn (vẫn theo R4.8). 1.1 và 3.1 có thẻ "Chọn món kế tiếp". [F4]
 - **R4.11** Thứ tự món:
@@ -240,10 +247,11 @@ Ngày: 2026-12-06. **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `C
 - **R6.7** Ốm hay chấn thương khi còn phép thì dùng phép như R6.2.
   - Check-in 1.2 "Đang ốm, có sốt" có hai nút. "Nghỉ hôm nay" về 1.1 và không tốn gì. "Xin nghỉ cả tuần" sang 6.3, chọn sẵn lý do Ốm.
   - "Bác sĩ dặn nghỉ thêm" ở 6.2 sang 6.3, chọn sẵn lý do Chấn thương.
+  - "Dặn nghỉ thêm" sau 6.1 cũng mở 6.3, chọn sẵn lý do Ốm, nhưng không tốn phép: chủ vẫn đang chờ được cho tập, nên tuần đó tính theo R17.10 (xem R17.35). (chốt 2026-12-06, theo đề xuất kế hoạch màn; mới: không tốn phép)
   
   [CLAUDE, F19, F56]
 - **R6.8** (đổi 2026-12-06) Nghỉ ốm: ốm hay chấn thương khi đã hết phép.
-  - Áp cho tuần chủ khai ốm ở 1.2 ("Đang ốm, có sốt"), hoặc tuần bác sĩ dặn nghỉ (6.2).
+  - Áp cho tuần chủ khai ốm ở 1.2 ("Đang ốm, có sốt"), hoặc tuần bác sĩ dặn nghỉ (6.2). "Dặn nghỉ thêm" sau 6.1 thì theo R17.10, không theo luật này.
   - Chuỗi riêng đứng yên, không tốn phép.
   - Tuần đó không có mảnh, kể cả cho buổi có tập (R6.9).
   - Hội thấy nhãn "Nghỉ ốm". Người đó không bị tính vào mục tiêu và chuỗi hội tuần đó.
@@ -251,7 +259,7 @@ Ngày: 2026-12-06. **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `C
   
   D16 xem câu chữ của khung "Nghỉ ốm". [Q2]
 - **R6.9** Buổi tập trong tuần Nghỉ ốm vẫn vào lịch sử và vẫn góp vào thanh thử thách (tối đa N), nhưng không có mảnh. Có đủ N buổi tính thì tuần vẫn là tuần đạt (chuỗi +1), vẫn không có mảnh. Đây là cái giá để khai ốm không thành cách giữ chuỗi miễn phí. (Người dùng xác nhận 2026-12-06: tuần Nghỉ ốm không có mảnh, kể cả cho buổi có tập.) [Q2; mới: phần đủ N]
-- **R6.10** Số tuần Nghỉ ốm liền nhau không giới hạn, nhưng tuần nào cũng phải khai lại. Từ tuần ốm thứ hai liền, app mời xem 6.2 (nên đi khám). [Q2; mới: khai lại mỗi tuần]
+- **R6.10** Số tuần Nghỉ ốm liền nhau không giới hạn, nhưng tuần nào cũng phải khai lại. Từ tuần ốm thứ hai liền, app mời xem 6.2 (nên đi khám). Tuần chờ bác sĩ (R17.10) không được đếm là tuần ốm cho lời mời này, vì người đó đã được mời đi khám ở 0.8a hoặc 6.1. [Q2; mới: khai lại mỗi tuần; chốt 2026-12-06, theo đề xuất kế hoạch màn: phần tuần chờ bác sĩ]
 - **R6.11** Hết phép mà nghỉ vì lý do khác (đi xa, bận):
   - 6.3 vẫn ghi được "Tuần nghỉ": một nút, ghi ngay. Tấm tóm tắt ghi "Tuần nghỉ", không ghi "Nghỉ có phép".
   - Đây là tuần thường có nhãn "Nghỉ" (R5.3).
@@ -286,8 +294,9 @@ Ngày: 2026-12-06. **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `C
   - Dài tối đa 16 ký tự **(cấu hình)**, không trùng với ai trong hội. 0.14b kiểm tra chuyện này.
   - Bạn đồng hành và màu thì được trùng. 0.14b gợi ý nhẹ: "Hội đã có một Khăn Bạc hà, chủ đổi màu không?"
   - Mọi màn phân biệt người bằng tên, không bằng màu.
+  - Tên hội (0.14a, 2.7) cũng dài tối đa 16 ký tự **(cấu hình)**. (chốt 2026-12-06, theo đề xuất kế hoạch màn)
   
-  [F31, Q21a, F53]
+  [F31, Q21a, F53, F50]
 - **R8.5** Lập hoặc vào hội cần có mạng. Đã lập hay vào hội rồi thì onboarding không lùi về bước lập hay vào nữa. [08, F8]
 - **R8.6** Người vào giữa tuần không làm đổi mục tiêu của tuần đó. Tuần vào là tuần làm quen với hội (R7.3). [CLAUDE, Q7]
 - **R8.7** Đang vắng:
@@ -302,7 +311,7 @@ Ngày: 2026-12-06. **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `C
   - Từ Thứ Hai sau thì tính như thường.
   
   [Q4; mới: luật cho tuần quay lại]
-- **R8.9** Vắng 8 tuần liền **(cấu hình)** (0 buổi tính, không đồng bộ) thì tự rời hội. [Q4]
+- **R8.9** Vắng 8 tuần liền **(cấu hình)** (0 buổi tính, không đồng bộ) thì tự rời hội. Người đó được báo bằng một dải ở lần mở app sau (R16.2). [Q4; chốt 2026-12-06, theo đề xuất kế hoạch màn: phần dải báo]
 - **R8.10** Rời hội (2.7, có xác nhận):
   - Người rời vẫn được tính tới hết tuần đó, cả mục tiêu lẫn chuỗi hội, như chưa rời.
   - Bài cũ vẫn giữ dưới tên họ.
@@ -324,22 +333,23 @@ Ngày: 2026-12-06. **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `C
   
   [CLAUDE, Q5; mới: luật vào lại]
 - **R8.13** Quyền người lập hội: đổi tên hội, đổi mã, gỡ thành viên ở 2.5 (có xác nhận), xử lý báo cáo (R10.5). Không ai khác có các quyền này. [CLAUDE, Q4]
-- **R8.14** Người bị gỡ được báo ở lần mở app sau. Nhật ký trên máy của họ không mất. Họ vào lại được nếu có mã còn dùng được; người lập hội có thể đổi mã. [Q4; mới: báo cho người bị gỡ]
+- **R8.14** Người bị gỡ được báo bằng một dải ở lần mở app sau (R16.2). Nhật ký trên máy của họ không mất. Họ vào lại được nếu có mã còn dùng được; người lập hội có thể đổi mã. [Q4; mới: báo cho người bị gỡ]
 - **R8.15** Chuyển quyền:
   - Người lập hội rời hội, hoặc vắng 3 tuần liền **(cấu hình)** (0 buổi tính, không đồng bộ), thì quyền tự sang người vào sớm nhất còn hoạt động, tức không Đang vắng.
   - Người nhận quyền được báo bằng một dải ở 2.1.
   - Nhãn "lập hội" ở 2.5 đi theo người đang giữ quyền.
+  - Người lập hội mất quyền vì vắng thì khi quay lại không tự lấy lại quyền. Bản đầu không có nút trao quyền. (chốt 2026-12-06, theo đề xuất kế hoạch màn)
   
   [CLAUDE, Q4, F35]
 - **R8.16** Người cuối cùng rời thì hội đóng và mã hết dùng. 0.14b báo mã đó đã hết dùng. Bản đầu không có nút giải tán hội. [Q4]
 - **R8.17** Nhãn trên bảng hội:
   - "Nghỉ có phép" (không ghi lý do);
-  - "Nghỉ ốm";
+  - "Nghỉ ốm" (dùng cho cả tuần chờ bác sĩ, R17.10);
   - "Nghỉ" (không phép, vẫn được tính);
   - "Tuần làm quen";
   - "Đang vắng".
   
-  [Q2, Q3, Q4, Q7, CLAUDE]
+  Hội không bao giờ thấy chi tiết sức khoẻ: không lý do nghỉ, không nhóm sàng lọc, không chế độ nhẹ, không vùng đau. [Q2, Q3, Q4, Q7, CLAUDE; chốt 2026-12-06 (CN1): nhãn của tuần chờ bác sĩ]
 
 ## 9. Hội: tuần, thử thách và chuỗi hội
 
@@ -455,7 +465,7 @@ Ngày: 2026-12-06. **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `C
 - **R12.1** Dữ liệu chia làm hai lớp. [Q15]
   - **Lịch sử luôn được tính lại:** buổi, kết quả tuần, chuỗi hiện tại, số buổi, gợi ý tạ.
   - **Sổ thưởng chỉ ghi thêm,** không thu hồi và không phát lần hai: món (kể cả bản màu và băng tay), mốc, huy hiệu, phép đã cộng, kết quả tuần của hội.
-- **R12.2** Phần thưởng được ghi vào sổ ngay lúc buổi kết thúc: lúc bấm Xong buổi, khi kết thúc ở 1.4g hay 6.1, hoặc khi buổi tự kết thúc. Các màn 1.6x chỉ trình chiếu. Màn nào chưa xem thì chạy lại ở lần mở app sau. [F4]
+- **R12.2** Phần thưởng được ghi vào sổ ngay lúc buổi kết thúc: lúc bấm Xong buổi, khi kết thúc ở 1.4g hay 6.1, hoặc khi buổi tự kết thúc. Các màn 1.6x chỉ trình chiếu. Màn nào chưa xem thì vào hàng chạy lại, hiện ở lần mở app sau theo thứ tự của R16.2. Món chờ tới Thứ Hai (R4.8) cũng vào hàng này. [F4; chốt 2026-12-06, theo đề xuất kế hoạch màn: hàng chạy lại]
 - **R12.3** Xoá buổi là xoá mềm: có Hoàn tác, và lấy lại được trong 30 ngày **(cấu hình)** ở dòng "Buổi đã xoá (n)" của 5.8. Được xoá cả buổi cũ. [CLAUDE, F10]
 - **R12.4** Khi xoá một buổi:
   - Kết quả tuần và chuỗi được tính lại.
@@ -512,7 +522,7 @@ Ngày: 2026-12-06. **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `C
   [CLAUDE, Q5, Q4]
 - **R13.8** Nối Google là màn mới, đề xuất mã 5.6b (tạm, phần iOS chờ B0). [D1, Q5]
   - Có các trạng thái: nối, huỷ, lỗi, tài khoản đã gắn với hồ sơ khác (gộp theo R13.4), gỡ nối.
-  - Một tài khoản Google chỉ có một máy đang dùng. Đăng nhập trên máy mới thì máy cũ chỉ còn xem được.
+  - Một tài khoản Google chỉ có một máy đang dùng. Đăng nhập trên máy mới thì máy cũ chỉ còn xem được. Nếu máy cũ đang có buổi tập dở, buổi đó được tập xong và gửi như thường, rồi máy cũ mới khoá thành chỉ xem. Máy cũ thấy một màn báo chặn ở lần mở sau (R16.2). (chốt 2026-12-06, theo đề xuất kế hoạch màn)
   - Google không mang nhật ký chi tiết. Khôi phục chỉ bằng Google thì gợi ý tạ phải bắt đầu lại, theo cách của người "Đã tập" (R17.39).
 - **R13.9** Sao lưu: [08, CLAUDE, F36, F39, F55]
   - Xuất file JSON ở 5.6.
@@ -536,14 +546,14 @@ Ngày: 2026-12-06. **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `C
 - **R14.1** App là PWA, chạy trên iPhone và Android, và phải được cài lên màn hình chính trước khi nhập dữ liệu (0.2). Trên máy tính vẫn chặn như 0.2 hiện nay. [CLAUDE, 08, Q12]
 - **R14.2** iPhone, trong trình duyệt nhúng (Zalo, Messenger): không có "Để sau", chỉ có "Chép đường dẫn" để mở bằng Safari. [Q12]
 - **R14.3** iPhone, trong Safari: vẫn có "Để sau", kèm câu "dữ liệu sẽ không theo sang bản cài". [Q12]
-- **R14.4** "Khôi phục dữ liệu" chỉ hiện sau khi đã cài. Thẻ "Cài app" ở 5.1 dẫn qua ba bước: Sao lưu → Cài → Khôi phục. [Q12]
+- **R14.4** Trên iPhone, "Khôi phục dữ liệu" chỉ hiện sau khi đã cài. Thẻ "Cài app" ở 5.1 dẫn qua ba bước: Sao lưu → Cài → Khôi phục. Trên Android, 0.1 vẫn hiện dòng lấy lại dữ liệu ngay trong trình duyệt. [Q12; chốt 2026-12-06, theo đề xuất kế hoạch màn: phần Android]
 - **R14.5** Trên Android, 0.2 có thêm ba trạng thái: đã cài xong, trình duyệt không cài được, chủ bấm Huỷ ở hộp thoại. [F29]
 - **R14.6** App xin quyền lưu trữ bền (`storage.persist()`). B0 kiểm kết quả trả về và cách iOS xoá dữ liệu. [08]
 - **R14.7** Có bản mới thì hiện dải "Có bản mới" ở 1.1 hoặc 5.1. Không bao giờ thay bản giữa buổi tập. [08]
 
 ## 15. Lời mời
 
-- **R15.1** (đổi 2026-12-06) Nút chính "Chia sẻ mã" mở bảng chia sẻ của máy. Lời mời gồm mã mời, tên hội và địa chỉ web của app. Không có nội dung tập nào ra ngoài. [CLAUDE, Q21c]
+- **R15.1** (đổi 2026-12-06) Ở 2.6, nút chính "Chia sẻ mã" mở bảng chia sẻ của máy. Ở 0.14a (lúc vừa lập hội trong onboarding), nút chính là "Tiếp", còn "Chia sẻ mã" là nút phụ (F8). Lời mời gồm mã mời, tên hội và địa chỉ web của app. Không có nội dung tập nào ra ngoài. [CLAUDE, Q21c, F8; chốt 2026-12-06, theo đề xuất kế hoạch màn: phạm vi màn]
 - **R15.2** Mã hết dùng khi người lập hội đổi mã hoặc khi hội đóng.
   - Mã sai hoặc đã đổi: 0.14b báo "Không có hội nào có mã này, hoặc mã đã được đổi".
   - Mất mạng: 2.6 và 2.7 ghi "mã có thể đã đổi".
@@ -563,7 +573,26 @@ Ngày: 2026-12-06. **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `C
   6. 1.1.
   
   [CLAUDE, F20]
-- **R16.2** Lúc mở app, các màn tự hiện theo thứ tự ưu tiên: 6.14, 6.10, 6.1 E, 6.12, 6.4, 6.8, 2.3a, 2.1a, 6.15, 6.11. Mỗi lần mở hiện tối đa một màn chặn và một dải; màn bị dời sẽ hiện ở lần mở sau. [F20]
+- **R16.2** Lúc mở app, các màn tự hiện theo thứ tự ưu tiên dưới đây. Mỗi lần mở hiện tối đa một màn chặn và một dải; màn bị dời sẽ hiện ở lần mở sau. [F20; chốt 2026-12-06, theo đề xuất kế hoạch màn: thêm các màn mới]
+  - **Màn chặn**, theo thứ tự:
+    1. 6.14 (lỗi);
+    2. 6.10 (máy mất dữ liệu);
+    3. 5.6b khung H (máy này chỉ còn xem, R13.8);
+    4. 6.1 E (hỏi thăm sau 6.1);
+    5. 6.12 (buổi dở dang);
+    6. các màn 1.6x chưa xem, kể cả món chờ tới Thứ Hai (R12.2, R4.8);
+    7. 1.2c (chỗ đau hôm qua, R17.29);
+    8. 6.4 (quay lại sau khi vắng);
+    9. 6.8 (hết học kỹ thuật);
+    10. 6.17 (sang bài thường, R17.23);
+    11. 2.3a;
+    12. 2.1a.
+  - **Dải**, theo thứ tự:
+    1. giờ máy lùi (R1.5);
+    2. bị gỡ hoặc tự rời hội (R8.14, R8.9);
+    3. 6.15 (có bản mới);
+    4. 6.11 (nhắc sao lưu);
+    5. hỏi lại sức khoẻ sau 12 tháng (R17.11).
 - **R16.3** 1.5 là một bước riêng: chạm một lần rồi tự sang. Sửa câu trả lời được ở 1.6 hoặc 4.3. [CLAUDE, F44]
 - **R16.4** Nút lùi về màn vừa rời. Màn onboarding mở lại từ mục Tôi thì không có thanh tiến độ, nút cuối "Xong" về màn gốc. [F25, F24]
 - **R16.5** Tấm trượt lưu ngay khi bấm xác nhận. Riêng 5.3 có nút Lưu, và 4.3 có nút "Lưu thay đổi". [CLAUDE, TONG-HOP mục 5]
@@ -616,18 +645,21 @@ Chốt 2026-12-06 theo `research/02-safety-rules.md` (Q22–Q25). Người dùng
   - **Xanh:** trả lời "Không" hết. Tập bài thường, bắt đầu bằng giai đoạn học kỹ thuật (R17.41).
 - **R17.8** Nhóm đỏ:
   - 0.8a ghi "Chủ nên hỏi bác sĩ trước khi tập tạ", kèm hai nút: "Tôi đã hỏi bác sĩ, được tập" và "Tôi sẽ hỏi. Trong lúc chờ, cho tôi đi bộ".
-  - Chưa xác nhận thì chỉ có buổi đi bộ nhẹ (1.7) và bài hướng dẫn kỹ thuật không tạ.
+  - Chưa xác nhận thì chỉ có buổi đi bộ nhẹ (1.7) và bài hướng dẫn kỹ thuật không tạ. Bản đầu chưa có thư viện bài (4.9 để bản 1.1), nên "học động tác" là xem trước các bài của buổi đầu ở 1.3 và mở hướng dẫn 1.4a của từng bài, không ghi set. (chốt 2026-12-06, theo đề xuất kế hoạch màn)
   - Đã xác nhận thì vào chế độ nhẹ (R17.17).
+  - Trước khi chủ chọn, 0.8a báo luôn: "Trong lúc chờ, trong hội chủ có nhãn Nghỉ ốm. Không ai thấy lý do." (R17.10)
   
-  (chờ người rà chuyên môn xác nhận việc chỉ cho đi bộ trong lúc chờ) [Q23; người dùng chốt 2026-12-06]
+  (chờ người rà chuyên môn xác nhận việc chỉ cho đi bộ trong lúc chờ) [Q23; người dùng chốt 2026-12-06; chốt 2026-12-06 (CN1): câu báo trước]
 - **R17.9** Nhóm vàng: 0.8a ghi "Chủ nên hỏi bác sĩ khi tiện. Trong lúc chờ, chủ tập được ở chế độ nhẹ." Người này tập ngay ở chế độ nhẹ. Tiểu đường và bệnh thận đã ổn vẫn ở nhóm vàng. (chờ người rà chuyên môn xác nhận việc tiểu đường, thận được tập trước khi hỏi bác sĩ) [Q23; người dùng chốt 2026-12-06]
 - **R17.10** Tuần chờ bác sĩ: tuần chủ đang ở trạng thái "chỉ đi bộ" (nhóm đỏ chưa xác nhận, R17.8 hoặc R17.35) được xử lý như tuần Nghỉ ốm (R6.8, R6.9):
   - chuỗi riêng đứng yên, không tốn phép, không có mảnh;
   - không tính vào mục tiêu và chuỗi hội;
-  - hạn "còn kịp" ở R6.3 vẫn áp, tính từ lúc vào trạng thái này.
+  - hội thấy nhãn "Nghỉ ốm" (R8.17) ở những tuần được xử lý như trên, không thấy lý do hay chi tiết sức khoẻ nào. 0.8a và 6.1 báo trước cho chủ điều này. Tuần không còn kịp (dòng dưới) thì chủ vẫn được tính và không có nhãn;
+  - hạn "còn kịp" ở R6.3 vẫn áp, tính từ lúc vào trạng thái này;
+  - tuần này không được đếm là "tuần ốm" cho lời mời đi khám ở R6.10.
   
-  [mới: nếu không có luật này, người đang chờ bác sĩ mất chuỗi và kéo đứt chuỗi hội chỉ vì làm đúng lời app]
-- **R17.11** App không kiểm được ai đã hỏi bác sĩ thật. App ghi ngày chủ xác nhận, và hỏi lại 0.8 sau 12 tháng, hoặc khi chủ báo sức khoẻ thay đổi (kể cả ở 6.4, R17.45). [Q23]
+  [mới: nếu không có luật này, người đang chờ bác sĩ mất chuỗi và kéo đứt chuỗi hội chỉ vì làm đúng lời app; chốt 2026-12-06 (CN1): nhãn "Nghỉ ốm"; chốt 2026-12-06, theo đề xuất kế hoạch màn: không đếm cho R6.10]
+- **R17.11** App không kiểm được ai đã hỏi bác sĩ thật. App ghi ngày chủ xác nhận, và hỏi lại 0.8 sau 12 tháng, hoặc khi chủ báo sức khoẻ thay đổi (kể cả ở 6.4, R17.45). Lời hỏi lại sau 12 tháng là một dải (R16.2); chủ bấm "Để sau" thì 3 ngày **(cấu hình)** sau hỏi lại. [Q23; chốt 2026-12-06, theo đề xuất kế hoạch màn: phần "Để sau"]
 - **R17.12** Mới mổ: câu 6 "Có" thì hỏi thêm ba ý: mổ cách đây bao lâu (dưới 12 tuần hay 3–12 tháng); mổ gì (tim; thay khớp, cột sống, dây chằng; loại khác); bác sĩ mổ đã cho tập lại chưa. Lời bác sĩ mổ luôn thắng luật này. (chờ người rà chuyên môn xác nhận các mốc 12 tuần, 12 tháng) [Q23]
 
 | Mổ | Chưa được cho tập | Đã được cho tập |
@@ -637,9 +669,11 @@ Chốt 2026-12-06 theo `research/02-safety-rules.md` (Q22–Q25). Người dùng
 | 3–12 tháng: loại khác | Chưa hỏi bác sĩ mổ: nhóm vàng | Bài thường; ghi vùng mổ ở 0.9 |
 
 - **R17.13** Mang bầu: câu 7 "Có" thì hỏi đang mang bầu hay đã sinh. (chờ người rà chuyên môn xác nhận toàn bộ mục này, nhất là danh sách dấu hiệu dừng còn thiếu và mốc tuần 13) [Q22, Q23]
-  - Chưa hỏi bác sĩ sản: chỉ đi bộ và tập cơ đáy chậu, tới khi chọn "Bác sĩ đã đồng ý cho tôi tập".
+  - Đang mang bầu thì 0.8 hỏi thêm "Chủ đang ở tuần thai thứ mấy?". App tự đếm tiếp từ đó để biết lúc nào tới tuần 13. (chốt 2026-12-06, theo đề xuất kế hoạch màn) (chờ người rà chuyên môn xác nhận)
+  - Chưa hỏi bác sĩ sản: chỉ đi bộ và tập cơ đáy chậu, tới khi chọn "Bác sĩ đã đồng ý cho tôi tập". Bài cơ đáy chậu chưa có trong `research/exercises.json`: phải thêm kèm nguồn và qua D16. Tới lúc đó, app chỉ nói "đi bộ nhẹ". (chốt 2026-12-06, theo đề xuất kế hoạch màn)
   - Đã hỏi: ở chế độ nhẹ suốt thai kỳ, không có nút ra.
-  - Khoá mục tiêu "Giảm mỡ" và "Sức mạnh 3–6 lần". Không theo dõi cân nặng theo kiểu giảm cân.
+  - Khoá mục tiêu "Giảm mỡ" và "Sức mạnh 3–6 lần" (mục tiêu bị khoá thì đổi theo R17.20). Không theo dõi cân nặng theo kiểu giảm cân.
+  - Khi đã sinh, chủ bấm "Tôi đã sinh em bé" ở 5.7. App mở lại phần "đã sinh" của câu 7 rồi chuyển sang R17.14. (chốt 2026-12-06, theo đề xuất kế hoạch màn) (chờ người rà chuyên môn xác nhận)
   - Bỏ hoặc đổi các bài:
     - bài nằm ngửa từ tuần 13;
     - bài nín thở gồng nặng, bài tới kiệt sức;
@@ -650,9 +684,10 @@ Chốt 2026-12-06 theo `research/02-safety-rules.md` (Q22–Q25). Người dùng
   - Dấu hiệu phải dừng và gọi bác sĩ sản, hiện ở 1.2 và 6.1: ra máu, rỉ nước ối, cơn gò đau đều, cộng các dấu hiệu chung của 6.1.
   - Màn nói thật: "Tạ Nhỏ chưa có chương trình riêng cho bà bầu. Đây là bài nhẹ đã bỏ các động tác nên tránh."
 - **R17.14** Sau sinh: (chờ người rà chuyên môn xác nhận các mốc 6–8 tuần và 12 tuần) [Q22, Q23]
-  - Chỉ đi bộ nhẹ và tập cơ đáy chậu khi: sinh thường dưới 6 tuần; chưa khám hậu sản; hoặc mổ lấy thai mà chưa được bác sĩ cho tập.
+  - Chỉ đi bộ nhẹ và tập cơ đáy chậu khi: sinh thường dưới 6 tuần; chưa khám hậu sản; hoặc mổ lấy thai mà chưa được bác sĩ cho tập. Bài cơ đáy chậu theo cùng điều kiện ở R17.13: chưa có thì app chỉ nói "đi bộ nhẹ".
   - Sau đó: chế độ nhẹ tới ít nhất 12 tuần sau sinh. Trong thời gian này bỏ gập bụng, plank và bài nhảy.
   - Són tiểu khi tập, thấy nặng tức vùng chậu, hoặc bụng còn hở rõ sau 8 tuần: dừng bài gây ra, và gặp bác sĩ hoặc kỹ thuật viên vật lý trị liệu.
+  - Chỗ báo các dấu hiệu trên: người sau sinh thấy thêm một dòng ở 1.4b và ở 6.2. Chọn dòng đó thì dừng bài đang tập và mời gặp bác sĩ hoặc kỹ thuật viên vật lý trị liệu. (chốt 2026-12-06, theo đề xuất kế hoạch màn) (chờ người rà chuyên môn xác nhận)
   - Qua 12 tuần, đã khám và không có triệu chứng: được tập bài thường.
 - **R17.15** 0.9:
   - Câu hỏi: "12 tháng qua chủ có chấn thương, hoặc chỗ nào ở xương, khớp, gân, cơ hay đau khi vận động không?"
@@ -697,6 +732,8 @@ Chốt 2026-12-06 theo `research/02-safety-rules.md` (Q22–Q25). Người dùng
   - deadlift từ sàn;
   - bài nhảy;
   - bài gồng giữ lâu phải nín thở.
+
+  Mục tiêu bị khoá: mỗi khi chế độ nhẹ bật lên (ở 0.8a, 5.8 hay sau 6.1), hoặc chủ khai mang bầu, mà mục tiêu đang chọn bị khoá (R17.13, R17.20), app hiện tấm 0.8a khung G để chủ tự chọn lại trong các mục tiêu còn lại. Hết khoá thì app không tự đổi lại; chủ đổi ở 5.2. (chốt 2026-12-06, theo đề xuất kế hoạch màn)
 - **R17.21** Không ăn mừng kỷ lục về kg, không hiện sức nâng 1 lần ước tính. App chỉ khen số buổi, chuỗi tuần và số lần. [Q22]
 - **R17.22** Chủ thấy chế độ nhẹ đang chạy:
   - nhãn nhỏ ở 1.1;
@@ -737,7 +774,7 @@ Chốt 2026-12-06 theo `research/02-safety-rules.md` (Q22–Q25). Người dùng
 | 3–4, âm ỉ | Tập, nhưng bài dùng vùng đó hạ một nấc, biên độ ngắn hơn, không tăng tạ hôm nay |
 | 5–6, âm ỉ | Đổi sang bài cùng kiểu mà làm thử chỉ đau ở mức 0–2. Không có bài như vậy thì bỏ nhóm bài đó hôm nay |
 | 7–8, mọi kiểu | Không tập vùng đó hôm nay, mời xem 6.2. Vùng khác tập được |
-| 9–10, mọi kiểu | Hôm nay nghỉ tạ (vẫn đi bộ nhẹ được nếu vùng đau không cản), và nên đi khám. Không tốn phép (R6.7) |
+| 9–10, mọi kiểu | Hôm nay nghỉ tạ, và nên đi khám. Không tốn phép (R6.7). Có nút phụ "Đi bộ nhẹ, nếu chỗ đau không cản": app không đoán vùng nào cản, để chủ tự quyết (chốt 2026-12-06, theo đề xuất kế hoạch màn) |
 
 - **R17.28** Giữa buổi (1.4b): (chờ người rà chuyên môn xác nhận mọi ngưỡng và mức giảm 20%) [Q24; người dùng chốt thang 2026-12-06]
 
@@ -752,7 +789,7 @@ Chốt 2026-12-06 theo `research/02-safety-rules.md` (Q22–Q25). Người dùng
 | 7–8 | Dừng bài, không tập vùng đó nữa hôm nay, mời xem 6.2 | Vùng khác tập được |
 | 9–10 | Dừng bài; nút chính "Kết thúc buổi"; khuyên đi khám | Buổi tính theo R2.5–R2.7: dừng vì an toàn, có mảnh nếu đã xong ít nhất 1 bài |
 
-- **R17.29** Sáng hôm sau: mọi lần báo đau từ mức 3 trở lên, lần mở app kế tiếp hỏi đúng một câu: "Chỗ [vùng] hôm qua giờ sao rồi?" Ba lựa chọn: Hết / Như cũ / Đau hơn. [Q24]
+- **R17.29** Sáng hôm sau: mọi lần báo đau từ mức 3 trở lên, lần mở app kế tiếp hỏi đúng một câu: "Chỗ [vùng] hôm qua giờ sao rồi?" Ba lựa chọn: Hết / Như cũ / Đau hơn. Câu này là tấm 1.2c, tự hiện lúc mở app (R16.2). Chủ bỏ qua thì 1.2 hỏi lại ở bước đầu của check-in. [Q24; chốt 2026-12-06, theo đề xuất kế hoạch màn: chỗ hỏi]
   - Hết, hoặc về mức thường ngày: đi tiếp theo R17.31.
   - Như cũ hoặc đau hơn: buổi kế tiếp, vùng đó hạ thêm một nấc và bớt một set, hoặc giữ bài thay thế.
 - **R17.30** Vẫn đau sau 14 ngày dù đã chỉnh: khuyên đi khám (6.2), khoá bài nặng cho vùng đó. Bộ đếm 14 ngày chỉ chạy vào ngày có check-in, và dừng khi chủ không tập. (chờ người rà chuyên môn xác nhận mốc 14 ngày) [Q24, F14]
@@ -782,9 +819,18 @@ Chốt 2026-12-06 theo `research/02-safety-rules.md` (Q22–Q25). Người dùng
   - **Nhóm ba** (nghe "rắc", sưng nhanh, khớp lệch): dừng vùng đó, đi khám sớm.
   - Một dòng cho phụ nữ: "Mệt lạ, buồn nôn, khó thở bất thường cũng có thể là dấu hiệu tim."
   - Nút "Kết thúc buổi" vẫn lưu mọi thứ đã ghi (R2.6).
+  - Mỗi nhóm có một nút riêng, và nút cho app biết chủ thuộc nhóm nào: (chốt 2026-12-06, theo đề xuất kế hoạch màn)
+    - "Gọi 115" (nhóm gọi 115) và "Kết thúc buổi" (nhóm hai): kích hoạt R17.35;
+    - "Dừng chỗ này" (nhóm ba): chỉ dừng vùng đó, không kích hoạt R17.35;
+    - "Không có dấu hiệu nào, quay lại": không kích hoạt gì.
+  - Vào 6.1 từ nút "Ngực" ở 1.2a hoặc 1.4b thì coi như nhóm gọi 115. (chốt 2026-12-06, theo đề xuất kế hoạch màn)
 - **R17.35** Sau một lần vào 6.1 vì đau ngực, chóng mặt, khó thở quá mức, tim đập loạn hoặc ngất:
   - Lần mở app sau, kể cả khi chủ chọn "Ổn rồi", app vẫn nói "Chủ nên đi khám trước khi tập tạ lại".
-  - Chủ thành nhóm đỏ, chỉ đi bộ (R17.8, R17.10), tới khi chọn "Đã đi khám".
+  - Chủ thành nhóm đỏ, chỉ đi bộ (R17.8, R17.10), tới khi chọn "Bác sĩ cho tập" hoặc "Cho tập bình thường" ở dưới. Hội thấy nhãn "Nghỉ ốm" (R8.17, R17.10).
+  - "Đã đi khám" ở 6.1 (khung H) có ba lựa chọn: (chốt 2026-12-06, theo đề xuất kế hoạch màn)
+    - "Bác sĩ cho tập": vào chế độ nhẹ (R17.8), ra theo dòng thứ hai của R17.23 (cùng nhóm dấu hiệu với câu 3, 4 của 0.8);
+    - "Cho tập bình thường": ra ngay, qua 2 tuần chuyển tiếp (R17.25);
+    - "Dặn nghỉ thêm": sang 6.3, chọn sẵn lý do Ốm. Chủ vẫn ở trạng thái chỉ đi bộ, nên tuần đó tính theo R17.10: không tốn phép, hội thấy "Nghỉ ốm". Lần sau chủ quay lại khung H để chọn một trong hai lựa chọn trên. (mới: không tốn phép, để người nghe lời bác sĩ không thiệt hơn người chưa đi khám)
   
   [Q24; người dùng chốt 2026-12-06; mới: bỏ ngoại lệ "chóng mặt nhẹ có lý do rõ" của research/02, vì người dùng chốt "đi khám trước khi tập lại" cho cả chóng mặt]
 
@@ -810,7 +856,11 @@ Chốt 2026-12-06 theo `research/02-safety-rules.md` (Q22–Q25). Người dùng
 - **R17.38** Từ lần tập thứ ba của bài đó, theo `01-programming.md` (8–12 lần, còn 2–3 lần, tăng tạ theo double progression). Mức cuối của lần dò là mốc gốc của bài (R11.1); kỷ lục chỉ tính từ lần tập thứ ba. [Q25, Q19]
 - **R17.39** Người chọn "Đã tập": [Q25]
   - Lần đầu gặp mỗi bài chính, app hỏi "Gần đây chủ làm bài này mấy kg, mấy lần?". Bắt đầu ở mức chủ khai trừ một nấc; buổi đầu dừng khi còn 3 lần. Chủ không nhớ thì chạy quy trình dò mức (R17.36–R17.37) với cột cao.
-  - 0.6 hỏi thêm "Lần gần nhất chủ tập đều là khi nào?". Nghỉ trên 8 tuần thì áp bảng vắng lâu (R17.44). Nghỉ nhiều năm thì coi là người mới.
+  - 0.6 hỏi thêm "Lần gần nhất chủ tập đều là khi nào?".
+    - Nghỉ từ 8 tuần tới 2 năm **(cấu hình)**: áp bảng vắng lâu (R17.44), kể cả dòng "trên 180 ngày" (dò mức lại, học kỹ thuật rút gọn 4 buổi).
+    - Nghỉ hơn 2 năm: coi là người mới, chạy đủ giai đoạn học kỹ thuật (R17.41).
+    
+    (chốt 2026-12-06, theo đề xuất kế hoạch màn: mốc 2 năm)
 - **R17.40** Mỗi lần gặp một bài mới về sau (do đổi bài hay đổi phòng), riêng bài đó lại qua R17.36–R17.37 trong 2 lần tập đầu. [Q25]
 - **R17.41** Giai đoạn học kỹ thuật: (chờ người rà chuyên môn xác nhận) [Q25]
   - Xong khi đủ cả hai: 4 tuần có tập VÀ 8 buổi tạ. Tuần nghỉ có phép và tuần 0 buổi không được đếm.
@@ -836,7 +886,7 @@ Chốt 2026-12-06 theo `research/02-safety-rules.md` (Q22–Q25). Người dùng
 | 11–21 ngày | −10% | 100%; buổi đầu dừng sớm hơn 1 lần | — |
 | 22–56 ngày | −25% (làm tròn xuống nấc) | 2/3 số set trong tuần đầu | — |
 | 57–180 ngày | Một nửa mức cũ | 2 set mỗi bài; dừng khi còn 4–5 lần | Lên dần trong 2–4 tuần |
-| Trên 180 ngày | Coi như người mới: dò mức lại (R17.36–R17.37); học kỹ thuật rút gọn còn 4 buổi | 2 set | — |
+| Trên 180 ngày | Coi như người mới: dò mức lại (R17.36–R17.37); học kỹ thuật rút gọn còn 4 buổi | 2 set | Mốc "hơn 2 năm thì học kỹ thuật đủ" chỉ áp cho câu hỏi ở 0.6 (R17.39) |
 
 - **R17.45** Từ 65 tuổi thì lùi thêm một dòng của bảng R17.44. Vắng vì ốm, chấn thương hoặc mổ thì lần đầu quay lại, 6.4 hỏi hai câu: "Chỗ đau giờ sao rồi?" (dẫn sang 5.7) và "Từ lần trước tới giờ sức khoẻ chủ có gì thay đổi không?". Có thay đổi thì làm lại 0.8. [Q25]
 - **R17.46** Trong giai đoạn lên dần sau khi vắng: không có kỷ lục, không đếm chững. Màn nhắc "nghỉ ngắn không làm mất thành quả". [Q25]
@@ -881,6 +931,7 @@ Mọi số dưới đây nằm trong file cấu hình và được chỉnh sau v
 | Phép tối đa | 2 | R6.1 |
 | Số người tối đa của hội | 10 | R8.3 |
 | Tên chủ dài tối đa | 16 ký tự | R8.4 |
+| Tên hội dài tối đa | 16 ký tự | R8.4 |
 | Thành Đang vắng sau | 2 tuần | R8.7 |
 | Tự rời hội sau | 8 tuần vắng | R8.9 |
 | Vào lại hội cũ không có tuần làm quen | trong 8 tuần | R8.12 |
@@ -898,7 +949,7 @@ Mọi số dưới đây nằm trong file cấu hình và được chỉnh sau v
 | Số | Giá trị | Luật |
 |---|---|---|
 | Ngưỡng huyết áp ở câu phụ | 160/90 | R17.6 |
-| Hỏi lại sàng lọc | sau 12 tháng | R17.11 |
+| Hỏi lại sàng lọc | sau 12 tháng; "Để sau" thì hỏi lại sau 3 ngày | R17.11 |
 | Mổ | dưới 12 tuần; nhóm mổ đặc biệt trong 12 tháng | R17.12 |
 | Mang bầu: bỏ bài nằm ngửa | từ tuần 13 | R17.13 |
 | Sau sinh | chỉ đi bộ dưới 6 tuần; chế độ nhẹ tới ít nhất 12 tuần; bụng hở sau 8 tuần thì đi khám | R17.14 |
@@ -917,7 +968,7 @@ Mọi số dưới đây nằm trong file cấu hình và được chỉnh sau v
 | Nghỉ ở 6.1 trước khi gọi 115 | khoảng 10 phút | R17.34 |
 | Mức thử | 2 / 4 kg tay; 4–5 / 8 kg chân và hông; nấc máy thấp nhất / thứ hai; mốc 50 kg; thanh trống ≤15 kg; cột thấp không dùng tạ đòn 4 tuần đầu | R17.36 |
 | Dò mức | 2 lần tập đầu; 10 lần mỗi set; Nhẹ ≥5, Vừa 2–4, Nặng 0–1 lần dư; tối đa 2 nấc, 2 set | R17.37 |
-| Người "Đã tập" | trừ một nấc; buổi đầu còn 3 lần; nghỉ trên 8 tuần thì áp bảng vắng | R17.39 |
+| Người "Đã tập" | trừ một nấc; buổi đầu còn 3 lần; nghỉ 8 tuần tới 2 năm thì áp bảng vắng; hơn 2 năm thì là người mới | R17.39 |
 | Học kỹ thuật | 4 tuần có tập VÀ 8 buổi; từ 65 tuổi và chế độ nhẹ: 8 tuần và 12 buổi; thêm 2 tuần | R17.41 |
 | Chững | ít nhất 4 lần tập tính được VÀ 3 tuần có tập; buổi bị loại khi trễ từ 11 ngày; giữ thêm 2 buổi | R17.42–R17.43 |
 | Bảng vắng lâu | 0–3 / 4–10 / 11–21 (−10%) / 22–56 (−25%, 2/3 set) / 57–180 (một nửa, 2 set, còn 4–5 lần, 2–4 tuần) / trên 180 ngày (người mới, học kỹ thuật 4 buổi) | R17.44 |
@@ -942,6 +993,8 @@ Những luật ghi `[mới]` ở trên. Người dùng xem lại; muốn khác t
 | R17.10 | Tuần "chờ bác sĩ" (nhóm đỏ chỉ đi bộ) được xử lý như Nghỉ ốm, có hạn "còn kịp" | Nếu không, người làm đúng lời app mất chuỗi và kéo đứt chuỗi hội. Hạn "còn kịp" để không ai bấm "Dừng ngay" tối Chủ nhật để cứu chuỗi |
 | R17.24 | Người tự chọn chế độ nhẹ tắt lúc nào cũng được | Luật "chỉ tắt sớm khi đã hỏi bác sĩ" dành cho người vào do sàng lọc; bắt người tự chọn đi hỏi bác sĩ thì vô lý |
 | R17.35 | Sau 6.1 vì chóng mặt cũng phải đi khám trước khi tập lại; bỏ ngoại lệ "chóng mặt nhẹ có lý do rõ thì tập nhẹ 2 buổi" của research/02 | Người dùng chốt "đi khám trước khi tập lại" cho cả chóng mặt |
+| R6.7, R6.8, R17.35 | "Dặn nghỉ thêm" sau 6.1 mở 6.3 với lý do Ốm (theo L9) nhưng không tốn phép; tuần đó tính theo R17.10 | Nếu tốn phép thì người đã đi khám và được dặn nghỉ lại thiệt hơn người chưa đi khám (R17.10 không tốn phép) |
+| R17.10 | Tuần chờ bác sĩ mà không còn kịp thì không có nhãn "Nghỉ ốm", người đó vẫn được tính | Cho khớp hạn ở R6.3: nhãn chỉ đi cùng tuần thật sự được miễn |
 | R6.10 | Mỗi tuần ốm phải khai lại | Q2 không giới hạn số tuần; khai lại mỗi tuần để app biết còn ốm |
 | R7.4, R8.12, R9.1 | Vào lại hội cũ trong 8 tuần thì coi như chưa từng rời, kể từ Thứ Hai của tuần vào lại: được tính vào chuỗi hội, lời hứa trả lại vào mục tiêu | Nếu không, cứ rời tối Chủ nhật rồi vào lại sáng Thứ Hai là tuần nào cũng được miễn hội và kéo mục tiêu xuống. Chỗ còn hở: rời hẳn khỏi hội cả một tuần thì tuần đó không bị tính, vì lúc đó người ấy không phải thành viên |
 | R8.8 | Tuần quay lại sau Đang vắng thì chưa tính cho hội | Như người vào giữa tuần; mục tiêu không tăng giữa tuần |
@@ -960,7 +1013,7 @@ Những luật ghi `[mới]` ở trên. Người dùng xem lại; muốn khác t
 | 3 | **Rời rồi vào lại** (U4-04). Tối Chủ nhật tuần 9, Bảo mới 1/3, rời hội; sáng Thứ Hai vào lại bằng mã | Tuần 9: Bảo vẫn được tính tới hết tuần, nên hội hụt. Tuần 10: vào lại hội cũ trong 8 tuần nên coi như chưa từng rời. Không có tuần làm quen; Bảo được tính vào chuỗi hội, và lời hứa 3 của anh trả lại vào mục tiêu. Không né được tuần nào, mục tiêu cũng không bị kéo xuống | R8.10, R8.12, R9.1 |
 | 4 | **Gỡ người tối Chủ nhật.** Lan (người lập hội) gỡ Đức đang 0/3 lúc 22:00 Chủ nhật | Đức vẫn được tính tới hết tuần, nên chuỗi hội vẫn đứt. Gỡ người không cứu được chuỗi | R8.11, R8.13 |
 | 5 | **Xin nghỉ rồi tập đủ** (U4-05). Chi xin nghỉ có phép Thứ Hai vì ốm, Thứ Năm khoẻ lại, tập Thứ Năm, Bảy, Chủ nhật (hứa 3) | Không có nút "Huỷ nghỉ". Cả 3 buổi có mảnh và góp vào thanh. Đủ 3 nên tuần thành tuần đạt, chuỗi +1, phép trả lại. Chi không bị ép dồn buổi | R6.4, R9.4 |
-| 6 | **Dừng vì đau** (Q1). Hà hứa 3, đang bài 4/6 thì gối đau, báo đau ở 1.4b rồi dừng | Tính 1 buổi, có mảnh. Lần sau bài đó hạ một nấc (nếu đau ở mức 3–4). Nếu Hà tự bỏ dở mà không báo đau: tính 1 buổi, không có mảnh, và buổi thứ 4 trong tuần là Tập thêm, không bù mảnh | R2.6, R17.31, R2.5, R4.2 |
+| 6 | **Dừng vì đau** (Q1, CN2). Hà hứa 3, đang bài 4/6 thì gối đau, báo đau mức 4 ở 1.4b rồi dừng. Hôm khác, Hà báo "hơi ê" mức 2 rồi dừng | Lần đầu: dừng vì an toàn, tính 1 buổi, có mảnh; lần sau bài đó hạ một nấc. Lần báo mức 2 rồi dừng: tính là tự bỏ dở, tính 1 buổi, không có mảnh, và không kéo theo hạ tạ. Tự bỏ dở thì buổi thứ 4 trong tuần là Tập thêm, không bù mảnh | R2.5, R2.6, R17.31, R4.2 |
 | 7 | **Ốm khi hết phép** (Q2). Hà đã hết phép, Thứ Ba sốt 39 độ, tuần đang 0/3. Hà khai ở 1.2 rồi bấm "Xin nghỉ cả tuần" | Còn 6 ngày, thiếu 3 buổi: kịp, nên thành Nghỉ ốm. Chuỗi 7 tuần đứng yên, không tốn phép. Hội thấy "Nghỉ ốm" và mục tiêu giảm. Tuần sau vẫn ốm thì Hà khai lại, và app mời xem 6.2 | R6.8, R6.3, R9.2, R6.10 |
 | 8 | **Buổi qua đêm** (Q6). Tối Chủ nhật Hà mở buổi lúc 23:10, xong 3/6 bài thì app tắt lúc 23:40. Sáng Thứ Hai mở lại | Buổi tự kết thúc lúc 02:40 (3 tiếng không ghi set), tính cho Chủ nhật, là buổi dừng nên không có mảnh. Sáng Thứ Hai app chỉ báo lại, không tập nốt vào tuần cũ được. Nếu Hà chưa xong bài nào thì đó là nháp, quá 3 tiếng chỉ còn "Bỏ" hoặc buổi mới (tính cho Thứ Hai) | R2.8, R2.9, R1.2, R1.3 |
 | 9 | **Vào hội tối Thứ Bảy** (Q7). Thảo xong onboarding và vào hội tối Thứ Bảy, hứa 3 | Tuần này là tuần làm quen riêng và tuần làm quen với hội. Không tính vào chuỗi riêng, mục tiêu hay chuỗi hội. Buổi Chủ nhật vẫn có mảnh (Băng đô 1/3) và góp vào thanh. Chuỗi bắt đầu từ Thứ Hai | R7.1, R7.3, R9.4 |
@@ -971,3 +1024,31 @@ Những luật ghi `[mới]` ở trên. Người dùng xem lại; muốn khác t
 | 14 | **Khôi phục từ file cũ** (Q5). Hà sao lưu ngày 13/11 (chuỗi 4 tuần tới tuần 2–8/11), tập đủ các tuần sau đó. Ngày 25/11 iPhone xoá dữ liệu; Hà chỉ có file, chưa nối Google | Tuần tới 8/11 giữ nguyên từ sổ tóm tắt. Tuần 9–15/11 đạt nếu file đã có đủ 3 buổi tính, không thì đứng yên. Tuần 16–22/11 đứng yên. Chuỗi còn 5 (còn 4 nếu tuần 9–15/11 chưa đủ trong file), không về 0 như luật cũ. Hà vào lại hội là thành viên mới; bản cũ sau 2 tuần thành Đang vắng, người lập hội gỡ được | R13.3, R13.7, R8.7 |
 | 15 | **Sổ thưởng** (Q15). Bảo có Kính bơi ở tuần 8, đứt chuỗi tuần 9, tuần 13 lại đủ 4 tuần liền. Thanh của Hà đang 0/3; Hà xoá một buổi cũ rồi lấy lại | Bảo không nhận Kính bơi lần hai, chỉ có một dòng khen; "Mốc tiếp theo" là 12 tuần. Hà: lúc xoá không bớt được mảnh nào vì thanh đang 0, nên lúc lấy lại cũng không được thêm mảnh | R5.5, R12.4, R12.5 |
 | 16 | **Đặt phép trước mỗi tuần.** Hội 5 người, tổng lời hứa 19. Tối Chủ nhật nào An (hứa 3, còn 1 phép) cũng đặt phép cho tuần sau, rồi tuần đó vẫn tập như thường | 00:00 Thứ Hai, An được bỏ ra: mục tiêu là 80% của 16, tức 12. Thứ Năm An đủ 3/3, nên phép được trả lại, An quay lại danh sách người được tính, và mục tiêu về lại 80% của 19, tức 15. An không được gì so với không đặt phép. Tuần nào An chỉ tập được 1 buổi thì mất 1 phép, chuỗi đứng yên, và được miễn hội đúng tuần đó: đó là cách dùng phép bình thường | R6.4, R9.1, R9.2, R9.3 |
+
+## 22. Thay đổi 2026-12-06 (lần 3)
+
+Người dùng chốt CN1, CN2 và nhận đề xuất tạm của kế hoạch màn cho L1–L21 (`ux-review/SCREEN-CHANGES.md` mục 6, 7). Người rà đọc lại các luật dưới đây để tìm chỗ đá nhau.
+
+| Nguồn | Nội dung | Luật đã sửa |
+|---|---|---|
+| CN1 (L3) | Tuần chờ bác sĩ: hội thấy "Nghỉ ốm"; 0.8a báo trước; không bao giờ lộ chi tiết sức khoẻ | R8.17, R17.8, R17.10, R17.35 |
+| CN2 (L13) | Dừng sau báo đau chỉ có mảnh khi từ mức 3, hoặc nhói, tê, lan, hoặc qua 6.1; báo 1–2 rồi dừng là tự bỏ dở | Thuật ngữ "Buổi dừng vì an toàn", R2.5, R2.6, mục 21 dòng 6 |
+| L1 | Thứ tự màn tự hiện có thêm các màn và dải mới | R16.2, R8.9, R8.14, R12.2, R13.8 |
+| L2 | Câu hỏi sáng hôm sau là tấm 1.2c lúc mở app; bỏ qua thì 1.2 hỏi lại | R17.29 |
+| L4 | Mục tiêu bị khoá thì chủ chọn lại ở 0.8a G | R17.20, R17.13 |
+| L5 | Học động tác qua 1.3 và 1.4a; bài cơ đáy chậu chờ thêm vào exercises.json qua D16 | R17.8, R17.13, R17.14 |
+| L6 | Hỏi tuần thai, app tự đếm (chờ người rà chuyên môn xác nhận) | R17.13 |
+| L7 | Nút "Tôi đã sinh em bé" ở 5.7 (chờ người rà chuyên môn xác nhận) | R17.13 |
+| L8 | Dòng báo dấu hiệu sau sinh ở 1.4b và 6.2 (chờ người rà chuyên môn xác nhận) | R17.14 |
+| L9 | Ba lựa chọn sau "Đã đi khám" ở 6.1; "Dặn nghỉ thêm" chọn sẵn Ốm, không tốn phép (tính theo R17.10) | R17.35, R6.7, R6.8, R17.10 |
+| L10 | Hỏi lại sức khoẻ sau 12 tháng: "Để sau" thì 3 ngày | R17.11, mục 19 |
+| L11 | Mốc 2 năm giữa "bảng vắng lâu" và "người mới" ở 0.6 | R17.39, R17.44, mục 19 |
+| L12 | Người lập hội mất quyền vì vắng thì không tự lấy lại | R8.15 |
+| L14 | "Chia sẻ mã" là nút chính ở 2.6, nút phụ ở 0.14a | R15.1 |
+| L15 | Món chờ tới Thứ Hai chạy trong hàng chạy lại | R4.8, R12.2 |
+| L16 | Đau 9–10: nút "Đi bộ nhẹ, nếu chỗ đau không cản" | R17.27 |
+| L17 | Máy cũ tập xong buổi dở rồi mới thành chỉ xem | R13.8 |
+| L18 | Tên hội tối đa 16 ký tự | R8.4, mục 19 |
+| L19 | Tuần chờ bác sĩ không đếm cho lời mời đi khám của R6.10 | R6.10, R17.10 |
+| L20 | Mỗi nhóm ở 6.1 có nút riêng; chỉ nhóm 115 và nhóm hai kích hoạt R17.35 | R17.34 |
+| L21 | "Khôi phục chỉ sau khi cài" chỉ áp cho iPhone | R14.4 |
