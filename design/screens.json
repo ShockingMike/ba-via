@@ -270,10 +270,10 @@
       ],
       "states_vi": [
         "E nhóm đỏ vừa mở: \"Tôi đã hỏi bác sĩ, được tập\" và \"Tôi sẽ hỏi. Trong lúc chờ, cho tôi đi bộ\"",
-        "O đỏ đã hỏi bác sĩ: vào chế độ nhẹ (bệnh tim, câu 8 ở lại tới khi bác sĩ cho tập bình thường)",
+        "O đỏ đã hỏi bác sĩ: vào chế độ nhẹ (bệnh tim, câu 8 ở lại tới khi bác sĩ cho tập bình thường), xác nhận lúc đang chỉ đi bộ thì tuần đó vẫn giữ chuỗi tới Chủ nhật và buổi tạ có mảnh như thường",
         "L đã chọn chế độ nhẹ",
         "V nhóm vàng: tập ngay ở chế độ nhẹ, hoặc \"đã hỏi bác sĩ, được tập bình thường\" (mới)",
-        "W đỏ chọn chờ: chỉ đi bộ và học động tác không tạ, chuỗi tuần không mất (mới)",
+        "W đỏ chọn chờ: chỉ đi bộ và học động tác không tạ, chuỗi tuần không mất, báo trước \"trong hội chủ có nhãn Nghỉ ốm, không ai thấy lý do\" (mới)",
         "K lời hứa trên 3: gợi ý đổi thành khoảng 3 buổi, hỏi một lần (mới)",
         "G mục tiêu bị khoá: chọn lại mục tiêu (mới)",
         "B đang mang bầu: hỏi bác sĩ sản, nói thật app chưa có chương trình riêng (mới)",
@@ -290,7 +290,7 @@
       "depends_on": [
         "0.8"
       ],
-      "notes_vi": "Lời khuyên, không phải cửa chặn, trừ nhóm đỏ chưa xác nhận (chỉ đi bộ). \"Đã hỏi bác sĩ\" là lời chủ tự khai, app ghi ngày và hỏi lại sau 12 tháng. Nhãn hội của tuần chờ bác sĩ chờ người dùng chốt (SCREEN-CHANGES CN1). Chữ chờ D16. Luật: 12-system-rules.md R17.7–R17.9, R17.11–R17.14, R17.17, R17.18, R17.20, R17.23, R17.24 (F47, Q22, Q23)."
+      "notes_vi": "Lời khuyên, không phải cửa chặn, trừ nhóm đỏ chưa xác nhận (chỉ đi bộ). \"Đã hỏi bác sĩ\" là lời chủ tự khai, app ghi ngày và hỏi lại sau 12 tháng. Mọi trạng thái chỉ đi bộ (đỏ chưa xác nhận, mang bầu chưa được cho tập, sau sinh, mổ chưa được cho tập) tính như Nghỉ ốm: chuỗi đứng yên, hội thấy nhãn \"Nghỉ ốm\", màn báo trước điều này; tuần không còn kịp thì tính như thường. Chữ chờ D16. Luật: 12-system-rules.md R17.7–R17.14, R17.17, R17.18, R17.20, R17.23, R17.24 (F47, Q22, Q23)."
     },
     {
       "id": "0.9",
@@ -538,6 +538,7 @@
         "D tên chủ trùng với một người trong hội: sửa tên ngay trên thẻ (mới)",
         "V vào lại hội cũ trong 8 tuần: \"Tuần này chủ vẫn được tính.\" (mới)",
         "X mã của hội đã đóng: \"Mã này đã hết dùng.\" (mới)",
+        "R vào lại bị chặn: đã vào lại hội này một lần trong 8 tuần, báo ngày được vào lại (mới)",
         "mở từ 2.9: không thanh tiến độ"
       ],
       "entry_vi": "0.14, hoặc 2.9",
@@ -549,7 +550,7 @@
       "depends_on": [
         "0.14"
       ],
-      "notes_vi": "Mọi màn phân biệt người bằng tên, không bằng màu. Tuần vào hội là tuần làm quen với hội, trừ khi vào lại hội cũ trong 8 tuần. Luật: 12-system-rules.md R7.3, R8.3, R8.4, R8.6, R8.12, R8.16, R15.2 (F30, F31, Q21a)."
+      "notes_vi": "Mọi màn phân biệt người bằng tên, không bằng màu. Tuần vào hội là tuần làm quen với hội, trừ khi vào lại hội cũ trong 8 tuần. Vào lại cùng một hội cũ tối đa 1 lần mỗi 8 tuần. Luật: 12-system-rules.md R7.3, R8.3, R8.4, R8.6, R8.12, R8.16, R15.2 (F30, F31, Q21a)."
     },
     {
       "id": "0.15",
@@ -641,10 +642,12 @@
         "W tuần làm quen",
         "C hôm nay nghỉ theo ý chủ (mới)",
         "E đã đi bộ hôm nay (mới)",
-        "S tuần Nghỉ ốm (mới)",
+        "S tuần Nghỉ ốm: từ lúc khai không có mảnh, mảnh trước đó giữ (mới)",
         "N lời hứa 1 (mới)",
         "L chế độ nhẹ: viên nhãn nhỏ (mới)",
-        "Y chờ bác sĩ (hoặc sau 6.1 nhóm gọi 115, nhóm hai: chờ đi khám): nút chính \"Đi bộ\", \"Học trước động tác, không tạ\" (mới)",
+        "Y chỉ đi bộ (nhóm đỏ chưa xác nhận, mang bầu chưa được cho tập, sau sinh còn chỉ đi bộ, sau 6.1 nhóm gọi 115 hoặc nhóm hai): nút chính \"Đi bộ\", \"Học trước động tác, không tạ\" (mới)",
+        "H thẻ \"Chủ đã đi khám chưa?\" từ tuần chỉ đi bộ liền thứ ba, phải trả lời trong tuần thì tuần đó mới được giữ chuỗi (mới)",
+        "I tuần vừa được cho tập lại: giữ chuỗi tới Chủ nhật, buổi tạ có mảnh (mới)",
         "Z dải hỏi lại sức khoẻ sau 12 tháng (mới)",
         "K thẻ \"Chọn món kế tiếp\" (mới)",
         "V dải bị gỡ khỏi hội (mới)"
@@ -656,7 +659,7 @@
       "priority": "MVP",
       "status": "designed",
       "depends_on": [],
-      "notes_vi": "Không có ngày tập cố định; \"Tập thêm\" chỉ dùng cho buổi không tính. Mỗi lần mở tối đa một màn chặn và một dải (R16.2). Luật: 12-system-rules.md R2.2, R2.8, R2.10, R2.12, R3.1, R3.2, R4.10, R6.4, R6.8, R7.1, R7.2, R8.14, R17.8, R17.10, R17.11, R17.22 (F4, F5, F17, Q6, Q7, Q8, Q10)."
+      "notes_vi": "Không có ngày tập cố định; \"Tập thêm\" chỉ dùng cho buổi không tính. Mỗi lần mở tối đa một màn chặn và một dải (R16.2). Luật: 12-system-rules.md R2.2, R2.8, R2.10, R2.12, R3.1, R3.2, R4.10, R6.4, R6.8, R6.9, R7.1, R7.2, R8.14, R17.8, R17.10, R17.11, R17.22 (F4, F5, F17, Q6, Q7, Q8, Q10)."
     },
     {
       "id": "1.2",
@@ -678,7 +681,7 @@
         "F, L, M, E các câu 2–5",
         "G kết quả bình thường (chế độ nhẹ chọn Sung thì vẫn giữ tạ)",
         "Y hơi mệt: mỗi bài bớt 1 lượt, tạ giữ nguyên",
-        "V ốm có sốt: \"Nghỉ hôm nay\" hoặc \"Xin nghỉ cả tuần\", chữ theo số phép và hạn còn kịp",
+        "V ốm có sốt: \"Nghỉ hôm nay\" hoặc \"Xin nghỉ cả tuần\", chữ theo số phép và hạn còn kịp (sau 21:00 hôm nay không đếm, hết phép thì Nghỉ ốm chỉ cho tuần này, từ lúc khai không có mảnh, mảnh đã có giữ)",
         "P chưa trả lời câu sáng hôm sau: hỏi trước (như 1.2c)",
         "D đau 9–10: hôm nay nghỉ tạ, đi bộ nhẹ nếu chỗ đau không cản (mới)",
         "B đang mang bầu: thẻ nhắc và dấu hiệu dừng (mới)"
@@ -692,7 +695,7 @@
       "depends_on": [
         "1.1"
       ],
-      "notes_vi": "Vùng khai ở 0.9 không bị hỏi lại mỗi ngày. \"Thiếu dụng cụ hôm nay\" chỉ lưu cho buổi này. Chữ ốm và mang bầu chờ D16. Luật: 12-system-rules.md R6.3, R6.7, R6.8, R17.13, R17.15, R17.19, R17.27, R17.29 (F11, F19, F21, Q2, Q24)."
+      "notes_vi": "Vùng khai ở 0.9 không bị hỏi lại mỗi ngày. \"Thiếu dụng cụ hôm nay\" chỉ lưu cho buổi này. Chữ ốm và mang bầu chờ D16. Luật: 12-system-rules.md R6.3, R6.7, R6.8, R6.9, R17.13, R17.15, R17.19, R17.27, R17.29 (F11, F19, F21, Q2, Q24)."
     },
     {
       "id": "1.2a",
@@ -713,7 +716,7 @@
         "P vừa mở",
         "K đã chọn gối",
         "B lưng dưới, hình tự quay lưng",
-        "O Chỗ khác: chạm Ngực sang thẳng 6.1 C",
+        "O Chỗ khác: chạm Ngực sang thẳng 6.1 Q (dựa trên khung C, có \"Tôi bấm nhầm\")",
         "L mức đau",
         "T kiểu đau",
         "A kết quả 1–2: tập bình thường, ghi lại (mới)",
@@ -726,7 +729,7 @@
         "N không đau"
       ],
       "entry_vi": "1.2 (dòng \"Đau hôm nay\")",
-      "exit_vi": "→ 1.2; → 6.1 C; → 6.2",
+      "exit_vi": "→ 1.2; → 6.1 Q; → 6.2",
       "via_moment_vi": "Bạn đồng hành lo lắng nhẹ, tay đặt lên đúng chỗ đau",
       "art_needed_vi": "Có sẵn: \"Khăn lo lắng, tay đặt lên đúng chỗ đau\", hình trong gương. Không cần render mới",
       "priority": "MVP",
@@ -788,7 +791,7 @@
         "E chọn Đau hơn: như D, thêm lối \"Khi nào nên đi khám?\" sang 6.2",
         "F đã 14 ngày có check-in: khuyên đi khám, nút chính sang 6.2 A"
       ],
-      "entry_vi": "Tự hiện ở lần mở app kế tiếp sau một lần báo đau từ mức 3 (1.2a, 1.4b); bỏ qua thì 1.2 hỏi lại ở bước đầu",
+      "entry_vi": "Tự hiện ở lần mở app kế tiếp sau một lần báo đau từ mức 3 (1.2a, 1.4b), nhưng chỉ từ ngày hôm sau theo giờ máy; chưa trả lời (bỏ qua hay tấm bị dời) thì 1.2 hỏi ở bước đầu",
       "exit_vi": "→ 1.1, hoặc tiếp check-in; → 6.2; → 5.7",
       "via_moment_vi": "Bạn đồng hành lo lắng nhẹ, tay đặt lên đúng chỗ đau hôm qua",
       "art_needed_vi": "Dùng lại \"Khăn lo lắng, tay đặt lên đúng chỗ đau\" và hình trong gương của 1.2a. Không cần render mới",
@@ -798,7 +801,7 @@
         "1.2a",
         "1.4b"
       ],
-      "notes_vi": "Thứ tự trong hàng màn tự hiện chờ chốt (SCREEN-CHANGES mục 7 L1, L2). Chữ chờ D16. Luật: 12-system-rules.md R17.15, R17.29, R17.30, R17.31 (Q24)."
+      "notes_vi": "Đứng thứ 7 trong các màn chặn của R16.2. Chữ chờ D16. Luật: 12-system-rules.md R17.15, R17.29, R17.30, R17.31 (Q24)."
     },
     {
       "id": "1.3",
@@ -930,7 +933,7 @@
       "purpose_vi": "Báo đau ngay trong lúc tập và nhận cách xử lý theo thang đau.",
       "content_vi": [
         "Dòng hổ phách \"Đau ngực, chóng mặt, khó thở, tim đập loạn? Dừng ngay\" sang 6.1",
-        "Chỗ đau (danh sách chung, có Ngực sang 6.1)",
+        "Chỗ đau (danh sách chung, có Ngực sang 6.1 Q với \"Tôi bấm nhầm\")",
         "Mức đau năm bậc nỉ",
         "Kiểu đau: âm ỉ / nhói, buốt / tê, lan / tăng dần / nghe rắc, sưng nhanh, khớp lệch",
         "Kết quả nói làm gì ngay và phần còn lại của buổi"
@@ -940,7 +943,7 @@
         "K lưng dưới, hình quay lưng",
         "L mức đau",
         "T kiểu đau (thêm \"nghe rắc, sưng nhanh, khớp lệch\" sang 6.1 N: dừng chỗ đó, chỗ khác tập tiếp)",
-        "A 1–2: ghi lại, tập tiếp",
+        "A 1–2: ghi lại, tập tiếp (dừng buổi khi chỉ báo 1–2 không tăng là tự dừng, không có mảnh)",
         "B 3–4: giảm tạ khoảng 20%, xuống chậm 3 giây, lần sau bắt đầu thấp hơn một nấc",
         "C 5–6 hoặc tăng dần: đổi bài hoặc bỏ, các bài sau dùng chỗ đó hạ một nấc",
         "X nhói, tê, lan: dừng bài, không tập chỗ đó nữa, mời 6.2",
@@ -959,7 +962,7 @@
         "1.4",
         "1.2a"
       ],
-      "notes_vi": "Dừng sau khi báo đau là dừng vì an toàn: có mảnh nếu đã xong ít nhất 1 bài (xem SCREEN-CHANGES CN2 về mức 1–2). Chữ chờ D16. Luật: 12-system-rules.md R2.6, R2.7, R17.14, R17.26, R17.28, R17.31, R17.33 (F2, F45, Q1, Q24)."
+      "notes_vi": "Buổi dừng có mảnh (nếu đã xong ít nhất 1 bài) khi có một trong bốn cửa của \"dừng vì an toàn\": báo đau từ mức 3; đau nhói, buốt, tê, lan ở mọi mức; app bảo dừng bài hay dừng vùng (đau tăng dần, dấu hiệu sau sinh, \"Dừng chỗ này\" của 6.1); kết thúc qua 6.1. Báo 1–2 không tăng rồi dừng là tự dừng. Chữ chờ D16. Luật: 12-system-rules.md R2.5, R2.6, R2.7, R17.14, R17.26, R17.28, R17.31, R17.33 (F2, F45, Q1, Q24)."
     },
     {
       "id": "1.4c",
@@ -1094,9 +1097,9 @@
         "\"Để đó, tập tiếp trong hôm nay\" kèm dòng \"Quá 3 tiếng không ghi set thì buổi tự kết thúc ở đây.\""
       ],
       "states_vi": [
-        "Y đã xong ít nhất 1 bài: tính 1 buổi, không có mảnh (tự dừng)",
+        "Y đã xong ít nhất 1 bài: tính 1 buổi, không có mảnh (tự dừng, kể cả khi chỉ báo hơi ê 1–2 không tăng)",
         "N chưa xong bài nào: nháp, chưa tính, tập tiếp được trong 3 tiếng",
-        "P đã báo đau trong buổi: tính 1 buổi, có 1 mảnh (mới)"
+        "P buổi có một trong bốn cửa của dừng vì an toàn (báo đau từ mức 3, nhói, tê, lan, app đã bảo dừng bài hay vùng, hoặc qua 6.1): tính 1 buổi, có 1 mảnh (mới)"
       ],
       "entry_vi": "1.4 (nút đóng)",
       "exit_vi": "→ 1.5, → 1.1, hoặc → 1.4",
@@ -1121,7 +1124,7 @@
         "Bạn đồng hành ôm đĩa tạ nghiêng đầu",
         "Câu \"Set này thế nào?\" với ba nút: Nhẹ (còn làm được 5 lần nữa trở lên), Vừa (còn 2–4 lần), Nặng (còn 0–1 lần, hoặc động tác bị xấu đi)",
         "Một dòng nói set sau Khăn làm gì",
-        "Với người đã tập: hai ô số kg và số lần, nút \"Bắt đầu từ đây\", liên kết \"Không nhớ\""
+        "Với người đã tập: hai ô số kg và số lần, nút \"Bắt đầu từ đây\", liên kết \"Không nhớ\" (dò mức, cột chọn theo bảng mức thử như mọi người)"
       ],
       "states_vi": [
         "A sau set dò, chưa chọn",
@@ -1141,7 +1144,7 @@
       "depends_on": [
         "1.4"
       ],
-      "notes_vi": "Mức thử theo cột thấp hay cột cao của 12-system-rules.md R17.36. Hai lần dò không để set nào rơi vào Nặng; mỗi bài lên tối đa 2 nấc, tối đa 2 set mỗi buổi. Mức cuối của lần dò là mốc gốc, chưa phải kỷ lục. Mỗi lần gặp bài mới (đổi bài, đổi phòng) lại dò. Chữ chờ D16. Luật: R11.1, R16.6, R17.36–R17.40, R17.44 (Q19, Q25)."
+      "notes_vi": "Mức thử theo cột thấp hay cột cao của 12-system-rules.md R17.36. Mức khai của người nghỉ 8 tuần tới 180 ngày đi qua bảng vắng lâu (R17.39, R17.44). Hai lần dò không để set nào rơi vào Nặng; mỗi bài lên tối đa 2 nấc, tối đa 2 set mỗi buổi. Mức cuối của lần dò là mốc gốc, chưa phải kỷ lục. Mỗi lần gặp bài mới (đổi bài, đổi phòng) lại dò. Chữ chờ D16. Luật: R11.1, R16.6, R17.36–R17.40, R17.44 (Q19, Q25)."
     },
     {
       "id": "1.5",
@@ -1197,8 +1200,8 @@
         "D vượt lời hứa: tập thêm, không tính, không có mảnh",
         "E buổi rút gọn: vẫn tính, có mảnh",
         "F đi bộ",
-        "H tự dừng giữa chừng: tính 1 buổi, không có mảnh",
-        "S dừng vì an toàn: tính 1 buổi, có mảnh (mới)",
+        "H tự dừng giữa chừng (kể cả chỉ báo hơi ê 1–2 rồi dừng): tính 1 buổi, không có mảnh",
+        "S dừng vì an toàn (báo đau từ mức 3, nhói, tê, lan, app bảo dừng bài hay vùng, hoặc qua 6.1): tính 1 buổi, có mảnh (mới)",
         "R buổi thứ hai trong ngày: tập thêm",
         "I chưa có hội",
         "J mất mạng",
@@ -1211,13 +1214,15 @@
         "ZA chuỗi đang 0 sau tuần hụt: trung tính, có chuỗi dài nhất (mới)",
         "G vừa có thêm phép (mới)",
         "V tập trong tuần nghỉ có phép, đủ N thì phép trả lại (mới)",
-        "Q tuần Nghỉ ốm: không có mảnh (mới)",
+        "Q tuần Nghỉ ốm: từ lúc khai không có mảnh, mảnh trước đó giữ (mới)",
         "T tập nốt buổi lúc sáng (mới)",
         "U thanh khác lời hứa sau khi giảm (mới)",
-        "Y thanh đầy lần hai trong tuần: món vào tủ sáng Thứ Hai (mới)",
+        "Y thanh đầy lần hai trong tuần: món vào tủ sáng Thứ Hai, nhiều món chờ thì mỗi tuần một món (mới)",
         "X hết món (mới)",
         "L chạm lại mốc đã có: một dòng khen (mới)",
-        "ZB có kỷ lục đầu tiên: nút \"Xem mốc\" (mới)"
+        "ZB có kỷ lục đầu tiên: nút \"Xem mốc\" (mới)",
+        "ZC buổi bắt đầu lúc giờ máy lùi quá 10 phút: Tập thêm, không tính cho tuần nào, không có mảnh (mới)",
+        "ZD tuần vừa ra khỏi chỉ đi bộ: giữ chuỗi tới Chủ nhật, buổi tạ có mảnh (mới)"
       ],
       "entry_vi": "1.5; 1.7",
       "exit_vi": "→ 1.6c, → 1.6a, → 1.1; đăng xong → 2.1",
@@ -1228,7 +1233,7 @@
       "depends_on": [
         "1.5"
       ],
-      "notes_vi": "Phần thưởng ghi vào sổ lúc buổi kết thúc; 1.6x chỉ trình chiếu, chưa xem thì chạy lại lần mở sau. Thứ tự sau buổi: 1.6, 1.6c, quà, 1.6b, 2.3a, 1.1. Luật: 12-system-rules.md R2.2–R2.6, R2.10, R4.6, R4.8, R4.13, R4.15, R5.5, R6.1, R6.4, R6.9, R7.1, R10.2, R12.2, R16.1, R16.3, R16.7, R17.21, R17.46 (F11, F16, F43, F44, F45, Q1, Q9, Q10, Q11, Q15)."
+      "notes_vi": "Phần thưởng ghi vào sổ lúc buổi kết thúc; 1.6x chỉ trình chiếu, chưa xem thì chạy lại lần mở sau. Thứ tự sau buổi: 1.6, 1.6c, quà, 1.6b, 2.3a, 1.1. Luật: 12-system-rules.md R1.5, R2.2–R2.6, R2.10, R4.6, R4.8, R4.13, R4.15, R5.5, R6.1, R6.4, R6.9, R7.1, R10.2, R17.10, R12.2, R16.1, R16.3, R16.7, R17.21, R17.46 (F11, F16, F43, F44, F45, Q1, Q9, Q10, Q11, Q15)."
     },
     {
       "id": "1.6a",
@@ -1254,7 +1259,7 @@
         "B Bình",
         "L bản màu cuối, tủ đã đủ: về thẳng 1.1 (mới)",
         "O còn đúng 1 món thường: bỏ bước chọn (mới)",
-        "M món chờ tới Thứ Hai, chạy ở lần mở app đầu tiên từ Thứ Hai (mới)"
+        "M món chờ tới Thứ Hai, chạy ở lần mở app đầu tiên từ Thứ Hai, còn món chờ thì \"Món kế tiếp về Thứ Hai tuần sau.\" (mới)"
       ],
       "entry_vi": "1.6 (thanh đầy), 1.6c",
       "exit_vi": "→ 1.6b (món của lộ trình) hoặc → 1.1",
@@ -1287,7 +1292,8 @@
         "P đã chọn, mặc thử cạnh hộp",
         "F còn ít hơn 3 món",
         "A bày bản màu sau khi đủ 6 món thường",
-        "K mở từ thẻ \"Chọn món kế tiếp\", đang giữ 2 mảnh (mới)",
+        "K mở từ thẻ \"Chọn món kế tiếp\", đang giữ 2 mảnh",
+        "số mảnh cần theo lời hứa của tuần có mảnh đầu tiên đang giữ (mới)",
         "thoát không chọn thì mảnh vẫn giữ, thẻ hiện ở 1.1 và 3.1",
         "còn đúng 1 món thì không hiện màn này",
         "tủ đồ ẩn thì app tự chọn"
@@ -1301,7 +1307,7 @@
       "depends_on": [
         "1.6a"
       ],
-      "notes_vi": "Không may rủi: chủ luôn thấy trước món sắp nhận. Món đầu tiên luôn là Băng đô len 1996. Luật: 12-system-rules.md R4.8, R4.10, R4.11, R4.12, R4.15 (F4)."
+      "notes_vi": "Không may rủi: chủ luôn thấy trước món sắp nhận. Món đầu tiên luôn là Băng đô len 1996. Luật: 12-system-rules.md R4.4, R4.8, R4.10, R4.11, R4.12, R4.15 (F4)."
     },
     {
       "id": "1.6c",
@@ -1391,13 +1397,13 @@
         "Chấm báo trên tab Hội"
       ],
       "states_vi": [
-        "A vừa mở",
+        "A vừa mở (số chuỗi hội giữa tuần là số tạm, chốt hẳn sau Thứ Hai)",
         "B bảng tin đủ loại bài",
         "C có bình luận mới hoặc có người trả lời bình luận của chủ",
         "D đầu tuần, chưa ai tập",
         "E bảng tin trống",
         "F hội 1 người: chưa có thử thách, mời bạn",
-        "G có người nghỉ có phép",
+        "G có người nghỉ có phép (mục tiêu giữ phần người đó đã góp: \"13 trên 17 buổi\")",
         "H đồng hạng",
         "I mất mạng",
         "J Thứ Hai: \"Tuần trước: đang chờ Minh gửi\" (mới)",
@@ -1406,6 +1412,7 @@
         "N dải \"Có 1 bình luận bị báo\" cho người lập hội (mới)",
         "O dải nhận quyền lập hội (mới)",
         "P có người vượt lời hứa: tối đa 100% (mới)",
+        "Q tấm \"Đây là tôi\" cho bản mới khi người lập hội gỡ bản cũ (mới)",
         "chưa có hội thì là 2.9"
       ],
       "entry_vi": "Tab Hội; sau khi đăng ở 1.6",
@@ -1417,7 +1424,7 @@
       "depends_on": [
         "0.14"
       ],
-      "notes_vi": "Không bao giờ so mức tạ, không hiện cân nặng, số đo, chỗ đau, chế độ nhẹ. Người được tính, mục tiêu, chốt tuần: 12-system-rules.md R9. Luật: R5.7, R6.5, R8.11, R8.15, R8.17, R9.1–R9.4, R9.6, R9.7, R9.9, R9.10, R9.12, R10.5 (F16, F32, F34, F35, Q3, Q4, Q7, Q13, Q14, Q16)."
+      "notes_vi": "Không bao giờ so mức tạ, không hiện cân nặng, số đo, chỗ đau, chế độ nhẹ. Người được tính, mục tiêu, chốt tuần: 12-system-rules.md R9. Luật: R5.7, R6.5, R8.11, R8.15, R8.17, R13.7, R9.1–R9.4, R9.6, R9.7, R9.9, R9.10, R9.12, R10.5 (F16, F32, F34, F35, Q3, Q4, Q7, Q13, Q14, Q16)."
     },
     {
       "id": "2.1a",
@@ -1504,7 +1511,7 @@
       "states_vi": [
         "A đang chạy",
         "B cuộn xuống, phần thưởng",
-        "C có người nghỉ có phép: buổi đã tập trước khi xin vẫn trên thanh (8/13)",
+        "C có người nghỉ có phép: buổi đã tập trước khi xin vẫn trên thanh và vẫn trong tổng lời hứa (8/13, \"13 trên 17 buổi\")",
         "D đã đủ (15/15)",
         "E tuần trước chưa đủ: \"hoãn sang tuần sau\", Thứ Hai ghi đang chờ ai gửi",
         "F mất mạng",
@@ -1607,7 +1614,10 @@
         "F tấm thành viên, người lập hội thấy \"Gỡ khỏi hội\" (mới)",
         "G xác nhận gỡ: người bị gỡ vẫn được tính tới hết tuần (mới)",
         "H Đang vắng, không có số ngày vắng (mới)",
-        "I nhãn lập hội đã chuyển (mới)"
+        "I nhãn lập hội đã chuyển (mới)",
+        "J chọn lý do gỡ: \"Gỡ khỏi hội\" hoặc \"Đã có bản mới\", chọn bản mới trong số người vào 2 tuần gần đây (mới)",
+        "K chờ bản mới xác nhận (mới)",
+        "L đã gỡ bản cũ: thôi tính từ đầu tuần gỡ, bản mới nhận lại tên (mới)"
       ],
       "entry_vi": "2.1",
       "exit_vi": "→ 2.6; tấm thành viên",
@@ -1618,7 +1628,7 @@
       "depends_on": [
         "2.1"
       ],
-      "notes_vi": "Không hiện cân nặng, số đo, chỗ đau, số kg. 2.5a để bản 1.1, dòng không mở 2.5a. Luật: 12-system-rules.md R5.7, R7.3, R8.4, R8.7, R8.11, R8.13–R8.15, R8.17, R13.7 (F35, F49, Q4, Q7)."
+      "notes_vi": "Không hiện cân nặng, số đo, chỗ đau, số kg. 2.5a để bản 1.1, dòng không mở 2.5a. Luật: 12-system-rules.md R5.7, R7.3, R8.4, R8.12, R8.7, R8.11, R8.13–R8.15, R8.17, R13.7 (F35, F49, Q4, Q7)."
     },
     {
       "id": "2.5a",
@@ -1697,7 +1707,7 @@
         "A người lập hội",
         "B thành viên thường: chỉ xem",
         "C đang sửa tên",
-        "D xác nhận rời hội: vẫn được tính tới hết tuần, quyền sang người vào sớm nhất còn hoạt động",
+        "D xác nhận rời hội: vẫn được tính tới hết tuần, quyền sang người vào sớm nhất còn hoạt động, vừa vào lại trong 8 tuần thì báo ngày được vào lại",
         "E, F đổi mã",
         "G mất mạng: \"Mã có thể đã đổi.\"",
         "H lỗi tên trống, tên dài (mới)",
@@ -1712,7 +1722,7 @@
       "depends_on": [
         "2.1"
       ],
-      "notes_vi": "Rời hội không xoá nhật ký trên máy; bài cũ giữ dưới tên người rời. Chỉ người lập hội đổi tên, đổi mã, gỡ thành viên (ở 2.5), xử lý báo cáo. Luật: 12-system-rules.md R8.10, R8.13, R8.15, R8.16, R15.2 (F35, F50)."
+      "notes_vi": "Rời hội không xoá nhật ký trên máy; bài cũ giữ dưới tên người rời. Chỉ người lập hội đổi tên, đổi mã, gỡ thành viên (ở 2.5), xử lý báo cáo. Luật: 12-system-rules.md R8.10, R8.12, R8.13, R8.15, R8.16, R15.2 (F35, F50)."
     },
     {
       "id": "2.8",
@@ -2063,7 +2073,7 @@
         "Số buổi tuần này to ở đầu",
         "Dòng đếm bằng đúng số thẻ (buổi tạ, buổi giữ lời, đi bộ)",
         "Mỗi thẻ: ngày, tên buổi, phòng, số phút",
-        "Chip ngoại lệ nói luôn cách tính: \"Dừng vì đau · có mảnh\", \"Tự dừng · không mảnh\", \"Tập thêm · không tính\", \"Rút gọn · có mảnh\", \"Đi bộ\"",
+        "Chip ngoại lệ nói luôn cách tính: \"Dừng vì an toàn · có mảnh\" (báo đau từ mức 3, nhói, tê, lan, app bảo dừng, hoặc qua 6.1), \"Tự dừng · không mảnh\" (kể cả chỉ báo hơi ê 1–2), \"Tập thêm · không tính\", \"Tập thêm · giờ máy lùi\", \"Rút gọn · có mảnh\", \"Đi bộ\"",
         "Thẻ tuần trung tính cho tuần đặc biệt"
       ],
       "states_vi": [
@@ -2084,7 +2094,7 @@
       "depends_on": [
         "4.1"
       ],
-      "notes_vi": "Mỗi ngày tính tối đa 1 buổi tạ. Luật: 12-system-rules.md R2.2–R2.6, R5.2, R6.8, R7.1 (F39, Q1)."
+      "notes_vi": "Mỗi ngày tính tối đa 1 buổi tạ. Luật: 12-system-rules.md R1.5, R2.2–R2.6, R5.2, R6.8, R7.1 (F39, Q1)."
     },
     {
       "id": "4.3",
@@ -2104,7 +2114,7 @@
         "A buổi thường",
         "B buổi có kỷ lục",
         "C buổi rút gọn",
-        "D, G buổi báo đau rồi dừng: tính 1 buổi, có 1 mảnh",
+        "D, G buổi báo đau rồi dừng: tính 1 buổi, có 1 mảnh khi buổi có một trong bốn cửa của dừng vì an toàn (báo đau từ mức 3, nhói, tê, lan, app bảo dừng bài hay vùng, hoặc qua 6.1), chỉ báo hơi ê 1–2 không tăng rồi dừng thì không có mảnh",
         "E, H, I đang sửa",
         "K huỷ khi đang có thay đổi",
         "F, J xác nhận xoá: thêm \"Huy hiệu và quà đã nhận vẫn giữ.\" và \"Lấy lại trong 30 ngày ở Cài đặt › Buổi đã xoá.\"",
@@ -2120,7 +2130,7 @@
       "depends_on": [
         "4.2"
       ],
-      "notes_vi": "Sửa buổi cũ thì gợi ý tạ được tính lại. Xoá là xoá mềm. Luật: 12-system-rules.md R2.6, R11.3, R12.3, R12.4, R12.7, R16.3, R16.5, R16.6 (F10, F12, F39, F44, Q15)."
+      "notes_vi": "Sửa buổi cũ thì gợi ý tạ được tính lại. Xoá là xoá mềm. Luật: 12-system-rules.md R2.5, R2.6, R11.3, R12.3, R12.4, R12.7, R16.3, R16.5, R16.6 (F10, F12, F39, F44, Q15)."
     },
     {
       "id": "4.4",
@@ -2356,7 +2366,7 @@
         "A vừa mở",
         "B đổi mục tiêu (thẻ bị khoá ở chế độ nhẹ hoặc khi mang bầu)",
         "C vừa chọn xong",
-        "D, E đổi trình độ: sang Đã tập thì ra khỏi giai đoạn học kỹ thuật và mỗi bài chính được hỏi mức đang nâng, sang Mới tập thì đếm lại từ đầu",
+        "D, E đổi trình độ: sang Đã tập thì hỏi lại câu \"Lần gần nhất chủ tập đều là khi nào?\" của 0.6, nghỉ dưới 2 năm thì ra khỏi giai đoạn học kỹ thuật và mỗi bài chính được hỏi mức đang nâng, nghỉ hơn 2 năm thì ở lại, sang Mới tập thì đếm lại từ đầu",
         "F giới tính",
         "G sửa tên",
         "H tuổi (từ 65 thì có dòng bắt đầu chậm hơn)",
@@ -2566,12 +2576,13 @@
         "C máy đang có dữ liệu",
         "D chọn Thay toàn bộ",
         "E file hỏng",
-        "F xong, chưa nối Google: vào lại hội là thành viên mới, bản cũ thành Đang vắng",
+        "F xong, chưa nối Google: vào lại hội là thành viên mới, bản cũ thành Đang vắng, người lập hội gỡ bản cũ với lý do \"Đã có bản mới\" thì chủ lấy lại tên cũ",
         "G xong, đã nối Google",
         "H đã gộp: buổi trùng là buổi cùng mã, tuần trong sổ tóm tắt giữ nguyên",
         "K, I, L đường dán",
         "J Bình",
-        "M hỏi giữ bên nào cho bạn đồng hành, lịch tập (mới)"
+        "M hỏi giữ bên nào cho bạn đồng hành, lịch tập (mới)",
+        "N máy có dấu \"đã tự xoá\": quãng sau ngày sao lưu tính như thường, thiếu buổi là hụt (mới)"
       ],
       "entry_vi": "6.10, 5.6",
       "exit_vi": "→ 1.1; nút lùi về màn đã mở",
@@ -2582,7 +2593,7 @@
       "depends_on": [
         "5.6"
       ],
-      "notes_vi": "Chỉ mở được sau khi đã cài. Quãng sau ngày sao lưu đứng yên, không bao giờ tính hụt. Sức khoẻ lấy bên thận trọng hơn. Luật: 12-system-rules.md R13.2–R13.7, R14.4, R16.4 (F9, F41, F56, Q5)."
+      "notes_vi": "Chỉ mở được sau khi đã cài. Quãng sau ngày sao lưu đứng yên, không bao giờ tính hụt, trừ khi máy có dấu \"đã tự xoá\" (R13.11). Sức khoẻ lấy bên thận trọng hơn. Luật: 12-system-rules.md R13.2–R13.7, R13.11, R14.4, R16.4 (F9, F41, F56, Q5)."
     },
     {
       "id": "5.6b",
@@ -2646,8 +2657,10 @@
         "F xem 8 câu",
         "G tắt chế độ nhẹ (chỉ người tự chọn)",
         "H bài đang khoá sau đau 7–10 hay nhói: \"Hết đau rồi\" mở lại ở khoảng một nửa mức cũ (mới)",
-        "I chờ bác sĩ: nút \"Đã hỏi bác sĩ, được tập\", hoặc \"Đã đi khám\" sau 6.1 nhóm gọi 115, nhóm hai (mới)",
-        "J đang mang bầu: không có nút tắt, nút \"Tôi đã sinh em bé\" (mới)"
+        "I chờ bác sĩ: nút \"Đã hỏi bác sĩ, được tập\", hoặc \"Đã đi khám\" sau 6.1 nhóm gọi 115, nhóm hai",
+        "từ tuần chỉ đi bộ liền thứ ba có câu \"Chủ đã đi khám chưa?\" (mới)",
+        "J đang mang bầu: không có nút tắt, nút \"Tôi đã sinh em bé\" và lựa chọn trung tính \"Tôi không còn mang bầu\" (mới)",
+        "K \"Tôi không còn mang bầu\": không hỏi lý do, cảm ơn một câu rồi làm lại 0.8, trong lúc chờ D16 thì ở chế độ nhẹ, ra theo xác nhận bác sĩ (mới)"
       ],
       "entry_vi": "5.1; 1.2c; 6.4 G",
       "exit_vi": "→ 0.8, 0.8a C, 0.9, 6.2, 6.1 H",
@@ -2747,7 +2760,7 @@
       ],
       "states_vi": [
         "A chọn mức",
-        "B xác nhận mức 1 (chưa sao lưu, chưa nối Google thì nói rõ không lấy lại được)",
+        "B xác nhận mức 1 (chưa sao lưu, chưa nối Google thì nói rõ không lấy lại được, app để lại dấu \"đã tự xoá\" nên khôi phục từ file cũ sau này thì quãng trống tính như thường)",
         "C xác nhận mức 2: rời hội (hội giữ dòng \"Một thành viên đã rời\" tới hết tuần), xoá bài và bình luận, xoá sổ trên Google, người lập hội thì quyền chuyển cho người vào sớm nhất còn hoạt động",
         "D mất mạng ở mức 2: cần mạng, mức 1 vẫn làm được",
         "E đang xoá",
@@ -2763,7 +2776,7 @@
         "5.8",
         "5.6"
       ],
-      "notes_vi": "Không dùng màu đỏ (đỏ chỉ để gọi cấp cứu ở 6.1). Ra khỏi hội giữa tuần vẫn được tính tới hết tuần. Luật: 12-system-rules.md R8.11, R8.15, R10.7, R13.1, R13.11 (Q4)."
+      "notes_vi": "Không dùng màu đỏ (đỏ chỉ để gọi cấp cứu ở 6.1). Ra khỏi hội giữa tuần vẫn được tính tới hết tuần. Luật: 12-system-rules.md R8.11, R8.15, R10.7, R13.1, R13.3, R13.11 (Q4)."
     },
     {
       "id": "5.9",
@@ -2862,22 +2875,27 @@
         "nhóm ba (nghe rắc, sưng nhanh, khớp lệch): dừng chỗ đó, đi khám sớm",
         "Dòng \"Mệt lạ, buồn nôn, khó thở bất thường cũng có thể là dấu hiệu tim.\"",
         "Mỗi nhóm một việc riêng: \"Gọi 115\", \"Kết thúc buổi\" (lưu mọi thứ), \"Dừng chỗ này\"",
-        "Lối \"Không có dấu hiệu nào, quay lại\" không kích hoạt gì"
+        "Lối \"Không có dấu hiệu nào, quay lại\" không kích hoạt gì (vào từ \"Ngực\" thì thay bằng \"Tôi bấm nhầm\", có hỏi lại)",
+        "Khung trước buổi: nút của nhóm hai là \"Hôm nay không tập tạ\""
       ],
       "states_vi": [
         "A từ 1.4b giữa buổi (tính 1 buổi, có mảnh nếu đã xong ít nhất 1 bài)",
         "B sau khi gọi 115",
-        "C trước buổi, từ 1.2a",
+        "C trước buổi, từ 1.2a (nhóm hai: \"Hôm nay không tập tạ\", kích hoạt R17.35)",
         "D từ 6.2 lưng dưới",
         "E lần mở app sau (chỉ sau nhóm gọi 115 hoặc nhóm hai): vẫn khuyên đi khám trước khi tập tạ lại, chưa xong bài nào thì buổi chưa tính",
         "F vẫn chưa khoẻ",
         "G chọn Ổn rồi: chỉ đi bộ tới khi đã đi khám (mới)",
-        "H đã đi khám: cho tập (chế độ nhẹ), cho tập bình thường (hai tuần chuyển tiếp), dặn nghỉ thêm (6.3) (mới)",
-        "N nhóm ba: dừng chỗ đó, chỗ khác tập tiếp, mời 6.2, không chuyển sang chỉ đi bộ (mới)",
+        "H đã đi khám: \"Bác sĩ cho tập\" (chế độ nhẹ), \"Cho tập bình thường\" (hai tuần chuyển tiếp), \"Dặn nghỉ thêm\" (tấm S)",
+        "ra giữa tuần thì tuần đó vẫn giữ chuỗi tới Chủ nhật (mới)",
+        "N nhóm ba: dừng chỗ đó, chỗ khác tập tiếp, mời 6.2, không chuyển sang chỉ đi bộ, dừng buổi sau đó có mảnh (mới)",
+        "Q vào từ \"Ngực\": coi như nhóm gọi 115, \"Tôi bấm nhầm\" thay cho lối quay lại, mọi lối ra khác kể cả đóng app kích hoạt R17.35 (mới)",
+        "R xác nhận bấm nhầm: \"Chủ không đau ngực, chỉ bấm nhầm thôi?\" (mới)",
+        "S tấm \"Dặn nghỉ thêm\": \"Khăn giữ chuỗi cho chủ, không tốn phép.\", không qua 6.3 (mới)",
         "P đang mang bầu: nhóm dấu hiệu gọi bác sĩ sản (mới)"
       ],
       "entry_vi": "1.4b, 1.2a, 6.2; mọi nút \"Dừng ngay\"",
-      "exit_vi": "→ gọi 115; → 1.1; → 6.3; → 6.17 B",
+      "exit_vi": "→ gọi 115; → 1.1; → 6.17 B; → màn trước (bấm nhầm)",
       "via_moment_vi": "Bạn đồng hành nghiêm túc, đứng sát cạnh; không đùa, không hoạt ảnh",
       "art_needed_vi": "Dùng biểu cảm nghiêm túc của 0.8. Màn được phép phá quy tắc màu: một màu đỏ duy nhất cho \"gọi cấp cứu\". Không cần render mới",
       "priority": "MVP",
@@ -2885,7 +2903,7 @@
       "depends_on": [
         "1.4b"
       ],
-      "notes_vi": "Không mức đau nào dẫn tới \"tập bình thường\" cho các dấu hiệu này. Sau 6.1 vì đau ngực, chóng mặt, khó thở quá mức, tim đập loạn hay ngất, chủ thành nhóm đỏ, chỉ đi bộ, tới khi chọn \"Đã đi khám\" (cách ra và cách biết nhóm: SCREEN-CHANGES mục 7 L9, L20). Nhóm ba chỉ dừng chỗ đó. Chữ, mốc 10 phút và số 115 chờ D16. Luật: 12-system-rules.md R2.6, R2.7, R17.8, R17.10, R17.13, R17.23, R17.25, R17.28, R17.33–R17.35."
+      "notes_vi": "Không mức đau nào dẫn tới \"tập bình thường\" cho các dấu hiệu này. Sau 6.1 vì đau ngực, chóng mặt, khó thở quá mức, tim đập loạn hay ngất, chủ thành nhóm đỏ, chỉ đi bộ, tới khi chọn \"Đã đi khám\" (cách ra và cách biết nhóm: SCREEN-CHANGES mục 7 L9, L20). Nhóm ba chỉ dừng chỗ đó. Các tuần chỉ đi bộ tính như Nghỉ ốm, hội thấy nhãn \"Nghỉ ốm\"; khung G báo trước điều này. Chữ, mốc 10 phút và số 115 chờ D16. Luật: 12-system-rules.md R2.6, R2.7, R6.7, R17.8, R17.10, R17.13, R17.23, R17.25, R17.28, R17.33–R17.35."
     },
     {
       "id": "6.2",
@@ -2937,18 +2955,18 @@
       "states_vi": [
         "A bước 1, còn 1 phép",
         "B chọn Đi xa",
-        "C bước 2 chọn tuần (\"Tuần này\" tắt khi không còn kịp, có lý do)",
+        "C bước 2 chọn tuần (\"Tuần này\" tắt khi không còn kịp, có lý do, sau 21:00 hôm nay không đếm, \"Tuần sau\" chỉ cho nghỉ có phép)",
         "D bước 3 xem lại",
         "E xong",
         "F từ check-in ốm: chọn sẵn Ốm",
         "G hết phép, Đi xa hoặc Bận: \"Tuần nghỉ\", một nút, hội thấy \"Nghỉ\" và vẫn tính",
         "H đang nghỉ: không có huỷ, đủ N thì phép trả lại",
-        "J hết phép, Ốm hoặc Chấn thương: Nghỉ ốm, chuỗi đứng yên, không có mảnh (mới)",
+        "J hết phép, Ốm hoặc Chấn thương: Nghỉ ốm chỉ cho tuần này, chuỗi đứng yên, từ lúc khai không có mảnh, mảnh trước đó giữ (mới)",
         "K từ 6.2 dặn nghỉ thêm: chọn sẵn Chấn thương (mới)",
         "L tuần ốm thứ hai liền: mời xem 6.2 (mới)",
         "khung \"Huỷ nghỉ\" đã bỏ"
       ],
-      "entry_vi": "1.1 (lối \"Xin nghỉ tuần này\", thẻ tuần nghỉ), 1.2 V (\"Xin nghỉ cả tuần\"), 5.1, 6.2 D, 6.1 H",
+      "entry_vi": "1.1 (lối \"Xin nghỉ tuần này\", thẻ tuần nghỉ), 1.2 V (\"Xin nghỉ cả tuần\"), 5.1, 6.2 D",
       "exit_vi": "→ 1.1; → 6.2",
       "via_moment_vi": "Bạn đồng hành ngủ trong hộp, đắp cái tất. Không mờ đi, không buồn",
       "art_needed_vi": "Có sẵn: kh_sleepy, k3_sleepy. Không cần render mới",
@@ -2957,7 +2975,7 @@
       "depends_on": [
         "1.1"
       ],
-      "notes_vi": "Phép: bắt đầu 1, cứ 4 tuần đạt thêm 1, giữ tối đa 2; tuần 0 buổi mà chuỗi lớn hơn 0 và còn phép thì app tự dùng phép (chỉ giữ chuỗi riêng). Chữ khung Nghỉ ốm chờ D16. Luật: 12-system-rules.md R5.3, R6.1–R6.11, R9.2, R16.9 (F13, F56, Q2, Q3, Q10)."
+      "notes_vi": "Phép: bắt đầu 1, cứ 4 tuần đạt thêm 1, giữ tối đa 2; tuần 0 buổi mà chuỗi lớn hơn 0 và còn phép thì app tự dùng phép (chỉ giữ chuỗi riêng). Chữ khung Nghỉ ốm chờ D16. \"Dặn nghỉ thêm\" sau 6.1 không qua màn này (tấm 6.1 S). Luật: 12-system-rules.md R5.3, R6.1–R6.11, R9.2, R16.9 (F13, F56, Q2, Q3, Q10)."
     },
     {
       "id": "6.4",
@@ -2979,7 +2997,7 @@
         "C 22–56 ngày: −25%, tuần đầu 2/3 số set",
         "D sau tuần nghỉ có phép",
         "E 57–180 ngày: một nửa mức cũ, 2 set, dừng khi còn 4–5 lần, 2–4 tuần lên dần (mới)",
-        "F trên 180 ngày: dò mức lại, nhắc động tác 4 buổi (mới)",
+        "F trên 180 ngày: dò mức lại, đã xong giai đoạn học kỹ thuật thì nhắc động tác 4 buổi, chưa xong thì học lại từ đầu (mới)",
         "G vắng vì ốm, chấn thương, mổ: hỏi chỗ đau (5.7) và sức khoẻ có thay đổi (0.8) (mới)",
         "H app đã tự dùng phép (mới)",
         "I về hội sau khi vắng: Đang vắng thì tập lại là tính lại, đã tự rời thì vào lại bằng mã (mới)"
@@ -2993,7 +3011,7 @@
       "depends_on": [
         "1.1"
       ],
-      "notes_vi": "Không bao giờ ghi số ngày vắng, không có biểu tượng chuỗi vỡ. Từ 65 tuổi lùi thêm một dòng của bảng. Trong giai đoạn lên dần không có kỷ lục, không đếm chững. Bộ đếm theo dõi đau dừng trong lúc vắng. Phần vắng trên 56 ngày của 6.6 (bản 1.1) nay nằm ở đây. Luật: 12-system-rules.md R5.7, R6.6, R8.8, R8.9, R17.30, R17.44–R17.46 (F14, F54, Q25)."
+      "notes_vi": "Không bao giờ ghi số ngày vắng, không có biểu tượng chuỗi vỡ. Từ 65 tuổi lùi thêm một dòng của bảng. Trong giai đoạn lên dần không có kỷ lục, không đếm chững. Bộ đếm theo dõi đau dừng trong lúc vắng. Phần vắng trên 56 ngày của 6.6 (bản 1.1) nay nằm ở đây. Luật: 12-system-rules.md R5.7, R6.6, R8.8, R8.9, R17.30, R17.41, R17.44–R17.46 (F14, F54, Q25)."
     },
     {
       "id": "6.5",
@@ -3159,7 +3177,7 @@
       "states_vi": [
         "A vừa mở",
         "B không có file, máy cũ đã nối Google",
-        "C không có file, chưa nối Google: vào lại hội là thành viên mới, bản cũ thành Đang vắng",
+        "C không có file, chưa nối Google: vào lại hội là thành viên mới, bản cũ thành Đang vắng, người lập hội gỡ bản cũ với lý do \"Đã có bản mới\" thì chủ lấy lại tên cũ",
         "D bắt đầu lại hẳn",
         "E sau khi đăng nhập Google: Google mang sổ tóm tắt (chuỗi, phép, mốc, món đã có), nhật ký chi tiết cần file, không có file thì gợi ý tạ bắt đầu lại"
       ],
@@ -3214,7 +3232,7 @@
         "Một tấm trượt trên 1.1",
         "Tên buổi, số bài đã xong",
         "\"Tập tiếp\" (trong ngày)",
-        "\"Kết thúc tại đây\" kèm dòng tính gì",
+        "\"Kết thúc tại đây\" kèm dòng tính gì (có mảnh chỉ khi buổi có một trong bốn cửa của dừng vì an toàn)",
         "\"Bỏ buổi này\" (xoá mềm, lấy lại 30 ngày)",
         "Buổi đã tự kết thúc thì chỉ báo"
       ],
@@ -3276,14 +3294,14 @@
         "Bốn thành phần: lỗi ô nhập, thẻ lỗi, dải hệ thống, màn chặn cho lỗi dữ liệu nặng",
         "Không dùng màu đỏ",
         "Lỗi luôn là của app",
-        "Dải \"giờ máy lùi\" dùng ở 1.1 và 1.6"
+        "Dải \"giờ máy lùi\" dùng ở 1.1 và 1.6, chỉ khi lùi quá 10 phút"
       ],
       "states_vi": [
         "A bốn thành phần",
         "B lỗi ghi dữ liệu giữa buổi",
         "C máy hết dung lượng",
         "D dữ liệu khác phiên bản",
-        "E dải giờ máy lùi: buổi vẫn vào nhật ký, không tính cho tuần đã qua (mới)"
+        "E dải giờ máy lùi quá 10 phút: buổi vẫn vào nhật ký nhưng là Tập thêm, không tính cho tuần nào, không có mảnh (mới)"
       ],
       "entry_vi": "Tự hiện",
       "exit_vi": "→ thử lại hoặc màn trước",

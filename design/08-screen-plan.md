@@ -289,12 +289,12 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 1)
 - **Mục đích:** Nói cho người nhóm đỏ, vàng, mới mổ, mang bầu hay sau sinh biết nên làm gì, và đưa họ vào đúng chế độ: chỉ đi bộ, chế độ nhẹ hoặc bài thường.
 - **Nội dung:** Tiêu đề theo nhóm ("Chủ nên hỏi bác sĩ trước khi tập tạ." hoặc "Chủ nên hỏi bác sĩ khi tiện. Trong lúc chờ, chủ tập được ở chế độ nhẹ."); Thẻ "Vì sao" kê các câu trả lời Có; Hai nút theo nhóm; Dòng "Xem và đổi ở Tôi › Sức khoẻ".
-- **Trạng thái và biến thể:** E nhóm đỏ vừa mở: "Tôi đã hỏi bác sĩ, được tập" và "Tôi sẽ hỏi. Trong lúc chờ, cho tôi đi bộ"; O đỏ đã hỏi bác sĩ: vào chế độ nhẹ (bệnh tim, câu 8 ở lại tới khi bác sĩ cho tập bình thường); L đã chọn chế độ nhẹ; V nhóm vàng: tập ngay ở chế độ nhẹ, hoặc "đã hỏi bác sĩ, được tập bình thường" (mới); W đỏ chọn chờ: chỉ đi bộ và học động tác không tạ, chuỗi tuần không mất (mới); K lời hứa trên 3: gợi ý đổi thành khoảng 3 buổi, hỏi một lần (mới); G mục tiêu bị khoá: chọn lại mục tiêu (mới); B đang mang bầu: hỏi bác sĩ sản, nói thật app chưa có chương trình riêng (mới); S sau sinh: chỉ đi bộ và cơ đáy chậu, hoặc chế độ nhẹ tới tuần 12 (mới); M mới mổ: theo bảng R17.12 (mới); C mở lại từ 5.7 để xác nhận đã hỏi bác sĩ (mới).
+- **Trạng thái và biến thể:** E nhóm đỏ vừa mở: "Tôi đã hỏi bác sĩ, được tập" và "Tôi sẽ hỏi. Trong lúc chờ, cho tôi đi bộ"; O đỏ đã hỏi bác sĩ: vào chế độ nhẹ (bệnh tim, câu 8 ở lại tới khi bác sĩ cho tập bình thường), xác nhận lúc đang chỉ đi bộ thì tuần đó vẫn giữ chuỗi tới Chủ nhật và buổi tạ có mảnh như thường; L đã chọn chế độ nhẹ; V nhóm vàng: tập ngay ở chế độ nhẹ, hoặc "đã hỏi bác sĩ, được tập bình thường" (mới); W đỏ chọn chờ: chỉ đi bộ và học động tác không tạ, chuỗi tuần không mất, báo trước "trong hội chủ có nhãn Nghỉ ốm, không ai thấy lý do" (mới); K lời hứa trên 3: gợi ý đổi thành khoảng 3 buổi, hỏi một lần (mới); G mục tiêu bị khoá: chọn lại mục tiêu (mới); B đang mang bầu: hỏi bác sĩ sản, nói thật app chưa có chương trình riêng (mới); S sau sinh: chỉ đi bộ và cơ đáy chậu, hoặc chế độ nhẹ tới tuần 12 (mới); M mới mổ: theo bảng R17.12 (mới); C mở lại từ 5.7 để xác nhận đã hỏi bác sĩ (mới).
 - **Vào từ:** 0.8; 5.7 (khung C); 6.1 H. **Đi tới:** → 0.9; khung C → 6.17 B.
 - **Khoảnh khắc của vía:** Bạn đồng hành đứng yên bên cạnh, chăm chú; không doạ.
 - **Hình cần làm:** Có sẵn: "Khăn đứng yên bên cạnh, chăm chú". Không cần render mới.
 - **Phụ thuộc:** 0.8.
-- **Ghi chú:** Lời khuyên, không phải cửa chặn, trừ nhóm đỏ chưa xác nhận (chỉ đi bộ). "Đã hỏi bác sĩ" là lời chủ tự khai, app ghi ngày và hỏi lại sau 12 tháng. Nhãn hội của tuần chờ bác sĩ chờ người dùng chốt (SCREEN-CHANGES CN1). Chữ chờ D16. Luật: 12-system-rules.md R17.7–R17.9, R17.11–R17.14, R17.17, R17.18, R17.20, R17.23, R17.24 (F47, Q22, Q23).
+- **Ghi chú:** Lời khuyên, không phải cửa chặn, trừ nhóm đỏ chưa xác nhận (chỉ đi bộ). "Đã hỏi bác sĩ" là lời chủ tự khai, app ghi ngày và hỏi lại sau 12 tháng. Mọi trạng thái chỉ đi bộ (đỏ chưa xác nhận, mang bầu chưa được cho tập, sau sinh, mổ chưa được cho tập) tính như Nghỉ ốm: chuỗi đứng yên, hội thấy nhãn "Nghỉ ốm", màn báo trước điều này; tuần không còn kịp thì tính như thường. Chữ chờ D16. Luật: 12-system-rules.md R17.7–R17.14, R17.17, R17.18, R17.20, R17.23, R17.24 (F47, Q22, Q23).
 
 #### 0.9 · Vùng hay đau hoặc chấn thương cũ
 
@@ -385,12 +385,12 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 4)
 - **Mục đích:** Nhập mã bạn gửi để vào hội, kiểm tên chủ không trùng ai trong hội.
 - **Nội dung:** Ô nhập mã 6 ký tự, chữ hoa tự động; Thẻ xem trước: tên hội, số người, các bạn đồng hành; Nút "Vào hội"; Nút phụ "Tập một mình trước".
-- **Trạng thái và biến thể:** T đang gõ mã; P mã đúng, xem trước (trùng cả bạn đồng hành lẫn màu thì gợi ý nhẹ đổi màu); W mã sai: "Không có hội nào có mã này, hoặc mã đã được đổi."; F hội đã đủ 10 người: "Lập hội mới" và "Tập một mình trước"; O không có mạng; S vào thành công, kèm dòng tuần làm quen với hội; D tên chủ trùng với một người trong hội: sửa tên ngay trên thẻ (mới); V vào lại hội cũ trong 8 tuần: "Tuần này chủ vẫn được tính." (mới); X mã của hội đã đóng: "Mã này đã hết dùng." (mới); mở từ 2.9: không thanh tiến độ.
+- **Trạng thái và biến thể:** T đang gõ mã; P mã đúng, xem trước (trùng cả bạn đồng hành lẫn màu thì gợi ý nhẹ đổi màu); W mã sai: "Không có hội nào có mã này, hoặc mã đã được đổi."; F hội đã đủ 10 người: "Lập hội mới" và "Tập một mình trước"; O không có mạng; S vào thành công, kèm dòng tuần làm quen với hội; D tên chủ trùng với một người trong hội: sửa tên ngay trên thẻ (mới); V vào lại hội cũ trong 8 tuần: "Tuần này chủ vẫn được tính." (mới); X mã của hội đã đóng: "Mã này đã hết dùng." (mới); R vào lại bị chặn: đã vào lại hội này một lần trong 8 tuần, báo ngày được vào lại (mới); mở từ 2.9: không thanh tiến độ.
 - **Vào từ:** 0.14, hoặc 2.9. **Đi tới:** → 0.15 (lần đầu) hoặc → 2.1.
 - **Khoảnh khắc của vía:** Cả hội vẫy chào, bạn đồng hành của chủ vẫy lại.
 - **Hình cần làm:** Có sẵn: "Khăn chờ chủ gõ mã" và avatar của các thành viên. Không cần render mới.
 - **Phụ thuộc:** 0.14.
-- **Ghi chú:** Mọi màn phân biệt người bằng tên, không bằng màu. Tuần vào hội là tuần làm quen với hội, trừ khi vào lại hội cũ trong 8 tuần. Luật: 12-system-rules.md R7.3, R8.3, R8.4, R8.6, R8.12, R8.16, R15.2 (F30, F31, Q21a).
+- **Ghi chú:** Mọi màn phân biệt người bằng tên, không bằng màu. Tuần vào hội là tuần làm quen với hội, trừ khi vào lại hội cũ trong 8 tuần. Vào lại cùng một hội cũ tối đa 1 lần mỗi 8 tuần. Luật: 12-system-rules.md R7.3, R8.3, R8.4, R8.6, R8.12, R8.16, R15.2 (F30, F31, Q21a).
 
 #### 0.15 · Bộ khởi đầu và tuần đầu tiên
 
@@ -423,32 +423,32 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 1, 2, 3, 4, 6)
 - **Mục đích:** Màn chính: hôm nay tập gì, tuần này còn mấy buổi, một nút vào tập.
 - **Nội dung:** Ngày, chuỗi tuần; Bạn đồng hành chào một câu; Thẻ buổi hôm nay: tên buổi, phòng, số bài, số phút; Chip tuần "còn k buổi tuần này"; Nút chính "Vào tập"; Hai lối nhỏ "Đi bộ" và "Xin nghỉ tuần này"; Một chỗ cho một dải (sao lưu, có bản mới, hỏi lại sức khoẻ, bị gỡ khỏi hội); Thanh điều hướng.
-- **Trạng thái và biến thể:** A vừa mở: còn k buổi tuần này; R hôm qua vừa tập: gợi ý nghỉ, không chặn; D đã tập xong hôm nay: "Xem lại buổi tập" sang 4.3, buổi đã dừng thì "Tập tiếp buổi lúc sáng"; F tuần đã đủ: chuỗi 7, "Tập thêm" không tính, không có mảnh; U buổi tối qua đã tự kết thúc: chỉ báo; B vừa quay lại sau khi vắng (6.4); X tuần nghỉ có phép: thẻ bấm được sang 6.3 H, không có huỷ; W tuần làm quen; C hôm nay nghỉ theo ý chủ (mới); E đã đi bộ hôm nay (mới); S tuần Nghỉ ốm (mới); N lời hứa 1 (mới); L chế độ nhẹ: viên nhãn nhỏ (mới); Y chờ bác sĩ (hoặc sau 6.1 nhóm gọi 115, nhóm hai: chờ đi khám): nút chính "Đi bộ", "Học trước động tác, không tạ" (mới); Z dải hỏi lại sức khoẻ sau 12 tháng (mới); K thẻ "Chọn món kế tiếp" (mới); V dải bị gỡ khỏi hội (mới).
+- **Trạng thái và biến thể:** A vừa mở: còn k buổi tuần này; R hôm qua vừa tập: gợi ý nghỉ, không chặn; D đã tập xong hôm nay: "Xem lại buổi tập" sang 4.3, buổi đã dừng thì "Tập tiếp buổi lúc sáng"; F tuần đã đủ: chuỗi 7, "Tập thêm" không tính, không có mảnh; U buổi tối qua đã tự kết thúc: chỉ báo; B vừa quay lại sau khi vắng (6.4); X tuần nghỉ có phép: thẻ bấm được sang 6.3 H, không có huỷ; W tuần làm quen; C hôm nay nghỉ theo ý chủ (mới); E đã đi bộ hôm nay (mới); S tuần Nghỉ ốm: từ lúc khai không có mảnh, mảnh trước đó giữ (mới); N lời hứa 1 (mới); L chế độ nhẹ: viên nhãn nhỏ (mới); Y chỉ đi bộ (nhóm đỏ chưa xác nhận, mang bầu chưa được cho tập, sau sinh còn chỉ đi bộ, sau 6.1 nhóm gọi 115 hoặc nhóm hai): nút chính "Đi bộ", "Học trước động tác, không tạ" (mới); H thẻ "Chủ đã đi khám chưa?" từ tuần chỉ đi bộ liền thứ ba, phải trả lời trong tuần thì tuần đó mới được giữ chuỗi (mới); I tuần vừa được cho tập lại: giữ chuỗi tới Chủ nhật, buổi tạ có mảnh (mới); Z dải hỏi lại sức khoẻ sau 12 tháng (mới); K thẻ "Chọn món kế tiếp" (mới); V dải bị gỡ khỏi hội (mới).
 - **Vào từ:** Mở app; tab Hôm nay. **Đi tới:** → 1.2 (Vào tập); → 1.7 (Đi bộ); → 6.3; → 4.3; → 1.6b; → các tab khác.
 - **Khoảnh khắc của vía:** Bạn đồng hành đẩy nắp hộp chui ra "Chủ đến!"; ngày nghỉ thì ngủ trong hộp đắp chiếc tất.
 - **Hình cần làm:** Có sẵn: kh_box, kh_ready, kh_sleepy, dáng đi bộ của 1.7, dáng của Bình và Găng. Không cần render mới.
 - **Phụ thuộc:** không.
-- **Ghi chú:** Không có ngày tập cố định; "Tập thêm" chỉ dùng cho buổi không tính. Mỗi lần mở tối đa một màn chặn và một dải (R16.2). Luật: 12-system-rules.md R2.2, R2.8, R2.10, R2.12, R3.1, R3.2, R4.10, R6.4, R6.8, R7.1, R7.2, R8.14, R17.8, R17.10, R17.11, R17.22 (F4, F5, F17, Q6, Q7, Q8, Q10).
+- **Ghi chú:** Không có ngày tập cố định; "Tập thêm" chỉ dùng cho buổi không tính. Mỗi lần mở tối đa một màn chặn và một dải (R16.2). Luật: 12-system-rules.md R2.2, R2.8, R2.10, R2.12, R3.1, R3.2, R4.10, R6.4, R6.8, R6.9, R7.1, R7.2, R8.14, R17.8, R17.10, R17.11, R17.22 (F4, F5, F17, Q6, Q7, Q8, Q10).
 
 #### 1.2 · Check-in
 
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 1, 2, 3)
 - **Mục đích:** Hỏi nhanh tình trạng hôm nay để chỉnh buổi tập; ngày bình thường chỉ cần một chạm.
 - **Nội dung:** Thẻ "Như mọi khi": phòng, sức, giấc ngủ, thời gian, dụng cụ, chỗ đau của lần trước; Nút "Như mọi khi" và "Hôm nay khác"; 5 câu: tập ở đâu, thấy thế nào, ngủ bao lâu, bao nhiêu phút, phòng thiếu gì; Dòng "Đau hôm nay" mở 1.2a; Kết quả bằng lời thường, có dòng chỗ đau.
-- **Trạng thái và biến thể:** S một chạm như mọi khi; N lần đầu, chưa có mọi khi; F, L, M, E các câu 2–5; G kết quả bình thường (chế độ nhẹ chọn Sung thì vẫn giữ tạ); Y hơi mệt: mỗi bài bớt 1 lượt, tạ giữ nguyên; V ốm có sốt: "Nghỉ hôm nay" hoặc "Xin nghỉ cả tuần", chữ theo số phép và hạn còn kịp; P chưa trả lời câu sáng hôm sau: hỏi trước (như 1.2c); D đau 9–10: hôm nay nghỉ tạ, đi bộ nhẹ nếu chỗ đau không cản (mới); B đang mang bầu: thẻ nhắc và dấu hiệu dừng (mới).
+- **Trạng thái và biến thể:** S một chạm như mọi khi; N lần đầu, chưa có mọi khi; F, L, M, E các câu 2–5; G kết quả bình thường (chế độ nhẹ chọn Sung thì vẫn giữ tạ); Y hơi mệt: mỗi bài bớt 1 lượt, tạ giữ nguyên; V ốm có sốt: "Nghỉ hôm nay" hoặc "Xin nghỉ cả tuần", chữ theo số phép và hạn còn kịp (sau 21:00 hôm nay không đếm, hết phép thì Nghỉ ốm chỉ cho tuần này, từ lúc khai không có mảnh, mảnh đã có giữ); P chưa trả lời câu sáng hôm sau: hỏi trước (như 1.2c); D đau 9–10: hôm nay nghỉ tạ, đi bộ nhẹ nếu chỗ đau không cản (mới); B đang mang bầu: thẻ nhắc và dấu hiệu dừng (mới).
 - **Vào từ:** 1.1. **Đi tới:** → 1.3; → 1.2b (rất mệt); → 1.1 C (nghỉ hôm nay); → 6.3 F (xin nghỉ cả tuần); → 1.7.
 - **Khoảnh khắc của vía:** Bạn đồng hành hỏi nhỏ nhẹ; vùng là một chấm nhỏ trên chip, không đổi màu cả màn.
 - **Hình cần làm:** Có sẵn: kh_ready, kh_expr_tired, "Khăn hỏi nhỏ nhẹ hôm nay chủ thế nào". Không cần render mới.
 - **Phụ thuộc:** 1.1.
-- **Ghi chú:** Vùng khai ở 0.9 không bị hỏi lại mỗi ngày. "Thiếu dụng cụ hôm nay" chỉ lưu cho buổi này. Chữ ốm và mang bầu chờ D16. Luật: 12-system-rules.md R6.3, R6.7, R6.8, R17.13, R17.15, R17.19, R17.27, R17.29 (F11, F19, F21, Q2, Q24).
+- **Ghi chú:** Vùng khai ở 0.9 không bị hỏi lại mỗi ngày. "Thiếu dụng cụ hôm nay" chỉ lưu cho buổi này. Chữ ốm và mang bầu chờ D16. Luật: 12-system-rules.md R6.3, R6.7, R6.8, R6.9, R17.13, R17.15, R17.19, R17.27, R17.29 (F11, F19, F21, Q2, Q24).
 
 #### 1.2a · Hôm nay đau chỗ nào? (tấm trượt)
 
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 1)
 - **Mục đích:** Khai chỗ đang đau hôm nay, mức và kiểu đau, để app giữ, hạ, đổi hoặc bỏ bài dùng chỗ đó.
 - **Nội dung:** Dòng hổ phách ở đầu tấm "Đau ngực, chóng mặt, khó thở, tim đập loạn? Dừng ngay" sang 6.1; Chỗ đau trên hình trong gương (vai, lưng dưới, cổ tay, gối) và "Chỗ khác" (cổ, khuỷu tay, hông, cổ chân, bàn chân, vết mổ, Ngực); Mức đau năm bậc nỉ; Kiểu đau: âm ỉ / nhói, buốt / tê / lan; Kết quả nói app sẽ làm gì; Nút "Thêm chỗ đau khác".
-- **Trạng thái và biến thể:** P vừa mở; K đã chọn gối; B lưng dưới, hình tự quay lưng; O Chỗ khác: chạm Ngực sang thẳng 6.1 C; L mức đau; T kiểu đau; A kết quả 1–2: tập bình thường, ghi lại (mới); R kết quả 3–4: hạ một nấc, biên độ ngắn, không tăng tạ hôm nay; H kết quả 5–6: đổi bài cùng kiểu chỉ đau 0–2, không có thì bỏ nhóm bài; S kết quả 7–8: không tập chỗ đó hôm nay, mời xem 6.2 (mới); Z kết quả 9–10: sang 1.2 D (mới); X nhói, tê, lan ở mọi mức: không tập chỗ đó hôm nay, mời xem 6.2; M thêm chỗ đau thứ hai (mới); N không đau.
-- **Vào từ:** 1.2 (dòng "Đau hôm nay"). **Đi tới:** → 1.2; → 6.1 C; → 6.2.
+- **Trạng thái và biến thể:** P vừa mở; K đã chọn gối; B lưng dưới, hình tự quay lưng; O Chỗ khác: chạm Ngực sang thẳng 6.1 Q (dựa trên khung C, có "Tôi bấm nhầm"); L mức đau; T kiểu đau; A kết quả 1–2: tập bình thường, ghi lại (mới); R kết quả 3–4: hạ một nấc, biên độ ngắn, không tăng tạ hôm nay; H kết quả 5–6: đổi bài cùng kiểu chỉ đau 0–2, không có thì bỏ nhóm bài; S kết quả 7–8: không tập chỗ đó hôm nay, mời xem 6.2 (mới); Z kết quả 9–10: sang 1.2 D (mới); X nhói, tê, lan ở mọi mức: không tập chỗ đó hôm nay, mời xem 6.2; M thêm chỗ đau thứ hai (mới); N không đau.
+- **Vào từ:** 1.2 (dòng "Đau hôm nay"). **Đi tới:** → 1.2; → 6.1 Q; → 6.2.
 - **Khoảnh khắc của vía:** Bạn đồng hành lo lắng nhẹ, tay đặt lên đúng chỗ đau.
 - **Hình cần làm:** Có sẵn: "Khăn lo lắng, tay đặt lên đúng chỗ đau", hình trong gương. Không cần render mới.
 - **Phụ thuộc:** 1.2, 0.9.
@@ -472,11 +472,11 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Mục đích:** Câu hỏi sáng hôm sau cho mọi lần báo đau từ mức 3, để buổi tới biết hạ thêm hay đi tiếp.
 - **Nội dung:** Tấm trượt nửa màn trên 1.1; Bạn đồng hành lo lắng, tay đặt lên đúng chỗ; Một câu "Chỗ gối trái hôm qua giờ sao rồi?"; Ba nút cao bằng nhau: Hết / Như cũ / Đau hơn; Một dòng kết quả nói buổi tới Khăn làm gì.
 - **Trạng thái và biến thể:** A vừa mở; B hai chỗ đau: hỏi lần lượt, đầu tấm ghi 1/2; C chọn Hết: đi tiếp theo luật hạ nấc (bài đang khoá vì 7–10 thì mở lại ở Tôi › Sức khoẻ); D chọn Như cũ: buổi tới hạ thêm một nấc và bớt một set; E chọn Đau hơn: như D, thêm lối "Khi nào nên đi khám?" sang 6.2; F đã 14 ngày có check-in: khuyên đi khám, nút chính sang 6.2 A.
-- **Vào từ:** Tự hiện ở lần mở app kế tiếp sau một lần báo đau từ mức 3 (1.2a, 1.4b); bỏ qua thì 1.2 hỏi lại ở bước đầu. **Đi tới:** → 1.1, hoặc tiếp check-in; → 6.2; → 5.7.
+- **Vào từ:** Tự hiện ở lần mở app kế tiếp sau một lần báo đau từ mức 3 (1.2a, 1.4b), nhưng chỉ từ ngày hôm sau theo giờ máy; chưa trả lời (bỏ qua hay tấm bị dời) thì 1.2 hỏi ở bước đầu. **Đi tới:** → 1.1, hoặc tiếp check-in; → 6.2; → 5.7.
 - **Khoảnh khắc của vía:** Bạn đồng hành lo lắng nhẹ, tay đặt lên đúng chỗ đau hôm qua.
 - **Hình cần làm:** Dùng lại "Khăn lo lắng, tay đặt lên đúng chỗ đau" và hình trong gương của 1.2a. Không cần render mới.
 - **Phụ thuộc:** 1.2a, 1.4b.
-- **Ghi chú:** Thứ tự trong hàng màn tự hiện chờ chốt (SCREEN-CHANGES mục 7 L1, L2). Chữ chờ D16. Luật: 12-system-rules.md R17.15, R17.29, R17.30, R17.31 (Q24).
+- **Ghi chú:** Đứng thứ 7 trong các màn chặn của R16.2. Chữ chờ D16. Luật: 12-system-rules.md R17.15, R17.29, R17.30, R17.31 (Q24).
 
 #### 1.3 · Buổi tập hôm nay (xem trước)
 
@@ -518,13 +518,13 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 1)
 - **Mục đích:** Báo đau ngay trong lúc tập và nhận cách xử lý theo thang đau.
-- **Nội dung:** Dòng hổ phách "Đau ngực, chóng mặt, khó thở, tim đập loạn? Dừng ngay" sang 6.1; Chỗ đau (danh sách chung, có Ngực sang 6.1); Mức đau năm bậc nỉ; Kiểu đau: âm ỉ / nhói, buốt / tê, lan / tăng dần / nghe rắc, sưng nhanh, khớp lệch; Kết quả nói làm gì ngay và phần còn lại của buổi.
-- **Trạng thái và biến thể:** P vừa mở; K lưng dưới, hình quay lưng; L mức đau; T kiểu đau (thêm "nghe rắc, sưng nhanh, khớp lệch" sang 6.1 N: dừng chỗ đó, chỗ khác tập tiếp); A 1–2: ghi lại, tập tiếp; B 3–4: giảm tạ khoảng 20%, xuống chậm 3 giây, lần sau bắt đầu thấp hơn một nấc; C 5–6 hoặc tăng dần: đổi bài hoặc bỏ, các bài sau dùng chỗ đó hạ một nấc; X nhói, tê, lan: dừng bài, không tập chỗ đó nữa, mời 6.2; D 7–8: dừng bài, không tập chỗ đó nữa hôm nay (mới); E 9–10: nút chính "Kết thúc buổi", khuyên đi khám (mới); Q hỏi lại sau một set ở mức 3–4 (mới); S người sau sinh: dòng són tiểu, nặng tức vùng chậu (mới).
+- **Nội dung:** Dòng hổ phách "Đau ngực, chóng mặt, khó thở, tim đập loạn? Dừng ngay" sang 6.1; Chỗ đau (danh sách chung, có Ngực sang 6.1 Q với "Tôi bấm nhầm"); Mức đau năm bậc nỉ; Kiểu đau: âm ỉ / nhói, buốt / tê, lan / tăng dần / nghe rắc, sưng nhanh, khớp lệch; Kết quả nói làm gì ngay và phần còn lại của buổi.
+- **Trạng thái và biến thể:** P vừa mở; K lưng dưới, hình quay lưng; L mức đau; T kiểu đau (thêm "nghe rắc, sưng nhanh, khớp lệch" sang 6.1 N: dừng chỗ đó, chỗ khác tập tiếp); A 1–2: ghi lại, tập tiếp (dừng buổi khi chỉ báo 1–2 không tăng là tự dừng, không có mảnh); B 3–4: giảm tạ khoảng 20%, xuống chậm 3 giây, lần sau bắt đầu thấp hơn một nấc; C 5–6 hoặc tăng dần: đổi bài hoặc bỏ, các bài sau dùng chỗ đó hạ một nấc; X nhói, tê, lan: dừng bài, không tập chỗ đó nữa, mời 6.2; D 7–8: dừng bài, không tập chỗ đó nữa hôm nay (mới); E 9–10: nút chính "Kết thúc buổi", khuyên đi khám (mới); Q hỏi lại sau một set ở mức 3–4 (mới); S người sau sinh: dòng són tiểu, nặng tức vùng chậu (mới).
 - **Vào từ:** 1.4 (nút "Báo đau"). **Đi tới:** → 1.4 với bài đã chỉnh; → 6.1; → 6.2; → 1.5 (kết thúc buổi).
 - **Khoảnh khắc của vía:** Bạn đồng hành dừng bắt chước, quay sang nhìn chủ, lo.
 - **Hình cần làm:** Có sẵn: hình trong gương và nét mặt lo của 1.2a. Không cần render mới.
 - **Phụ thuộc:** 1.4, 1.2a.
-- **Ghi chú:** Dừng sau khi báo đau là dừng vì an toàn: có mảnh nếu đã xong ít nhất 1 bài (xem SCREEN-CHANGES CN2 về mức 1–2). Chữ chờ D16. Luật: 12-system-rules.md R2.6, R2.7, R17.14, R17.26, R17.28, R17.31, R17.33 (F2, F45, Q1, Q24).
+- **Ghi chú:** Buổi dừng có mảnh (nếu đã xong ít nhất 1 bài) khi có một trong bốn cửa của "dừng vì an toàn": báo đau từ mức 3; đau nhói, buốt, tê, lan ở mọi mức; app bảo dừng bài hay dừng vùng (đau tăng dần, dấu hiệu sau sinh, "Dừng chỗ này" của 6.1); kết thúc qua 6.1. Báo 1–2 không tăng rồi dừng là tự dừng. Chữ chờ D16. Luật: 12-system-rules.md R2.5, R2.6, R2.7, R17.14, R17.26, R17.28, R17.31, R17.33 (F2, F45, Q1, Q24).
 
 #### 1.4c · Hỏi bước tạ lần đầu dùng dụng cụ (tấm trượt)
 
@@ -579,7 +579,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 3)
 - **Mục đích:** Cho thoát buổi mà không mất những gì đã ghi, và nói đúng buổi được tính thế nào.
 - **Nội dung:** Nút chính an toàn "Tập tiếp"; "Kết thúc buổi tại đây" kèm dòng tính gì; "Để đó, tập tiếp trong hôm nay" kèm dòng "Quá 3 tiếng không ghi set thì buổi tự kết thúc ở đây."
-- **Trạng thái và biến thể:** Y đã xong ít nhất 1 bài: tính 1 buổi, không có mảnh (tự dừng); N chưa xong bài nào: nháp, chưa tính, tập tiếp được trong 3 tiếng; P đã báo đau trong buổi: tính 1 buổi, có 1 mảnh (mới).
+- **Trạng thái và biến thể:** Y đã xong ít nhất 1 bài: tính 1 buổi, không có mảnh (tự dừng, kể cả khi chỉ báo hơi ê 1–2 không tăng); N chưa xong bài nào: nháp, chưa tính, tập tiếp được trong 3 tiếng; P buổi có một trong bốn cửa của dừng vì an toàn (báo đau từ mức 3, nhói, tê, lan, app đã bảo dừng bài hay vùng, hoặc qua 6.1): tính 1 buổi, có 1 mảnh (mới).
 - **Vào từ:** 1.4 (nút đóng). **Đi tới:** → 1.5, → 1.1, hoặc → 1.4.
 - **Khoảnh khắc của vía:** Bạn đồng hành không tỏ ra thất vọng.
 - **Hình cần làm:** Không cần hình mới.
@@ -590,13 +590,13 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 - **Ưu tiên / trạng thái:** MVP · Chưa thiết kế (mới 2026-12-06, Đợt 2 của ux-review/SCREEN-CHANGES.md)
 - **Mục đích:** Hai lần đầu gặp một bài, dò mức tạ từ mức thử nhẹ bằng một câu ba lựa chọn sau mỗi set; với người đã tập, hỏi mức đang nâng.
-- **Nội dung:** Tấm thấp trên màn nghỉ, không che đồng hồ; Bạn đồng hành ôm đĩa tạ nghiêng đầu; Câu "Set này thế nào?" với ba nút: Nhẹ (còn làm được 5 lần nữa trở lên), Vừa (còn 2–4 lần), Nặng (còn 0–1 lần, hoặc động tác bị xấu đi); Một dòng nói set sau Khăn làm gì; Với người đã tập: hai ô số kg và số lần, nút "Bắt đầu từ đây", liên kết "Không nhớ".
+- **Nội dung:** Tấm thấp trên màn nghỉ, không che đồng hồ; Bạn đồng hành ôm đĩa tạ nghiêng đầu; Câu "Set này thế nào?" với ba nút: Nhẹ (còn làm được 5 lần nữa trở lên), Vừa (còn 2–4 lần), Nặng (còn 0–1 lần, hoặc động tác bị xấu đi); Một dòng nói set sau Khăn làm gì; Với người đã tập: hai ô số kg và số lần, nút "Bắt đầu từ đây", liên kết "Không nhớ" (dò mức, cột chọn theo bảng mức thử như mọi người).
 - **Trạng thái và biến thể:** A sau set dò, chưa chọn; B chọn Nhẹ: set sau lên một nấc; C chọn Vừa: giữ; D chọn Nặng: set sau xuống một nấc; E đã lên 2 nấc hoặc đủ 2 set: dò tới đây thôi; F người đã tập, lần đầu gặp bài chính: hỏi mấy kg, mấy lần (số kiểm theo 0,25–50 kg); G sau khi khai: bắt đầu thấp hơn một nấc, buổi đầu dừng khi còn 3 lần (nghỉ 2–6 tháng thì bắt đầu ở khoảng một nửa).
 - **Vào từ:** 1.4 (sau mỗi set dò, hoặc trước set đầu của bài chính với người đã tập). **Đi tới:** → 1.4.
 - **Khoảnh khắc của vía:** Bạn đồng hành ôm cái đĩa tạ, nghiêng đầu hỏi.
 - **Hình cần làm:** Dùng lại "Khăn nhấc thử cái đĩa tạ nhỏ nhất" của 1.4c. Không cần render mới.
 - **Phụ thuộc:** 1.4.
-- **Ghi chú:** Mức thử theo cột thấp hay cột cao của 12-system-rules.md R17.36. Hai lần dò không để set nào rơi vào Nặng; mỗi bài lên tối đa 2 nấc, tối đa 2 set mỗi buổi. Mức cuối của lần dò là mốc gốc, chưa phải kỷ lục. Mỗi lần gặp bài mới (đổi bài, đổi phòng) lại dò. Chữ chờ D16. Luật: R11.1, R16.6, R17.36–R17.40, R17.44 (Q19, Q25).
+- **Ghi chú:** Mức thử theo cột thấp hay cột cao của 12-system-rules.md R17.36. Mức khai của người nghỉ 8 tuần tới 180 ngày đi qua bảng vắng lâu (R17.39, R17.44). Hai lần dò không để set nào rơi vào Nặng; mỗi bài lên tối đa 2 nấc, tối đa 2 set mỗi buổi. Mức cuối của lần dò là mốc gốc, chưa phải kỷ lục. Mỗi lần gặp bài mới (đổi bài, đổi phòng) lại dò. Chữ chờ D16. Luật: R11.1, R16.6, R17.36–R17.40, R17.44 (Q19, Q25).
 
 #### 1.5 · Buổi này thế nào?
 
@@ -615,19 +615,19 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 3, 4, 6)
 - **Mục đích:** Khen buổi tập trước, rồi mới tới mảnh đồ; nói đúng buổi được tính thế nào; mời gửi vào hội.
 - **Nội dung:** Lời khen chỉ nhắc bài có trong buổi; Dòng nhỏ "Buổi này: Vừa · sửa"; Thẻ tuần: chuỗi tuần, các ngày đã tập, dòng "tính gì"; Thẻ mảnh: món đang gom, mảnh mới, thanh, một dòng chuyện của món; Nút chính: Xong, Nhận món (1.6a) hoặc Xem mốc (1.6c); Nút "Gửi vào hội", mỗi buổi một bài.
-- **Trạng thái và biến thể:** A đủ tuần, chuỗi lên 7, thanh đầy; B buổi thường giữa tuần; C có kỷ lục (chế độ nhẹ và lúc lên dần không khen kỷ lục kg); D vượt lời hứa: tập thêm, không tính, không có mảnh; E buổi rút gọn: vẫn tính, có mảnh; F đi bộ; H tự dừng giữa chừng: tính 1 buổi, không có mảnh; S dừng vì an toàn: tính 1 buổi, có mảnh (mới); R buổi thứ hai trong ngày: tập thêm; I chưa có hội; J mất mạng; K tủ đồ đang ẩn: mảnh vẫn tích; M tấm gửi vào hội (thêm vào bài đã đăng); P chạm mốc; N, O Bình, Găng; W tuần làm quen (mới); Z chuỗi 0 lên 1 (mới); ZA chuỗi đang 0 sau tuần hụt: trung tính, có chuỗi dài nhất (mới); G vừa có thêm phép (mới); V tập trong tuần nghỉ có phép, đủ N thì phép trả lại (mới); Q tuần Nghỉ ốm: không có mảnh (mới); T tập nốt buổi lúc sáng (mới); U thanh khác lời hứa sau khi giảm (mới); Y thanh đầy lần hai trong tuần: món vào tủ sáng Thứ Hai (mới); X hết món (mới); L chạm lại mốc đã có: một dòng khen (mới); ZB có kỷ lục đầu tiên: nút "Xem mốc" (mới).
+- **Trạng thái và biến thể:** A đủ tuần, chuỗi lên 7, thanh đầy; B buổi thường giữa tuần; C có kỷ lục (chế độ nhẹ và lúc lên dần không khen kỷ lục kg); D vượt lời hứa: tập thêm, không tính, không có mảnh; E buổi rút gọn: vẫn tính, có mảnh; F đi bộ; H tự dừng giữa chừng (kể cả chỉ báo hơi ê 1–2 rồi dừng): tính 1 buổi, không có mảnh; S dừng vì an toàn (báo đau từ mức 3, nhói, tê, lan, app bảo dừng bài hay vùng, hoặc qua 6.1): tính 1 buổi, có mảnh (mới); R buổi thứ hai trong ngày: tập thêm; I chưa có hội; J mất mạng; K tủ đồ đang ẩn: mảnh vẫn tích; M tấm gửi vào hội (thêm vào bài đã đăng); P chạm mốc; N, O Bình, Găng; W tuần làm quen (mới); Z chuỗi 0 lên 1 (mới); ZA chuỗi đang 0 sau tuần hụt: trung tính, có chuỗi dài nhất (mới); G vừa có thêm phép (mới); V tập trong tuần nghỉ có phép, đủ N thì phép trả lại (mới); Q tuần Nghỉ ốm: từ lúc khai không có mảnh, mảnh trước đó giữ (mới); T tập nốt buổi lúc sáng (mới); U thanh khác lời hứa sau khi giảm (mới); Y thanh đầy lần hai trong tuần: món vào tủ sáng Thứ Hai, nhiều món chờ thì mỗi tuần một món (mới); X hết món (mới); L chạm lại mốc đã có: một dòng khen (mới); ZB có kỷ lục đầu tiên: nút "Xem mốc" (mới); ZC buổi bắt đầu lúc giờ máy lùi quá 10 phút: Tập thêm, không tính cho tuần nào, không có mảnh (mới); ZD tuần vừa ra khỏi chỉ đi bộ: giữ chuỗi tới Chủ nhật, buổi tạ có mảnh (mới).
 - **Vào từ:** 1.5; 1.7. **Đi tới:** → 1.6c, → 1.6a, → 1.1; đăng xong → 2.1.
 - **Khoảnh khắc của vía:** Bạn đồng hành vui theo mức; đủ tuần hay chạm mốc thì Khăn hất mũ trùm thành áo choàng, Bình bật nắp, Găng nắm mào thành nắm đấm.
 - **Hình cần làm:** Có sẵn: kh_win, kh_win2, dáng ăn mừng của Bình và Găng. Không cần render mới.
 - **Phụ thuộc:** 1.5.
-- **Ghi chú:** Phần thưởng ghi vào sổ lúc buổi kết thúc; 1.6x chỉ trình chiếu, chưa xem thì chạy lại lần mở sau. Thứ tự sau buổi: 1.6, 1.6c, quà, 1.6b, 2.3a, 1.1. Luật: 12-system-rules.md R2.2–R2.6, R2.10, R4.6, R4.8, R4.13, R4.15, R5.5, R6.1, R6.4, R6.9, R7.1, R10.2, R12.2, R16.1, R16.3, R16.7, R17.21, R17.46 (F11, F16, F43, F44, F45, Q1, Q9, Q10, Q11, Q15).
+- **Ghi chú:** Phần thưởng ghi vào sổ lúc buổi kết thúc; 1.6x chỉ trình chiếu, chưa xem thì chạy lại lần mở sau. Thứ tự sau buổi: 1.6, 1.6c, quà, 1.6b, 2.3a, 1.1. Luật: 12-system-rules.md R1.5, R2.2–R2.6, R2.10, R4.6, R4.8, R4.13, R4.15, R5.5, R6.1, R6.4, R6.9, R7.1, R10.2, R17.10, R12.2, R16.1, R16.3, R16.7, R17.21, R17.46 (F11, F16, F43, F44, F45, Q1, Q9, Q10, Q11, Q15).
 
 #### 1.6a · Nhận món: thanh đầy
 
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 6)
 - **Mục đích:** Khoảnh khắc mở khoá khi thanh đầy hoặc chạm mốc: món về tủ và bạn đồng hành mặc ngay.
 - **Nội dung:** Ba nhịp: mảnh bay lại, ghép thành món và bung sáng, bạn đồng hành đang mặc món; Tên món và chuyện của món (tối đa 3 dòng); Nút chính "Đeo luôn" (tạ thì "Cầm luôn"), nút phụ "Cất vào tủ"; Một dòng khi món mới thay món đang mặc cùng ô; "Gửi vào hội" thêm món vào bài của buổi.
-- **Trạng thái và biến thể:** A món thường của lộ trình; G, X khoảnh khắc ghép; R món mốc 4 tuần; C bản màu; H món đầu tiên cần N mảnh (lời hứa 1 thì 1 mảnh); T món của kỷ lục đầu tiên; B Bình; L bản màu cuối, tủ đã đủ: về thẳng 1.1 (mới); O còn đúng 1 món thường: bỏ bước chọn (mới); M món chờ tới Thứ Hai, chạy ở lần mở app đầu tiên từ Thứ Hai (mới).
+- **Trạng thái và biến thể:** A món thường của lộ trình; G, X khoảnh khắc ghép; R món mốc 4 tuần; C bản màu; H món đầu tiên cần N mảnh (lời hứa 1 thì 1 mảnh); T món của kỷ lục đầu tiên; B Bình; L bản màu cuối, tủ đã đủ: về thẳng 1.1 (mới); O còn đúng 1 món thường: bỏ bước chọn (mới); M món chờ tới Thứ Hai, chạy ở lần mở app đầu tiên từ Thứ Hai, còn món chờ thì "Món kế tiếp về Thứ Hai tuần sau." (mới).
 - **Vào từ:** 1.6 (thanh đầy), 1.6c. **Đi tới:** → 1.6b (món của lộ trình) hoặc → 1.1.
 - **Khoảnh khắc của vía:** Bạn đồng hành lôi món từ hộp ra, mặc vào, xoay một vòng khoe.
 - **Hình cần làm:** Có sẵn: ba nhịp ghép món, render mặc thật trên rig. Không cần render mới cho kế hoạch này.
@@ -639,12 +639,12 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 6)
 - **Mục đích:** Sau khi nhận món của lộ trình, chọn món gom ở chu kỳ tới; mảnh nhận trong lúc chưa chọn vẫn được giữ.
 - **Nội dung:** Khăn bới hộp ĐỒ BỎ QUÊN; 3 món chưa có (ít hơn thì bày số còn lại), mỗi ô tên và một dòng chuyện; Chạm một ô là bạn đồng hành mặc thử; Nút "Gom món này"; Khi mở từ thẻ ở 1.1, 3.1: dòng số mảnh đang giữ.
-- **Trạng thái và biến thể:** T còn từ 3 món thường; P đã chọn, mặc thử cạnh hộp; F còn ít hơn 3 món; A bày bản màu sau khi đủ 6 món thường; K mở từ thẻ "Chọn món kế tiếp", đang giữ 2 mảnh (mới); thoát không chọn thì mảnh vẫn giữ, thẻ hiện ở 1.1 và 3.1; còn đúng 1 món thì không hiện màn này; tủ đồ ẩn thì app tự chọn.
+- **Trạng thái và biến thể:** T còn từ 3 món thường; P đã chọn, mặc thử cạnh hộp; F còn ít hơn 3 món; A bày bản màu sau khi đủ 6 món thường; K mở từ thẻ "Chọn món kế tiếp", đang giữ 2 mảnh; số mảnh cần theo lời hứa của tuần có mảnh đầu tiên đang giữ (mới); thoát không chọn thì mảnh vẫn giữ, thẻ hiện ở 1.1 và 3.1; còn đúng 1 món thì không hiện màn này; tủ đồ ẩn thì app tự chọn.
 - **Vào từ:** 1.6a; thẻ "Chọn món kế tiếp" ở 1.1, 3.1. **Đi tới:** → 1.1 (hoặc → 2.3a nếu buổi này làm hội đủ thử thách).
 - **Khoảnh khắc của vía:** Bạn đồng hành bới hộp, giơ từng món lên.
 - **Hình cần làm:** Có sẵn: render mặc thử các món. Không cần render mới.
 - **Phụ thuộc:** 1.6a.
-- **Ghi chú:** Không may rủi: chủ luôn thấy trước món sắp nhận. Món đầu tiên luôn là Băng đô len 1996. Luật: 12-system-rules.md R4.8, R4.10, R4.11, R4.12, R4.15 (F4).
+- **Ghi chú:** Không may rủi: chủ luôn thấy trước món sắp nhận. Món đầu tiên luôn là Băng đô len 1996. Luật: 12-system-rules.md R4.4, R4.8, R4.10, R4.11, R4.12, R4.15 (F4).
 
 #### 1.6c · Chạm mốc
 
@@ -677,12 +677,12 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 4)
 - **Mục đích:** Một màn cho cả hội: tuần này ai giữ lời hứa đến đâu, thử thách chung, chuỗi của hội, bảng tin.
 - **Nội dung:** Tên hội, chuỗi tuần của hội cạnh ba bạn đồng hành chồng nhau, dòng "còn 2 người chưa đủ" (không nêu tên); Thẻ thử thách "8/15 · Mục tiêu 15 trên 19 buổi đã hứa"; Bảng tuần xếp theo phần trăm lời hứa (tối đa 100%, ai đủ thì đồng hạng), năm nhãn hội; Bảng tin: bài buổi tập, kỷ lục, món mới, nút đập tay; Dải báo cho người lập hội và người nhận quyền; Chấm báo trên tab Hội.
-- **Trạng thái và biến thể:** A vừa mở; B bảng tin đủ loại bài; C có bình luận mới hoặc có người trả lời bình luận của chủ; D đầu tuần, chưa ai tập; E bảng tin trống; F hội 1 người: chưa có thử thách, mời bạn; G có người nghỉ có phép; H đồng hạng; I mất mạng; J Thứ Hai: "Tuần trước: đang chờ Minh gửi" (mới); K đủ năm nhãn và dòng "Một thành viên đã rời" (mới); L chuỗi hội 0, có chuỗi dài nhất (mới); N dải "Có 1 bình luận bị báo" cho người lập hội (mới); O dải nhận quyền lập hội (mới); P có người vượt lời hứa: tối đa 100% (mới); chưa có hội thì là 2.9.
+- **Trạng thái và biến thể:** A vừa mở (số chuỗi hội giữa tuần là số tạm, chốt hẳn sau Thứ Hai); B bảng tin đủ loại bài; C có bình luận mới hoặc có người trả lời bình luận của chủ; D đầu tuần, chưa ai tập; E bảng tin trống; F hội 1 người: chưa có thử thách, mời bạn; G có người nghỉ có phép (mục tiêu giữ phần người đó đã góp: "13 trên 17 buổi"); H đồng hạng; I mất mạng; J Thứ Hai: "Tuần trước: đang chờ Minh gửi" (mới); K đủ năm nhãn và dòng "Một thành viên đã rời" (mới); L chuỗi hội 0, có chuỗi dài nhất (mới); N dải "Có 1 bình luận bị báo" cho người lập hội (mới); O dải nhận quyền lập hội (mới); P có người vượt lời hứa: tối đa 100% (mới); Q tấm "Đây là tôi" cho bản mới khi người lập hội gỡ bản cũ (mới); chưa có hội thì là 2.9.
 - **Vào từ:** Tab Hội; sau khi đăng ở 1.6. **Đi tới:** → 2.2, 2.3, 2.5, 2.6, 2.7.
 - **Khoảnh khắc của vía:** Đập tay: bàn tay nỉ vàng bay từ hộp nhà này sang hộp nhà kia.
 - **Hình cần làm:** Có sẵn: avatar có đồ, ba bạn chồng nhau, bàn tay nỉ. Không cần render mới.
 - **Phụ thuộc:** 0.14.
-- **Ghi chú:** Không bao giờ so mức tạ, không hiện cân nặng, số đo, chỗ đau, chế độ nhẹ. Người được tính, mục tiêu, chốt tuần: 12-system-rules.md R9. Luật: R5.7, R6.5, R8.11, R8.15, R8.17, R9.1–R9.4, R9.6, R9.7, R9.9, R9.10, R9.12, R10.5 (F16, F32, F34, F35, Q3, Q4, Q7, Q13, Q14, Q16).
+- **Ghi chú:** Không bao giờ so mức tạ, không hiện cân nặng, số đo, chỗ đau, chế độ nhẹ. Người được tính, mục tiêu, chốt tuần: 12-system-rules.md R9. Luật: R5.7, R6.5, R8.11, R8.15, R8.17, R13.7, R9.1–R9.4, R9.6, R9.7, R9.9, R9.10, R9.12, R10.5 (F16, F32, F34, F35, Q3, Q4, Q7, Q13, Q14, Q16).
 
 #### 2.1a · Cho vía (khoảnh khắc)
 
@@ -713,7 +713,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 4)
 - **Mục đích:** Chi tiết mục tiêu chung tuần này và ai đã góp bao nhiêu buổi.
 - **Nội dung:** Cảnh phòng tập với công tắc quạt trần; Số buổi cả hội góp trên mục tiêu ("8/15"), dòng "Mục tiêu 15 trên 19 buổi đã hứa"; Dòng "Quạt tính theo tổng buổi, chuỗi của hội tính theo từng người."; Dải hạt nỉ của tuần; Ai góp gì, giữ thứ tự hội, mỗi người góp tối đa bằng lời hứa, tên viết tắt dưới đoạn thanh; Phần thưởng cả hội cùng nhận.
-- **Trạng thái và biến thể:** A đang chạy; B cuộn xuống, phần thưởng; C có người nghỉ có phép: buổi đã tập trước khi xin vẫn trên thanh (8/13); D đã đủ (15/15); E tuần trước chưa đủ: "hoãn sang tuần sau", Thứ Hai ghi đang chờ ai gửi; F mất mạng; G hội 10 người (13/24): phân biệt người bằng tên viết tắt; H tuần sau khi đã thắng (mới); I dưới 2 người được tính: chưa có thử thách (mới); J ai góp gì đủ ca: vượt lời hứa, tuần làm quen, Nghỉ ốm (mới).
+- **Trạng thái và biến thể:** A đang chạy; B cuộn xuống, phần thưởng; C có người nghỉ có phép: buổi đã tập trước khi xin vẫn trên thanh và vẫn trong tổng lời hứa (8/13, "13 trên 17 buổi"); D đã đủ (15/15); E tuần trước chưa đủ: "hoãn sang tuần sau", Thứ Hai ghi đang chờ ai gửi; F mất mạng; G hội 10 người (13/24): phân biệt người bằng tên viết tắt; H tuần sau khi đã thắng (mới); I dưới 2 người được tính: chưa có thử thách (mới); J ai góp gì đủ ca: vượt lời hứa, tuần làm quen, Nghỉ ốm (mới).
 - **Vào từ:** 2.1. **Đi tới:** → 2.3a, → 2.1.
 - **Khoảnh khắc của vía:** "Ba bạn bằng một người": cả hội đủ buổi thì bật được quạt trần.
 - **Hình cần làm:** Có sẵn: cảnh quạt trần (bản nháp render). Bản đầu chỉ có cảnh quạt. Không cần render mới.
@@ -749,12 +749,12 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 4)
 - **Mục đích:** Danh sách người trong hội; người lập hội gỡ được thành viên.
 - **Nội dung:** Hàng bạn đồng hành của cả hội; Mỗi dòng: bạn đồng hành đang mặc đồ, tên, tên bạn đồng hành, lời hứa, chuỗi tuần riêng thật, nhãn hội (Nghỉ có phép, Nghỉ ốm, Nghỉ, Tuần làm quen, Đang vắng), nhãn "lập hội" ở người đang giữ quyền; Chạm một dòng mở tấm thành viên; Nút "Mời bạn".
-- **Trạng thái và biến thể:** A vừa mở; B có người mới vào: nhãn Tuần làm quen, chuỗi riêng thật; C có người nghỉ có phép; D hội đầy 10 người; E mất mạng; F tấm thành viên, người lập hội thấy "Gỡ khỏi hội" (mới); G xác nhận gỡ: người bị gỡ vẫn được tính tới hết tuần (mới); H Đang vắng, không có số ngày vắng (mới); I nhãn lập hội đã chuyển (mới).
+- **Trạng thái và biến thể:** A vừa mở; B có người mới vào: nhãn Tuần làm quen, chuỗi riêng thật; C có người nghỉ có phép; D hội đầy 10 người; E mất mạng; F tấm thành viên, người lập hội thấy "Gỡ khỏi hội" (mới); G xác nhận gỡ: người bị gỡ vẫn được tính tới hết tuần (mới); H Đang vắng, không có số ngày vắng (mới); I nhãn lập hội đã chuyển (mới); J chọn lý do gỡ: "Gỡ khỏi hội" hoặc "Đã có bản mới", chọn bản mới trong số người vào 2 tuần gần đây (mới); K chờ bản mới xác nhận (mới); L đã gỡ bản cũ: thôi tính từ đầu tuần gỡ, bản mới nhận lại tên (mới).
 - **Vào từ:** 2.1. **Đi tới:** → 2.6; tấm thành viên.
 - **Khoảnh khắc của vía:** Các bạn đồng hành đứng thành hàng.
 - **Hình cần làm:** Dùng avatar có sẵn. Không cần render mới.
 - **Phụ thuộc:** 2.1.
-- **Ghi chú:** Không hiện cân nặng, số đo, chỗ đau, số kg. 2.5a để bản 1.1, dòng không mở 2.5a. Luật: 12-system-rules.md R5.7, R7.3, R8.4, R8.7, R8.11, R8.13–R8.15, R8.17, R13.7 (F35, F49, Q4, Q7).
+- **Ghi chú:** Không hiện cân nặng, số đo, chỗ đau, số kg. 2.5a để bản 1.1, dòng không mở 2.5a. Luật: 12-system-rules.md R5.7, R7.3, R8.4, R8.12, R8.7, R8.11, R8.13–R8.15, R8.17, R13.7 (F35, F49, Q4, Q7).
 
 #### 2.5a · Hồ sơ bạn tập
 
@@ -784,12 +784,12 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 4)
 - **Mục đích:** Đổi tên hội, đổi mã, rời hội.
 - **Nội dung:** Bạn đồng hành cạnh chiếc hộp có nhãn tên hội; Tên hội (tối đa 16 ký tự): "Huỷ" / "Lưu tên"; Đổi mã (người lập hội); Rời hội (tấm xác nhận theo số người thật); Áo đội (bản 1.1) chỉ hiện Sắp có.
-- **Trạng thái và biến thể:** A người lập hội; B thành viên thường: chỉ xem; C đang sửa tên; D xác nhận rời hội: vẫn được tính tới hết tuần, quyền sang người vào sớm nhất còn hoạt động; E, F đổi mã; G mất mạng: "Mã có thể đã đổi."; H lỗi tên trống, tên dài (mới); I người cuối cùng rời: hội đóng, mã hết dùng (mới).
+- **Trạng thái và biến thể:** A người lập hội; B thành viên thường: chỉ xem; C đang sửa tên; D xác nhận rời hội: vẫn được tính tới hết tuần, quyền sang người vào sớm nhất còn hoạt động, vừa vào lại trong 8 tuần thì báo ngày được vào lại; E, F đổi mã; G mất mạng: "Mã có thể đã đổi."; H lỗi tên trống, tên dài (mới); I người cuối cùng rời: hội đóng, mã hết dùng (mới).
 - **Vào từ:** 2.1; dải nhận quyền ở 2.1. **Đi tới:** → 2.1 hoặc → 2.9.
 - **Khoảnh khắc của vía:** Bạn đồng hành cầm bút dạ viết lại nhãn hộp.
 - **Hình cần làm:** Có sẵn: "Khăn dán nhãn tên hội lên chiếc hộp". Không cần render mới.
 - **Phụ thuộc:** 2.1.
-- **Ghi chú:** Rời hội không xoá nhật ký trên máy; bài cũ giữ dưới tên người rời. Chỉ người lập hội đổi tên, đổi mã, gỡ thành viên (ở 2.5), xử lý báo cáo. Luật: 12-system-rules.md R8.10, R8.13, R8.15, R8.16, R15.2 (F35, F50).
+- **Ghi chú:** Rời hội không xoá nhật ký trên máy; bài cũ giữ dưới tên người rời. Chỉ người lập hội đổi tên, đổi mã, gỡ thành viên (ở 2.5), xử lý báo cáo. Luật: 12-system-rules.md R8.10, R8.12, R8.13, R8.15, R8.16, R15.2 (F35, F50).
 
 #### 2.8 · Phòng tập của tổ
 
@@ -930,25 +930,25 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 5)
 - **Mục đích:** Danh sách mọi buổi đã tập, chia theo tuần, mỗi tuần đủ mấy trên lời hứa.
-- **Nội dung:** Số buổi tuần này to ở đầu; Dòng đếm bằng đúng số thẻ (buổi tạ, buổi giữ lời, đi bộ); Mỗi thẻ: ngày, tên buổi, phòng, số phút; Chip ngoại lệ nói luôn cách tính: "Dừng vì đau · có mảnh", "Tự dừng · không mảnh", "Tập thêm · không tính", "Rút gọn · có mảnh", "Đi bộ"; Thẻ tuần trung tính cho tuần đặc biệt.
+- **Nội dung:** Số buổi tuần này to ở đầu; Dòng đếm bằng đúng số thẻ (buổi tạ, buổi giữ lời, đi bộ); Mỗi thẻ: ngày, tên buổi, phòng, số phút; Chip ngoại lệ nói luôn cách tính: "Dừng vì an toàn · có mảnh" (báo đau từ mức 3, nhói, tê, lan, app bảo dừng, hoặc qua 6.1), "Tự dừng · không mảnh" (kể cả chỉ báo hơi ê 1–2), "Tập thêm · không tính", "Tập thêm · giờ máy lùi", "Rút gọn · có mảnh", "Đi bộ"; Thẻ tuần trung tính cho tuần đặc biệt.
 - **Trạng thái và biến thể:** A vừa mở; B tuần có buổi mệt, buổi báo đau, buổi rút gọn; C tuần nghỉ có phép và buổi đi bộ (thẻ đi bộ mở 4.3 L); E tuần lỡ; F vừa xoá buổi, dải Hoàn tác; D trống; G tuần Nghỉ ốm, tuần làm quen, tuần đứng yên sau khôi phục (mới).
 - **Vào từ:** 4.1. **Đi tới:** → 4.3.
 - **Khoảnh khắc của vía:** Không có bạn đồng hành (màn dữ liệu).
 - **Hình cần làm:** Không cần hình mới.
 - **Phụ thuộc:** 4.1.
-- **Ghi chú:** Mỗi ngày tính tối đa 1 buổi tạ. Luật: 12-system-rules.md R2.2–R2.6, R5.2, R6.8, R7.1 (F39, Q1).
+- **Ghi chú:** Mỗi ngày tính tối đa 1 buổi tạ. Luật: 12-system-rules.md R1.5, R2.2–R2.6, R5.2, R6.8, R7.1 (F39, Q1).
 
 #### 4.3 · Chi tiết một buổi
 
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 5)
 - **Mục đích:** Xem lại, sửa hoặc xoá một buổi: từng bài, từng set, buổi được tính thế nào.
 - **Nội dung:** Đầu màn: tên, ngày, phòng, số phút, chip "Trước buổi" và "Sau buổi" (chạm để sửa câu trả lời 1.5), dòng "tính gì"; Mỗi bài một thẻ, set là viên số lần; Sửa ở góc trên: chạm set để chỉnh, thêm và xoá set, "Lưu thay đổi"; Dòng "Sửa số không tạo kỷ lục hay quà mới."; Xoá là dòng chữ cuối danh sách.
-- **Trạng thái và biến thể:** A buổi thường; B buổi có kỷ lục; C buổi rút gọn; D, G buổi báo đau rồi dừng: tính 1 buổi, có 1 mảnh nếu đau từ mức 3 (hoặc nhói, tê, lan) hoặc kết thúc qua 6.1, báo 1–2 rồi dừng thì không có mảnh (R2.6); E, H, I đang sửa; K huỷ khi đang có thay đổi; F, J xác nhận xoá: thêm "Huy hiệu và quà đã nhận vẫn giữ." và "Lấy lại trong 30 ngày ở Cài đặt › Buổi đã xoá."; L buổi đi bộ (mới); M hỏi lại khi số nhảy quá 2 nấc (mới).
+- **Trạng thái và biến thể:** A buổi thường; B buổi có kỷ lục; C buổi rút gọn; D, G buổi báo đau rồi dừng: tính 1 buổi, có 1 mảnh khi buổi có một trong bốn cửa của dừng vì an toàn (báo đau từ mức 3, nhói, tê, lan, app bảo dừng bài hay vùng, hoặc qua 6.1), chỉ báo hơi ê 1–2 không tăng rồi dừng thì không có mảnh; E, H, I đang sửa; K huỷ khi đang có thay đổi; F, J xác nhận xoá: thêm "Huy hiệu và quà đã nhận vẫn giữ." và "Lấy lại trong 30 ngày ở Cài đặt › Buổi đã xoá."; L buổi đi bộ (mới); M hỏi lại khi số nhảy quá 2 nấc (mới).
 - **Vào từ:** 4.2; 1.1 D. **Đi tới:** → 4.4, → 4.2, → 5.8a.
 - **Khoảnh khắc của vía:** Không có bạn đồng hành.
 - **Hình cần làm:** Không cần hình mới.
 - **Phụ thuộc:** 4.2.
-- **Ghi chú:** Sửa buổi cũ thì gợi ý tạ được tính lại. Xoá là xoá mềm. Luật: 12-system-rules.md R2.6, R11.3, R12.3, R12.4, R12.7, R16.3, R16.5, R16.6 (F10, F12, F39, F44, Q15).
+- **Ghi chú:** Sửa buổi cũ thì gợi ý tạ được tính lại. Xoá là xoá mềm. Luật: 12-system-rules.md R2.5, R2.6, R11.3, R12.3, R12.4, R12.7, R16.3, R16.5, R16.6 (F10, F12, F39, F44, Q15).
 
 #### 4.4 · Chi tiết bài tập
 
@@ -1039,7 +1039,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 2, 7)
 - **Mục đích:** Đổi tên, giới tính, tuổi, mục tiêu, trình độ; mỗi câu một tấm, chọn xong là lưu.
 - **Nội dung:** Bản tóm tắt câu trả lời của 0.5 và 0.6, chạm một dòng mở một câu hỏi; Tên tối đa 16 ký tự, không trùng ai trong hội; Tuổi từ 18; Cân nặng chỉ ghi ở 4.5 ("Chưa ghi · ghi ở Cân nặng" khi chưa có số); Đổi mục tiêu có bảng so với cách đang tập, mục tiêu bị khoá thì mờ và nói lý do; Đổi trình độ hai bước, nói rõ ảnh hưởng tới giai đoạn học kỹ thuật.
-- **Trạng thái và biến thể:** A vừa mở; B đổi mục tiêu (thẻ bị khoá ở chế độ nhẹ hoặc khi mang bầu); C vừa chọn xong; D, E đổi trình độ: sang Đã tập thì ra khỏi giai đoạn học kỹ thuật và mỗi bài chính được hỏi mức đang nâng, sang Mới tập thì đếm lại từ đầu; F giới tính; G sửa tên; H tuổi (từ 65 thì có dòng bắt đầu chậm hơn); I lỗi tên quá dài hoặc trùng trong hội (mới).
+- **Trạng thái và biến thể:** A vừa mở; B đổi mục tiêu (thẻ bị khoá ở chế độ nhẹ hoặc khi mang bầu); C vừa chọn xong; D, E đổi trình độ: sang Đã tập thì hỏi lại câu "Lần gần nhất chủ tập đều là khi nào?" của 0.6, nghỉ dưới 2 năm thì ra khỏi giai đoạn học kỹ thuật và mỗi bài chính được hỏi mức đang nâng, nghỉ hơn 2 năm thì ở lại, sang Mới tập thì đếm lại từ đầu; F giới tính; G sửa tên; H tuổi (từ 65 thì có dòng bắt đầu chậm hơn); I lỗi tên quá dài hoặc trùng trong hội (mới).
 - **Vào từ:** 5.1. **Đi tới:** → 5.1; → 4.5.
 - **Khoảnh khắc của vía:** Bạn đồng hành cầm sổ ghi lại.
 - **Hình cần làm:** Dùng lại dáng cầm sổ. Không cần render mới.
@@ -1111,12 +1111,12 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 5)
 - **Mục đích:** Nhập file sao lưu (hoặc bản đã chép) trên máy mới hoặc sau khi mất dữ liệu.
 - **Nội dung:** Chọn file hoặc dán bản đã chép; Xem trước: tên, bạn đồng hành, số buổi, ngày sao lưu, chuỗi tuần sẽ có sau khi khôi phục; Máy đang có dữ liệu: Gộp (mặc định) hoặc Thay toàn bộ; Câu hỏi một lần khi hai bên khác nhau ở phần lựa chọn; Nút "Khôi phục" đi qua khung kết quả.
-- **Trạng thái và biến thể:** A vừa mở; B file hợp lệ, máy trống (chuỗi là số sau khi khôi phục); C máy đang có dữ liệu; D chọn Thay toàn bộ; E file hỏng; F xong, chưa nối Google: vào lại hội là thành viên mới, bản cũ thành Đang vắng; G xong, đã nối Google; H đã gộp: buổi trùng là buổi cùng mã, tuần trong sổ tóm tắt giữ nguyên; K, I, L đường dán; J Bình; M hỏi giữ bên nào cho bạn đồng hành, lịch tập (mới).
+- **Trạng thái và biến thể:** A vừa mở; B file hợp lệ, máy trống (chuỗi là số sau khi khôi phục); C máy đang có dữ liệu; D chọn Thay toàn bộ; E file hỏng; F xong, chưa nối Google: vào lại hội là thành viên mới, bản cũ thành Đang vắng, người lập hội gỡ bản cũ với lý do "Đã có bản mới" thì chủ lấy lại tên cũ; G xong, đã nối Google; H đã gộp: buổi trùng là buổi cùng mã, tuần trong sổ tóm tắt giữ nguyên; K, I, L đường dán; J Bình; M hỏi giữ bên nào cho bạn đồng hành, lịch tập (mới); N máy có dấu "đã tự xoá": quãng sau ngày sao lưu tính như thường, thiếu buổi là hụt (mới).
 - **Vào từ:** 6.10, 5.6. **Đi tới:** → 1.1; nút lùi về màn đã mở.
 - **Khoảnh khắc của vía:** "Hú vía! Tưởng mất." Bạn đồng hành chui ra từ hộp mới.
 - **Hình cần làm:** Có sẵn: ảnh khôi phục xong của Khăn, Bình (nháp). Không cần render mới.
 - **Phụ thuộc:** 5.6.
-- **Ghi chú:** Chỉ mở được sau khi đã cài. Quãng sau ngày sao lưu đứng yên, không bao giờ tính hụt. Sức khoẻ lấy bên thận trọng hơn. Luật: 12-system-rules.md R13.2–R13.7, R14.4, R16.4 (F9, F41, F56, Q5).
+- **Ghi chú:** Chỉ mở được sau khi đã cài. Quãng sau ngày sao lưu đứng yên, không bao giờ tính hụt, trừ khi máy có dấu "đã tự xoá" (R13.11). Sức khoẻ lấy bên thận trọng hơn. Luật: 12-system-rules.md R13.2–R13.7, R13.11, R14.4, R16.4 (F9, F41, F56, Q5).
 
 #### 5.6b · Nối Google
 
@@ -1135,7 +1135,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 1)
 - **Mục đích:** Xem và sửa câu trả lời sàng lọc, chế độ đang chạy, chỗ hay đau, nhật ký đau; xác nhận đã hỏi bác sĩ.
 - **Nội dung:** Câu trả lời sức khoẻ: 8 câu, ngày trả lời, "Khăn hỏi lại sau 12 tháng", "Trả lời lại" sang 0.8, "Sức khoẻ có gì thay đổi?"; Chế độ: thường, chế độ nhẹ, chờ bác sĩ, mang bầu, kèm nút theo luật ra (xác nhận bác sĩ, hoặc tắt nếu tự chọn); Chỗ hay đau (Sửa sang 0.9); Nhật ký đau; Vùng đang theo dõi, đếm theo ngày có check-in; Bài đang khoá và nút "Hết đau rồi".
-- **Trạng thái và biến thể:** A vừa mở; B không có gì; C đang theo dõi một vùng ("6 ngày có check-in"); D đau quá 14 ngày có check-in: khuyên đi khám; E chế độ nhẹ do câu trả lời: chỉ ra bằng "Tôi đã hỏi bác sĩ, được tập bình thường"; F xem 8 câu; G tắt chế độ nhẹ (chỉ người tự chọn); H bài đang khoá sau đau 7–10 hay nhói: "Hết đau rồi" mở lại ở khoảng một nửa mức cũ (mới); I chờ bác sĩ: nút "Đã hỏi bác sĩ, được tập", hoặc "Đã đi khám" sau 6.1 nhóm gọi 115, nhóm hai (mới); J đang mang bầu: không có nút tắt, nút "Tôi đã sinh em bé" (mới).
+- **Trạng thái và biến thể:** A vừa mở; B không có gì; C đang theo dõi một vùng ("6 ngày có check-in"); D đau quá 14 ngày có check-in: khuyên đi khám; E chế độ nhẹ do câu trả lời: chỉ ra bằng "Tôi đã hỏi bác sĩ, được tập bình thường"; F xem 8 câu; G tắt chế độ nhẹ (chỉ người tự chọn); H bài đang khoá sau đau 7–10 hay nhói: "Hết đau rồi" mở lại ở khoảng một nửa mức cũ (mới); I chờ bác sĩ: nút "Đã hỏi bác sĩ, được tập", hoặc "Đã đi khám" sau 6.1 nhóm gọi 115, nhóm hai; từ tuần chỉ đi bộ liền thứ ba có câu "Chủ đã đi khám chưa?" (mới); J đang mang bầu: không có nút tắt, nút "Tôi đã sinh em bé" và lựa chọn trung tính "Tôi không còn mang bầu" (mới); K "Tôi không còn mang bầu": không hỏi lý do, cảm ơn một câu rồi làm lại 0.8, trong lúc chờ D16 thì ở chế độ nhẹ, ra theo xác nhận bác sĩ (mới).
 - **Vào từ:** 5.1; 1.2c; 6.4 G. **Đi tới:** → 0.8, 0.8a C, 0.9, 6.2, 6.1 H.
 - **Khoảnh khắc của vía:** Bạn đồng hành nghiêm túc, chăm chú.
 - **Hình cần làm:** Dùng lại dáng nghiêm túc của 0.8 và hình trong gương của 0.9. Không cần render mới.
@@ -1171,12 +1171,12 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Chưa thiết kế (mới 2026-12-06, Đợt 5 của ux-review/SCREEN-CHANGES.md)
 - **Mục đích:** Hai mức xoá dữ liệu của chính chủ, đều có xác nhận.
 - **Nội dung:** Trang con, không có bạn đồng hành; Thẻ "Chỉ xoá trên máy này"; Thẻ "Xoá hết: máy này, hội và Google"; Liên kết "Sao lưu trước đã"; Xác nhận theo mẫu hành động xoá: nút chính an toàn "Giữ lại", nút viền chữ hổ phách để xoá; Mức 2 cần tích "Tôi hiểu là không lấy lại được".
-- **Trạng thái và biến thể:** A chọn mức; B xác nhận mức 1 (chưa sao lưu, chưa nối Google thì nói rõ không lấy lại được); C xác nhận mức 2: rời hội (hội giữ dòng "Một thành viên đã rời" tới hết tuần), xoá bài và bình luận, xoá sổ trên Google, người lập hội thì quyền chuyển cho người vào sớm nhất còn hoạt động; D mất mạng ở mức 2: cần mạng, mức 1 vẫn làm được; E đang xoá; F xong: về 6.16 rồi 0.1.
+- **Trạng thái và biến thể:** A chọn mức; B xác nhận mức 1 (chưa sao lưu, chưa nối Google thì nói rõ không lấy lại được, app để lại dấu "đã tự xoá" nên khôi phục từ file cũ sau này thì quãng trống tính như thường); C xác nhận mức 2: rời hội (hội giữ dòng "Một thành viên đã rời" tới hết tuần), xoá bài và bình luận, xoá sổ trên Google, người lập hội thì quyền chuyển cho người vào sớm nhất còn hoạt động; D mất mạng ở mức 2: cần mạng, mức 1 vẫn làm được; E đang xoá; F xong: về 6.16 rồi 0.1.
 - **Vào từ:** 5.8. **Đi tới:** → 5.8 (huỷ); → 6.16, 0.1 (đã xoá).
 - **Khoảnh khắc của vía:** Không có bạn đồng hành.
 - **Hình cần làm:** Không cần hình mới.
 - **Phụ thuộc:** 5.8, 5.6.
-- **Ghi chú:** Không dùng màu đỏ (đỏ chỉ để gọi cấp cứu ở 6.1). Ra khỏi hội giữa tuần vẫn được tính tới hết tuần. Luật: 12-system-rules.md R8.11, R8.15, R10.7, R13.1, R13.11 (Q4).
+- **Ghi chú:** Không dùng màu đỏ (đỏ chỉ để gọi cấp cứu ở 6.1). Ra khỏi hội giữa tuần vẫn được tính tới hết tuần. Luật: 12-system-rules.md R8.11, R8.15, R10.7, R13.1, R13.3, R13.11 (Q4).
 
 #### 5.9 · Thông báo
 
@@ -1220,13 +1220,13 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 1)
 - **Mục đích:** Màn dừng khi có dấu hiệu nguy hiểm toàn thân: gọi 115 khi cần, kết thúc buổi, và đi khám trước khi tập tạ lại.
-- **Nội dung:** Ba nhóm theo mức gấp: nhóm gọi 115 (đau ngực bóp nghẹt, lan ra tay, cổ, hàm kèm vã mồ hôi hay khó thở · khó thở nặng, không nói hết câu · ngất) có nút Gọi 115; nhóm hai (chóng mặt, sắp ngất, khó thở quá mức, tim đập loạn): dừng buổi hôm nay, nghỉ có người ở cạnh, 10 phút không đỡ thì gọi 115, đỡ rồi cũng đi khám; nhóm ba (nghe rắc, sưng nhanh, khớp lệch): dừng chỗ đó, đi khám sớm; Dòng "Mệt lạ, buồn nôn, khó thở bất thường cũng có thể là dấu hiệu tim."; Mỗi nhóm một việc riêng: "Gọi 115", "Kết thúc buổi" (lưu mọi thứ), "Dừng chỗ này"; Lối "Không có dấu hiệu nào, quay lại" không kích hoạt gì.
-- **Trạng thái và biến thể:** A từ 1.4b giữa buổi (tính 1 buổi, có mảnh nếu đã xong ít nhất 1 bài); B sau khi gọi 115; C trước buổi, từ 1.2a; D từ 6.2 lưng dưới; E lần mở app sau (chỉ sau nhóm gọi 115 hoặc nhóm hai): vẫn khuyên đi khám trước khi tập tạ lại, chưa xong bài nào thì buổi chưa tính; F vẫn chưa khoẻ; G chọn Ổn rồi: chỉ đi bộ tới khi đã đi khám (mới); H đã đi khám: cho tập (chế độ nhẹ), cho tập bình thường (hai tuần chuyển tiếp), dặn nghỉ thêm (6.3) (mới); N nhóm ba: dừng chỗ đó, chỗ khác tập tiếp, mời 6.2, không chuyển sang chỉ đi bộ (mới); P đang mang bầu: nhóm dấu hiệu gọi bác sĩ sản (mới).
-- **Vào từ:** 1.4b, 1.2a, 6.2; mọi nút "Dừng ngay". **Đi tới:** → gọi 115; → 1.1; → 6.3; → 6.17 B.
+- **Nội dung:** Ba nhóm theo mức gấp: nhóm gọi 115 (đau ngực bóp nghẹt, lan ra tay, cổ, hàm kèm vã mồ hôi hay khó thở · khó thở nặng, không nói hết câu · ngất) có nút Gọi 115; nhóm hai (chóng mặt, sắp ngất, khó thở quá mức, tim đập loạn): dừng buổi hôm nay, nghỉ có người ở cạnh, 10 phút không đỡ thì gọi 115, đỡ rồi cũng đi khám; nhóm ba (nghe rắc, sưng nhanh, khớp lệch): dừng chỗ đó, đi khám sớm; Dòng "Mệt lạ, buồn nôn, khó thở bất thường cũng có thể là dấu hiệu tim."; Mỗi nhóm một việc riêng: "Gọi 115", "Kết thúc buổi" (lưu mọi thứ), "Dừng chỗ này"; Lối "Không có dấu hiệu nào, quay lại" không kích hoạt gì (vào từ "Ngực" thì thay bằng "Tôi bấm nhầm", có hỏi lại); Khung trước buổi: nút của nhóm hai là "Hôm nay không tập tạ".
+- **Trạng thái và biến thể:** A từ 1.4b giữa buổi (tính 1 buổi, có mảnh nếu đã xong ít nhất 1 bài); B sau khi gọi 115; C trước buổi, từ 1.2a (nhóm hai: "Hôm nay không tập tạ", kích hoạt R17.35); D từ 6.2 lưng dưới; E lần mở app sau (chỉ sau nhóm gọi 115 hoặc nhóm hai): vẫn khuyên đi khám trước khi tập tạ lại, chưa xong bài nào thì buổi chưa tính; F vẫn chưa khoẻ; G chọn Ổn rồi: chỉ đi bộ tới khi đã đi khám (mới); H đã đi khám: "Bác sĩ cho tập" (chế độ nhẹ), "Cho tập bình thường" (hai tuần chuyển tiếp), "Dặn nghỉ thêm" (tấm S); ra giữa tuần thì tuần đó vẫn giữ chuỗi tới Chủ nhật (mới); N nhóm ba: dừng chỗ đó, chỗ khác tập tiếp, mời 6.2, không chuyển sang chỉ đi bộ, dừng buổi sau đó có mảnh (mới); Q vào từ "Ngực": coi như nhóm gọi 115, "Tôi bấm nhầm" thay cho lối quay lại, mọi lối ra khác kể cả đóng app kích hoạt R17.35 (mới); R xác nhận bấm nhầm: "Chủ không đau ngực, chỉ bấm nhầm thôi?" (mới); S tấm "Dặn nghỉ thêm": "Khăn giữ chuỗi cho chủ, không tốn phép.", không qua 6.3 (mới); P đang mang bầu: nhóm dấu hiệu gọi bác sĩ sản (mới).
+- **Vào từ:** 1.4b, 1.2a, 6.2; mọi nút "Dừng ngay". **Đi tới:** → gọi 115; → 1.1; → 6.17 B; → màn trước (bấm nhầm).
 - **Khoảnh khắc của vía:** Bạn đồng hành nghiêm túc, đứng sát cạnh; không đùa, không hoạt ảnh.
 - **Hình cần làm:** Dùng biểu cảm nghiêm túc của 0.8. Màn được phép phá quy tắc màu: một màu đỏ duy nhất cho "gọi cấp cứu". Không cần render mới.
 - **Phụ thuộc:** 1.4b.
-- **Ghi chú:** Không mức đau nào dẫn tới "tập bình thường" cho các dấu hiệu này. Sau 6.1 vì đau ngực, chóng mặt, khó thở quá mức, tim đập loạn hay ngất, chủ thành nhóm đỏ, chỉ đi bộ, tới khi chọn "Đã đi khám" (cách ra và cách biết nhóm: SCREEN-CHANGES mục 7 L9, L20). Nhóm ba chỉ dừng chỗ đó. Chữ, mốc 10 phút và số 115 chờ D16. Luật: 12-system-rules.md R2.6, R2.7, R17.8, R17.10, R17.13, R17.23, R17.25, R17.28, R17.33–R17.35.
+- **Ghi chú:** Không mức đau nào dẫn tới "tập bình thường" cho các dấu hiệu này. Sau 6.1 vì đau ngực, chóng mặt, khó thở quá mức, tim đập loạn hay ngất, chủ thành nhóm đỏ, chỉ đi bộ, tới khi chọn "Đã đi khám" (cách ra và cách biết nhóm: SCREEN-CHANGES mục 7 L9, L20). Nhóm ba chỉ dừng chỗ đó. Các tuần chỉ đi bộ tính như Nghỉ ốm, hội thấy nhãn "Nghỉ ốm"; khung G báo trước điều này. Chữ, mốc 10 phút và số 115 chờ D16. Luật: 12-system-rules.md R2.6, R2.7, R6.7, R17.8, R17.10, R17.13, R17.23, R17.25, R17.28, R17.33–R17.35.
 
 #### 6.2 · Nên đi khám
 
@@ -1245,24 +1245,24 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 3)
 - **Mục đích:** Xin nghỉ có phép, ghi Nghỉ ốm khi hết phép, hoặc ghi tuần nghỉ không phép, và nói đúng chuỗi tuần, mảnh, hội sẽ ra sao.
 - **Nội dung:** Bước 1 lý do: Ốm, Chấn thương, Đi xa, Bận; Bước 2 tuần: tuần này (chỉ khi còn kịp), tuần sau, cả hai tuần (khi có 2 phép); Bước 3 xem lại: chuỗi tuần đứng yên, buổi đã tập vẫn tính, tuần nghỉ mà vẫn tập thì có mảnh, đủ N thì phép trả lại, hội thấy nhãn không thấy lý do; Số phép (viên nỉ màu trà).
-- **Trạng thái và biến thể:** A bước 1, còn 1 phép; B chọn Đi xa; C bước 2 chọn tuần ("Tuần này" tắt khi không còn kịp, có lý do); D bước 3 xem lại; E xong; F từ check-in ốm: chọn sẵn Ốm; G hết phép, Đi xa hoặc Bận: "Tuần nghỉ", một nút, hội thấy "Nghỉ" và vẫn tính; H đang nghỉ: không có huỷ, đủ N thì phép trả lại; J hết phép, Ốm hoặc Chấn thương: Nghỉ ốm, chuỗi đứng yên, không có mảnh (mới); K từ 6.2 dặn nghỉ thêm: chọn sẵn Chấn thương (mới); L tuần ốm thứ hai liền: mời xem 6.2 (mới); khung "Huỷ nghỉ" đã bỏ.
-- **Vào từ:** 1.1 (lối "Xin nghỉ tuần này", thẻ tuần nghỉ), 1.2 V ("Xin nghỉ cả tuần"), 5.1, 6.2 D, 6.1 H. **Đi tới:** → 1.1; → 6.2.
+- **Trạng thái và biến thể:** A bước 1, còn 1 phép; B chọn Đi xa; C bước 2 chọn tuần ("Tuần này" tắt khi không còn kịp, có lý do, sau 21:00 hôm nay không đếm, "Tuần sau" chỉ cho nghỉ có phép); D bước 3 xem lại; E xong; F từ check-in ốm: chọn sẵn Ốm; G hết phép, Đi xa hoặc Bận: "Tuần nghỉ", một nút, hội thấy "Nghỉ" và vẫn tính; H đang nghỉ: không có huỷ, đủ N thì phép trả lại; J hết phép, Ốm hoặc Chấn thương: Nghỉ ốm chỉ cho tuần này, chuỗi đứng yên, từ lúc khai không có mảnh, mảnh trước đó giữ (mới); K từ 6.2 dặn nghỉ thêm: chọn sẵn Chấn thương (mới); L tuần ốm thứ hai liền: mời xem 6.2 (mới); khung "Huỷ nghỉ" đã bỏ.
+- **Vào từ:** 1.1 (lối "Xin nghỉ tuần này", thẻ tuần nghỉ), 1.2 V ("Xin nghỉ cả tuần"), 5.1, 6.2 D. **Đi tới:** → 1.1; → 6.2.
 - **Khoảnh khắc của vía:** Bạn đồng hành ngủ trong hộp, đắp cái tất. Không mờ đi, không buồn.
 - **Hình cần làm:** Có sẵn: kh_sleepy, k3_sleepy. Không cần render mới.
 - **Phụ thuộc:** 1.1.
-- **Ghi chú:** Phép: bắt đầu 1, cứ 4 tuần đạt thêm 1, giữ tối đa 2; tuần 0 buổi mà chuỗi lớn hơn 0 và còn phép thì app tự dùng phép (chỉ giữ chuỗi riêng). Chữ khung Nghỉ ốm chờ D16. Luật: 12-system-rules.md R5.3, R6.1–R6.11, R9.2, R16.9 (F13, F56, Q2, Q3, Q10).
+- **Ghi chú:** Phép: bắt đầu 1, cứ 4 tuần đạt thêm 1, giữ tối đa 2; tuần 0 buổi mà chuỗi lớn hơn 0 và còn phép thì app tự dùng phép (chỉ giữ chuỗi riêng). Chữ khung Nghỉ ốm chờ D16. "Dặn nghỉ thêm" sau 6.1 không qua màn này (tấm 6.1 S). Luật: 12-system-rules.md R5.3, R6.1–R6.11, R9.2, R16.9 (F13, F56, Q2, Q3, Q10).
 
 #### 6.4 · Quay lại sau khi vắng
 
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 3)
 - **Mục đích:** Đón chủ quay lại sau tuần lỡ hoặc vắng lâu, nói rõ buổi hôm nay nhẹ hơn thế nào theo một bảng duy nhất.
 - **Nội dung:** Bạn đồng hành nhô khỏi hộp mừng rỡ; Điều còn nguyên đứng trước: số tuần giữ lời, chuỗi dài nhất, tủ đồ và mảnh; Buổi hôm nay nhẹ hơn theo bảng vắng lâu; Dòng "Nghỉ ngắn không làm mất thành quả."; Nút "Vào tập".
-- **Trạng thái và biến thể:** A trễ 4–10 ngày: giữ tạ; B 11–21 ngày: −10%, buổi đầu dừng sớm hơn 1 lần; C 22–56 ngày: −25%, tuần đầu 2/3 số set; D sau tuần nghỉ có phép; E 57–180 ngày: một nửa mức cũ, 2 set, dừng khi còn 4–5 lần, 2–4 tuần lên dần (mới); F trên 180 ngày: dò mức lại, nhắc động tác 4 buổi (mới); G vắng vì ốm, chấn thương, mổ: hỏi chỗ đau (5.7) và sức khoẻ có thay đổi (0.8) (mới); H app đã tự dùng phép (mới); I về hội sau khi vắng: Đang vắng thì tập lại là tính lại, đã tự rời thì vào lại bằng mã (mới).
+- **Trạng thái và biến thể:** A trễ 4–10 ngày: giữ tạ; B 11–21 ngày: −10%, buổi đầu dừng sớm hơn 1 lần; C 22–56 ngày: −25%, tuần đầu 2/3 số set; D sau tuần nghỉ có phép; E 57–180 ngày: một nửa mức cũ, 2 set, dừng khi còn 4–5 lần, 2–4 tuần lên dần (mới); F trên 180 ngày: dò mức lại, đã xong giai đoạn học kỹ thuật thì nhắc động tác 4 buổi, chưa xong thì học lại từ đầu (mới); G vắng vì ốm, chấn thương, mổ: hỏi chỗ đau (5.7) và sức khoẻ có thay đổi (0.8) (mới); H app đã tự dùng phép (mới); I về hội sau khi vắng: Đang vắng thì tập lại là tính lại, đã tự rời thì vào lại bằng mã (mới).
 - **Vào từ:** 1.1 khi mở app sau một quãng vắng. **Đi tới:** → 1.2; → 5.7; → 0.8; → 2.9.
 - **Khoảnh khắc của vía:** Bạn đồng hành không đếm ngày chủ vắng, chỉ đếm ngày chủ đến.
 - **Hình cần làm:** Có sẵn: kh_box. Không cần render mới.
 - **Phụ thuộc:** 1.1.
-- **Ghi chú:** Không bao giờ ghi số ngày vắng, không có biểu tượng chuỗi vỡ. Từ 65 tuổi lùi thêm một dòng của bảng. Trong giai đoạn lên dần không có kỷ lục, không đếm chững. Bộ đếm theo dõi đau dừng trong lúc vắng. Phần vắng trên 56 ngày của 6.6 (bản 1.1) nay nằm ở đây. Luật: 12-system-rules.md R5.7, R6.6, R8.8, R8.9, R17.30, R17.44–R17.46 (F14, F54, Q25).
+- **Ghi chú:** Không bao giờ ghi số ngày vắng, không có biểu tượng chuỗi vỡ. Từ 65 tuổi lùi thêm một dòng của bảng. Trong giai đoạn lên dần không có kỷ lục, không đếm chững. Bộ đếm theo dõi đau dừng trong lúc vắng. Phần vắng trên 56 ngày của 6.6 (bản 1.1) nay nằm ở đây. Luật: 12-system-rules.md R5.7, R6.6, R8.8, R8.9, R17.30, R17.41, R17.44–R17.46 (F14, F54, Q25).
 
 #### 6.5 · Gợi ý tuần giảm tải
 
@@ -1329,7 +1329,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 5)
 - **Mục đích:** Khi máy trống dù từng có dữ liệu, hoặc chủ bấm "Đã dùng app rồi?", dẫn về một màn có đủ ba đường: file, dán, Google.
 - **Nội dung:** Câu vì sao lấy từ 5.6; Bạn đồng hành ló ra sau hộp trống; Ba đường: Khôi phục từ file, Dán bản sao lưu, Nối lại Google (5.6b); Bắt đầu lại hẳn (xác nhận); Không hiện tên hội khi máy còn trống.
-- **Trạng thái và biến thể:** A vừa mở; B không có file, máy cũ đã nối Google; C không có file, chưa nối Google: vào lại hội là thành viên mới, bản cũ thành Đang vắng; D bắt đầu lại hẳn; E sau khi đăng nhập Google: Google mang sổ tóm tắt (chuỗi, phép, mốc, món đã có), nhật ký chi tiết cần file, không có file thì gợi ý tạ bắt đầu lại.
+- **Trạng thái và biến thể:** A vừa mở; B không có file, máy cũ đã nối Google; C không có file, chưa nối Google: vào lại hội là thành viên mới, bản cũ thành Đang vắng, người lập hội gỡ bản cũ với lý do "Đã có bản mới" thì chủ lấy lại tên cũ; D bắt đầu lại hẳn; E sau khi đăng nhập Google: Google mang sổ tóm tắt (chuỗi, phép, mốc, món đã có), nhật ký chi tiết cần file, không có file thì gợi ý tạ bắt đầu lại.
 - **Vào từ:** Mở app khi máy trống; 0.1 ("Đã dùng app rồi?"). **Đi tới:** → 5.6a, → 5.6b, hoặc → 0.3.
 - **Khoảnh khắc của vía:** Hộp trống, bạn đồng hành ló ra từ sau hộp: chưa đi đâu cả.
 - **Hình cần làm:** Có sẵn: hộp của 0.1 và mặt Khăn của 5.x. Không cần render mới.
@@ -1352,7 +1352,7 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 3)
 - **Mục đích:** Khi mở app mà có buổi chưa xong: tập tiếp trong ngày, báo buổi đã tự kết thúc, hoặc xử lý nháp.
-- **Nội dung:** Một tấm trượt trên 1.1; Tên buổi, số bài đã xong; "Tập tiếp" (trong ngày); "Kết thúc tại đây" kèm dòng tính gì; "Bỏ buổi này" (xoá mềm, lấy lại 30 ngày); Buổi đã tự kết thúc thì chỉ báo.
+- **Nội dung:** Một tấm trượt trên 1.1; Tên buổi, số bài đã xong; "Tập tiếp" (trong ngày); "Kết thúc tại đây" kèm dòng tính gì (có mảnh chỉ khi buổi có một trong bốn cửa của dừng vì an toàn); "Bỏ buổi này" (xoá mềm, lấy lại 30 ngày); Buổi đã tự kết thúc thì chỉ báo.
 - **Trạng thái và biến thể:** A dở trong cùng ngày (cũng mở khi chạm máy sau 20–30 phút treo); B buổi hôm qua đã tự kết thúc 3 tiếng sau set cuối: chỉ báo, nền không có "Tập tiếp"; C đồng hồ nghỉ đang chạy khi app tắt; D nháp chưa xong bài nào: tập tiếp được trong 3 tiếng, giữ 7 ngày để xem; E xác nhận bỏ buổi; F qua tuần mới: tính cho tuần bắt đầu, chỉ báo; G nháp quá 3 tiếng: "Bỏ nháp" hoặc "Bắt đầu buổi mới" (mới).
 - **Vào từ:** 1.1 khi mở app. **Đi tới:** → 1.4, → 1.6, hoặc → 1.1.
 - **Khoảnh khắc của vía:** Bạn đồng hành vẫn đứng cạnh gương giữ chỗ.
@@ -1376,8 +1376,8 @@ Quy ước mã màn: `N.M` là một màn đầy đủ; thêm chữ cái (`1.4b`
 
 - **Ưu tiên / trạng thái:** MVP · Đã thiết kế, cần sửa theo ux-review/SCREEN-CHANGES.md (Đợt 5)
 - **Mục đích:** Mẫu chung cho lỗi: lỗi ô nhập, thẻ lỗi, dải hệ thống, màn chặn.
-- **Nội dung:** Bốn thành phần: lỗi ô nhập, thẻ lỗi, dải hệ thống, màn chặn cho lỗi dữ liệu nặng; Không dùng màu đỏ; Lỗi luôn là của app; Dải "giờ máy lùi" dùng ở 1.1 và 1.6.
-- **Trạng thái và biến thể:** A bốn thành phần; B lỗi ghi dữ liệu giữa buổi; C máy hết dung lượng; D dữ liệu khác phiên bản; E dải giờ máy lùi: buổi vẫn vào nhật ký, không tính cho tuần đã qua (mới).
+- **Nội dung:** Bốn thành phần: lỗi ô nhập, thẻ lỗi, dải hệ thống, màn chặn cho lỗi dữ liệu nặng; Không dùng màu đỏ; Lỗi luôn là của app; Dải "giờ máy lùi" dùng ở 1.1 và 1.6, chỉ khi lùi quá 10 phút.
+- **Trạng thái và biến thể:** A bốn thành phần; B lỗi ghi dữ liệu giữa buổi; C máy hết dung lượng; D dữ liệu khác phiên bản; E dải giờ máy lùi quá 10 phút: buổi vẫn vào nhật ký nhưng là Tập thêm, không tính cho tuần nào, không có mảnh (mới).
 - **Vào từ:** Tự hiện. **Đi tới:** → thử lại hoặc màn trước.
 - **Khoảnh khắc của vía:** Một nét mặt lo cho mọi lỗi.
 - **Hình cần làm:** Dùng lại nét mặt lo đã có. Không cần render mới.
