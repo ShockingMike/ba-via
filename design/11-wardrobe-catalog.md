@@ -59,7 +59,7 @@ Luật chung giữ từ tài liệu 06: không món nào che lông mày hay mắ
 
 ## 2. Luật mảnh, bậc và mốc (luật đủ ở 12-system-rules.md, cập nhật 2026-12-06)
 
-- Mỗi buổi tính cho 1 mảnh. Một ngày tối đa 1 buổi tính, một tuần tối đa N buổi tính, nên tối đa N mảnh mỗi tuần. Một món thường cần **N mảnh**, với N là lời hứa của tuần món đó bắt đầu; tối đa 1 món mỗi tuần. Buổi dừng giữa chừng vẫn tính buổi: tự bỏ dở thì không có mảnh, còn dừng sau khi báo đau từ mức 3 (hoặc nhói, tê, lan) hoặc qua 6.1 thì có mảnh (đổi 2026-12-06). Buổi đi bộ không tính. Xem 12-system-rules.md R2, R4.
+- Mỗi buổi tính cho 1 mảnh. Một ngày tối đa 1 buổi tính, một tuần tối đa N buổi tính, nên tối đa N mảnh mỗi tuần. Một món thường cần **N mảnh**, với N là lời hứa của tuần món đó bắt đầu; tối đa 1 món mỗi tuần. Buổi dừng giữa chừng vẫn tính buổi: tự bỏ dở thì không có mảnh, còn dừng sau khi báo đau từ mức 3 (hoặc nhói, tê, lan), sau khi app bảo dừng bài hay dừng vùng, hoặc qua 6.1 thì có mảnh (đổi 2026-12-06). Buổi đi bộ không tính. Xem 12-system-rules.md R2, R4.
 - Bậc nói cách lấy, không phải xác suất: **thường** = lộ trình tuần; **hiếm** = mốc và sự kiện; **huyền thoại** = mốc dài.
 - Ba mốc streak: **4 tuần → Kính bơi lạc bể · 12 tuần → Huy chương "Tiến bộ nhất" 2009 · 26 tuần → Vương miện giấy sinh nhật.** Nhận ngay khi chạm mốc, không cần mảnh, và nhận thêm ngoài món thường của tuần đó. Mỗi mốc chỉ nhận một lần trong đời; đứt chuỗi rồi chạm lại mốc đã có thì chỉ có lời khen (12-system-rules.md R5.5).
 - Kỷ lục đầu tiên → Tạ lon sữa tự đúc, một lần duy nhất. Kỷ lục về sau chỉ có lời khen. Lần đầu làm một bài là mốc gốc, chưa phải kỷ lục (12-system-rules.md R11.1–R11.4).
