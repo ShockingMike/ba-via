@@ -7,11 +7,11 @@
 ## Tóm tắt
 
 <!-- SUMMARY:START -->
-- Tổng: **96** màn, trong đó **79** thuộc bản đầu.
-- Bản đầu đã thiết kế: **79/79** · đã code xong: **0/79**.
-- Theo trạng thái (mọi bản): Chưa làm 17 · Đang thiết kế 0 · Đã thiết kế 79 · Đang code 0 · Xong 0.
-- Giai đoạn xong: **0/19** · quyết định đã chốt: **12/17**.
-- Cập nhật lúc: 2026-12-01 10:30.
+- Tổng: **102** màn, trong đó **85** thuộc bản đầu.
+- Bản đầu đã thiết kế: **79/85** · đã code xong: **0/85**.
+- Theo trạng thái (mọi bản): Chưa làm 23 · Đang thiết kế 0 · Đã thiết kế 79 · Đang code 0 · Xong 0.
+- Giai đoạn xong: **1/19** · quyết định đã chốt: **17/17**.
+- Cập nhật lúc: 2026-12-06 12:23.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -49,6 +49,7 @@
 | 1.2 | Check-in | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.2.jpg) · [bấm thử](prototypes/1.2.html) |
 | 1.2a | Hôm nay đau chỗ nào? (tấm trượt) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/1.2a.jpg) · [bấm thử](prototypes/1.2a.html) |
 | 1.2b | Hôm nay vùng đỏ: chọn cách tập | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.2b.jpg) · [bấm thử](prototypes/1.2b.html) |
+| 1.2c | Chỗ đau hôm qua giờ sao rồi? (tấm trượt) | Bản đầu | Chưa làm | Mới 2026-12-06 (R17.29) · xem design/ux-review/SCREEN-CHANGES.md |
 | 1.3 | Buổi tập hôm nay (xem trước) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.3.jpg) · [bấm thử](prototypes/1.3.html) |
 | 1.4 | Đang tập | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/1.4.jpg) · [bấm thử](prototypes/1.4.html) |
 | 1.4a | Hướng dẫn động tác | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.4a.jpg) · [bấm thử](prototypes/1.4a.html) |
@@ -58,6 +59,7 @@
 | 1.4e | Kỷ lục mới tại chỗ (thông báo nổi) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.4e.jpg) · [bấm thử](prototypes/1.4e.html) |
 | 1.4f | App tự chỉnh giữa buổi (thông báo) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.4f.jpg) · [bấm thử](prototypes/1.4f.html) |
 | 1.4g | Dừng buổi giữa chừng (xác nhận) | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.4g.jpg) · [bấm thử](prototypes/1.4g.html) |
+| 1.4h | Dò mức lần đầu làm bài (tấm trượt) | Bản đầu | Chưa làm | Mới 2026-12-06 (R17.36–R17.40) · xem design/ux-review/SCREEN-CHANGES.md |
 | 1.5 | Buổi này thế nào? | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/1.5.jpg) · [bấm thử](prototypes/1.5.html) |
 | 1.6 | Xong buổi | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/1.6.jpg) · [bấm thử](prototypes/1.6.html) |
 | 1.6a | Nhận món: thanh đầy | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · món "cả hội cùng nhận" để tới 2.3a · [ảnh](shots/1.6a.jpg) · [bấm thử](prototypes/1.6a.html) |
@@ -121,8 +123,11 @@
 | 5.5 | Bạn đồng hành của tôi | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/5.5.jpg) · [bấm thử](prototypes/5.5.html) |
 | 5.6 | Sao lưu | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/5.6.jpg) · [bấm thử](prototypes/5.6.html) |
 | 5.6a | Khôi phục từ file | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/5.6a.jpg) · [bấm thử](prototypes/5.6a.html) |
+| 5.6b | Nối Google | Bản đầu | Chưa làm | Mới 2026-12-06 (R13.8, phần iOS chờ B0) · xem design/ux-review/SCREEN-CHANGES.md |
 | 5.7 | Sức khoẻ và vùng đau | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/5.7.jpg) · [bấm thử](prototypes/5.7.html) |
 | 5.8 | Cài đặt | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/5.8.jpg) · [bấm thử](prototypes/5.8.html) |
+| 5.8a | Buổi đã xoá | Bản đầu | Chưa làm | Mới 2026-12-06 (R12.3, F10) · xem design/ux-review/SCREEN-CHANGES.md |
+| 5.8b | Xoá dữ liệu của tôi | Bản đầu | Chưa làm | Mới 2026-12-06 (R13.11) · xem design/ux-review/SCREEN-CHANGES.md |
 | 5.9 | Thông báo | v1.1 | Chưa làm |  |
 | 5.10 | Giới thiệu và lưu ý y tế | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/5.10.jpg) · [bấm thử](prototypes/5.10.html) |
 | 5.11 | Bài ưa dùng và bài đã loại | v1.1 | Chưa làm |  |
@@ -147,16 +152,17 @@
 | 6.14 | Bộ thông báo lỗi | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8/10 · [ảnh](shots/6.14.jpg) · [bấm thử](prototypes/6.14.html) |
 | 6.15 | Có bản mới | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/6.15.jpg) · [bấm thử](prototypes/6.15.html) |
 | 6.16 | Màn chờ mở app | Bản đầu | Đã thiết kế | Đã duyệt · Fable 8,5/10 · [ảnh](shots/6.16.jpg) · [bấm thử](prototypes/6.16.html) |
+| 6.17 | Sang bài thường (ra khỏi chế độ nhẹ) | Bản đầu | Chưa làm | Mới 2026-12-06 (R17.23–R17.25) · xem design/ux-review/SCREEN-CHANGES.md |
 
 ## Lộ trình
 
 | Mã | Giai đoạn | Ước lượng (buổi) | Trạng thái |
 |---|---|---|---|
-| G0 | Chốt các quyết định mở | 1 | Xong (2026-12-06; D13 chờ hỏi nhóm, D16 chờ vợ người dùng rà) |
-| TK1 | Thiết kế đợt 1: trọn một buổi tập | 5–6 | Xong (79/79 màn bản đầu đã thiết kế, 2026-12-06) |
-| TK2 | Thiết kế đợt 2: lần đầu mở app | 3–4 | Xong (79/79 màn bản đầu đã thiết kế, 2026-12-06) |
-| TK3 | Thiết kế đợt 3: Nhóm và Tủ đồ | 3 | Xong (79/79 màn bản đầu đã thiết kế, 2026-12-06) |
-| TK4 | Thiết kế đợt 4: Tiến độ, Tôi, tình huống đặc biệt | 3–4 | Xong (79/79 màn bản đầu đã thiết kế, 2026-12-06) |
+| G0 | Chốt các quyết định mở | 1 | Xong |
+| TK1 | Thiết kế đợt 1: trọn một buổi tập | 5–6 | Đang thiết kế |
+| TK2 | Thiết kế đợt 2: lần đầu mở app | 3–4 | Đang thiết kế |
+| TK3 | Thiết kế đợt 3: Nhóm và Tủ đồ | 3 | Đang thiết kế |
+| TK4 | Thiết kế đợt 4: Tiến độ, Tôi, tình huống đặc biệt | 3–4 | Đang thiết kế |
 | A1 | Hình: đường ống avatar và thử nghiệm kỹ thuật | 2–3 | Chưa làm |
 | A2 | Hình: dáng và biểu cảm cho cả ba giống | 4–6 | Chưa làm |
 | A3 | Hình: danh mục đồ MVP | 5–7 | Chưa làm |
@@ -290,6 +296,8 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-12-05: vòng 11 xong (10 mục, ảnh soát n1203/fix12/verify_*, mình đã xem mũ lưỡi trai đúng món, huy chương, hình tròn phóng to băng tay 2.3a trong lề). Đã sửa câu "từ tuần 7" thành "sau khi gom đủ 6 món thường (người tập đều: tuần 7)" ở chú thích và danh mục. Đẩy vòng 10–11. Câu chữ mới chờ người dùng duyệt: n1203/fix10, fix11, fix12/COPY-CHANGES.md.
 - 2026-12-05: người dùng giao chuẩn câu chữ: "nghe hợp văn phong ăn nói ở Việt Nam là được", cho Fable soát các câu mới (fix10, fix11, fix12/COPY-CHANGES.md). Fable đề xuất vào n1203/fix13/COPY-REVIEW.md, sau đó áp dụng, dựng lại và đẩy, không cần người dùng duyệt từng câu.
 - 2026-12-05: vòng 12 (câu chữ) xong: áp 19 câu Fable sửa cho tự nhiên (n1203/fix13/COPY-REVIEW.md); thông báo mặc đồ 3.2 có tên món ("Khăn đi dép tổ ong rồi."); "nha" đổi thành "nhé"; giữ "set" (cách nói phòng gym VN). Lời ô băng tay 3.3 "Băng tay đeo ở cánh tay, ngay dưới vạt mũ." (đã duyệt 03/12) đổi thành "Băng hội nè! Đeo ở tay cho oai." theo chuẩn mới của người dùng. Sửa lỗi vòng 11: mở "Xem thêm" ở 3.2 làm mất Khăn. Đẩy lên.
+- 2026-12-06: kế hoạch sửa màn xong (design/ux-review/SCREEN-CHANGES.md): 74 màn sửa (156 khung mới), 6 màn mới (1.2c, 1.4h, 5.6b, 5.8a, 5.8b, 6.17, đã thêm vào bảng), 8 đợt, khoảng 22,5 buổi, không cần render mới. 08-screen-plan.md và screens.json đã cập nhật (102 màn, 85 bản đầu). TK1–TK4 mở lại thành "Đang thiết kế" cho đợt sửa sau soát UX. Chờ người dùng: CN1, CN2 và 21 lỗ hổng sổ luật (đã có đề xuất tạm).
+- 2026-12-06: người dùng chốt: CN1 tuần chờ bác sĩ hội thấy nhãn "Nghỉ ốm"; CN2 dừng sau báo đau chỉ có mảnh khi đau từ mức 3, đau nhói, tê hay lan, hoặc kết thúc qua 6.1; 21 lỗ hổng sổ luật làm theo đề xuất của kế hoạch màn (phần mang bầu, sau sinh chờ người rà chuyên môn), Fable soát lại sổ luật sau khi ghi.
 - 2026-12-06: người dùng chốt G0 theo đề xuất Fable: D8 một người một hội; D15 giữ số tài liệu, ghi file cấu hình, chỉnh sau 4 tuần thử; D17 thông báo đẩy để v1.1; D13 hỏi cả nhóm trước khi chốt chữ onboarding (chờ người dùng hỏi); D16 vợ người dùng rà phần đau (cần soạn gói tài liệu). Duyệt chân Bình kéo dài 1,7 lần cho squat ở 2.3a. Đang chạy vòng 13: lỗi còn lại, đưa mọi trang về ảnh mới, ép 10 trang quá 1,3 MB. Sau đó: Fable soát toàn bộ luồng như người dùng thật trước khi sang code.
 - 2026-12-06: người dùng yêu cầu Fable soát logic luồng UX thật kỹ, thử như người thật với mọi trường hợp. Đang chạy 5 lượt Fable song song, theo design/ux-review/BRIEF.md: U0 onboarding, U1 vòng lặp hằng ngày, U2 hội và tủ đồ, U3 tiến độ, tôi, tình huống đặc biệt, U4 mô phỏng hệ thống 12 tuần cho 5 người. Kết quả ở design/ux-review/U*.md. Ảnh chụp chữ của prototype ở design/ux-review/text/ (gitignore).
 - 2026-12-06: 5 lượt Fable soát UX xong, 148 mục: U0 27, U1 28, U2 26, U3 41, U4 26 (U4 mô phỏng 12 tuần, có bảng phụ lục). Lỗi chặn chính: mất dữ liệu iPhone khi cài sau, không hỏi ngày tập, buổi dở qua đêm, hai buổi một ngày, không gỡ được thành viên (thành viên ma sau khôi phục), khôi phục làm mất chuỗi, đổi lời hứa giữa tuần ra 2–3 món, hết bản màu làm 1.6b kẹt. Token Fable khoảng 1,5 triệu (272–350 nghìn mỗi lượt). Đang gộp vào design/ux-review/TONG-HOP.md (Q = câu cần người dùng quyết, F = lỗi sửa ngay).
