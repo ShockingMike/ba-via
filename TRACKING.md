@@ -152,11 +152,11 @@
 
 | Mã | Giai đoạn | Ước lượng (buổi) | Trạng thái |
 |---|---|---|---|
-| G0 | Chốt các quyết định mở | 1 | Chưa làm |
-| TK1 | Thiết kế đợt 1: trọn một buổi tập | 5–6 | Chưa làm |
-| TK2 | Thiết kế đợt 2: lần đầu mở app | 3–4 | Chưa làm |
-| TK3 | Thiết kế đợt 3: Nhóm và Tủ đồ | 3 | Chưa làm |
-| TK4 | Thiết kế đợt 4: Tiến độ, Tôi, tình huống đặc biệt | 3–4 | Chưa làm |
+| G0 | Chốt các quyết định mở | 1 | Xong (2026-12-06; D13 chờ hỏi nhóm, D16 chờ vợ người dùng rà) |
+| TK1 | Thiết kế đợt 1: trọn một buổi tập | 5–6 | Xong (79/79 màn bản đầu đã thiết kế, 2026-12-06) |
+| TK2 | Thiết kế đợt 2: lần đầu mở app | 3–4 | Xong (79/79 màn bản đầu đã thiết kế, 2026-12-06) |
+| TK3 | Thiết kế đợt 3: Nhóm và Tủ đồ | 3 | Xong (79/79 màn bản đầu đã thiết kế, 2026-12-06) |
+| TK4 | Thiết kế đợt 4: Tiến độ, Tôi, tình huống đặc biệt | 3–4 | Xong (79/79 màn bản đầu đã thiết kế, 2026-12-06) |
 | A1 | Hình: đường ống avatar và thử nghiệm kỹ thuật | 2–3 | Chưa làm |
 | A2 | Hình: dáng và biểu cảm cho cả ba giống | 4–6 | Chưa làm |
 | A3 | Hình: danh mục đồ MVP | 5–7 | Chưa làm |
@@ -185,16 +185,16 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 | D5 | Tiến độ (lịch sử, biểu đồ, cân nặng) nằm ở đâu? | Trong tab Tôi. Bốn tab đã được duyệt, và tiến độ không phải việc hằng ngày. | Trong tab Tôi: giữ thanh 4 tab đã duyệt, 4.1 mở từ 5.1 (chốt 2026-11-30, theo đề xuất) |
 | D6 | Có cho đổi giống vía sau khi đã nhận không? | Cho đổi có xác nhận. Tài liệu 06 đã quy định tủ đồ đi theo người. | Cho đổi bạn đồng hành, có xác nhận; tủ đồ, mảnh, chuỗi đi theo người (chốt 2026-12-01) |
 | D7 | Chia sẻ hồ sơ phòng tập bằng cách nào sau khi đã bỏ chia sẻ ra ngoài? | Qua tổ trong app. File sao lưu vẫn chứa hồ sơ phòng nên không mất gì. Nếu chọn hướng này, bước vào tổ (0.14) nên chuyển lên trước bước tạo phòng (0.10) để người vào sau lấy được phòng ngay lần đầu. | Không chia sẻ ở bản đầu: ai cũng tự nhập phòng, 2.8 để sau, giữ thứ tự 0.10 → 0.14 (chốt 2026-11-30) |
-| D8 | Một người có được ở nhiều tổ cùng lúc không? | Một tổ ở MVP. Mô hình dữ liệu vẫn để tổ là danh sách để mở rộng sau. |  |
+| D8 | Một người có được ở nhiều tổ cùng lúc không? | Một tổ ở MVP. Mô hình dữ liệu vẫn để tổ là danh sách để mở rộng sau. | Mỗi người một hội ở bản đầu; mô hình dữ liệu để hội là danh sách để mở rộng sau (chốt 2026-12-06, theo đề xuất) |
 | D9 | Buổi đi bộ 20–30 phút ở ngày vùng đỏ có tính là buổi đạt và cho mảnh không? | Có. Nếu không, người mệt sẽ cố tập tạ để khỏi thiệt, ngược với luật chống tập quá sức. | Không: buổi đi bộ không giữ streak, không cho mảnh, không tính thứ hạng (chốt 2026-11-25) |
 | D10 | Bài đăng trong tổ: có lời tự viết và bình luận không? | MVP chỉ thẻ tự sinh + cho vía. Nhóm đã có chỗ nói chuyện riêng; bình luận kéo theo việc kiểm duyệt và thông báo. | Có cả lời tự viết và bình luận: 2.2 Chi tiết bài đăng vào bản đầu, có xoá bình luận của mình, báo bình luận, thông báo (chốt 2026-11-30) |
 | D11 | Ai đặt mục tiêu thử thách tuần của tổ? | App tự đặt. Con số phần trăm chỉnh sau khi thử với nhóm thật. | App tự đặt theo tổng lời hứa, tỉ lệ chỉnh sau khi thử nhóm thật (chốt 2026-11-30) |
 | D12 | Streak tổ tính tuần đạt khi nào? | Từ 80% số người đạt, và người nghỉ có phép không tính. Tổ 3 người thì nghĩa là cả ba. | Tất cả mọi người trong hội đạt mục tiêu riêng (chốt 2026-11-30) |
-| D13 | Trong nhóm có ai kiêng chuyện hồn vía không? | Hỏi cả nhóm trước khi viết chữ cho onboarding. Chỉ cần một người thấy gở là đổi tên gọi. |  |
+| D13 | Trong nhóm có ai kiêng chuyện hồn vía không? | Hỏi cả nhóm trước khi viết chữ cho onboarding. Chỉ cần một người thấy gở là đổi tên gọi. | Hỏi cả nhóm trước khi chốt chữ onboarding; chỉ cần một người thấy gở là đổi tên gọi (chốt 2026-12-06, theo đề xuất). Chờ người dùng hỏi nhóm. |
 | D14 | Có cho code phần không có giao diện (B0 thử iPhone, B1 rules engine) song song với thiết kế không? | Có. Quy tắc "chưa duyệt thiết kế thì chưa code" vẫn giữ cho mọi thứ có giao diện. | Không: thiết kế xong hết rồi mới code (chốt 2026-11-21) |
-| D15 | Các con số còn là giả định của hệ thống động lực | Giữ các con số của tài liệu, ghi vào file cấu hình, chỉnh sau vòng thử 4 tuần. |  |
-| D16 | Ai rà nội dung an toàn và hướng dẫn kỹ thuật? | Vợ người dùng rà phần đau; đối chiếu nguồn ưu tiên các bài mà hồ sơ phòng của nhóm thật sự dùng tới. |  |
-| D17 | Thông báo đẩy có trong bản đầu không? | Để v1.1. Push cần máy chủ gửi, và trên iOS chỉ chạy khi đã cài lên màn hình chính. |  |
+| D15 | Các con số còn là giả định của hệ thống động lực | Giữ các con số của tài liệu, ghi vào file cấu hình, chỉnh sau vòng thử 4 tuần. | Giữ các con số của tài liệu, ghi vào file cấu hình, chỉnh sau vòng thử 4 tuần (chốt 2026-12-06, theo đề xuất) |
+| D16 | Ai rà nội dung an toàn và hướng dẫn kỹ thuật? | Vợ người dùng rà phần đau; đối chiếu nguồn ưu tiên các bài mà hồ sơ phòng của nhóm thật sự dùng tới. | Vợ người dùng rà phần đau và câu hỏi sức khoẻ; đối chiếu nguồn ưu tiên các bài hồ sơ phòng của nhóm dùng tới (chốt 2026-12-06, theo đề xuất). Cần soạn gói tài liệu cho vợ rà. |
+| D17 | Thông báo đẩy có trong bản đầu không? | Để v1.1. Push cần máy chủ gửi, và trên iOS chỉ chạy khi đã cài lên màn hình chính. | Để v1.1: bản đầu chưa có thông báo đẩy (chốt 2026-12-06, theo đề xuất) |
 
 ## Nhật ký
 
@@ -290,3 +290,9 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-12-05: vòng 11 xong (10 mục, ảnh soát n1203/fix12/verify_*, mình đã xem mũ lưỡi trai đúng món, huy chương, hình tròn phóng to băng tay 2.3a trong lề). Đã sửa câu "từ tuần 7" thành "sau khi gom đủ 6 món thường (người tập đều: tuần 7)" ở chú thích và danh mục. Đẩy vòng 10–11. Câu chữ mới chờ người dùng duyệt: n1203/fix10, fix11, fix12/COPY-CHANGES.md.
 - 2026-12-05: người dùng giao chuẩn câu chữ: "nghe hợp văn phong ăn nói ở Việt Nam là được", cho Fable soát các câu mới (fix10, fix11, fix12/COPY-CHANGES.md). Fable đề xuất vào n1203/fix13/COPY-REVIEW.md, sau đó áp dụng, dựng lại và đẩy, không cần người dùng duyệt từng câu.
 - 2026-12-05: vòng 12 (câu chữ) xong: áp 19 câu Fable sửa cho tự nhiên (n1203/fix13/COPY-REVIEW.md); thông báo mặc đồ 3.2 có tên món ("Khăn đi dép tổ ong rồi."); "nha" đổi thành "nhé"; giữ "set" (cách nói phòng gym VN). Lời ô băng tay 3.3 "Băng tay đeo ở cánh tay, ngay dưới vạt mũ." (đã duyệt 03/12) đổi thành "Băng hội nè! Đeo ở tay cho oai." theo chuẩn mới của người dùng. Sửa lỗi vòng 11: mở "Xem thêm" ở 3.2 làm mất Khăn. Đẩy lên.
+- 2026-12-06: người dùng chốt G0 theo đề xuất Fable: D8 một người một hội; D15 giữ số tài liệu, ghi file cấu hình, chỉnh sau 4 tuần thử; D17 thông báo đẩy để v1.1; D13 hỏi cả nhóm trước khi chốt chữ onboarding (chờ người dùng hỏi); D16 vợ người dùng rà phần đau (cần soạn gói tài liệu). Duyệt chân Bình kéo dài 1,7 lần cho squat ở 2.3a. Đang chạy vòng 13: lỗi còn lại, đưa mọi trang về ảnh mới, ép 10 trang quá 1,3 MB. Sau đó: Fable soát toàn bộ luồng như người dùng thật trước khi sang code.
+- 2026-12-06: người dùng yêu cầu Fable soát logic luồng UX thật kỹ, thử như người thật với mọi trường hợp. Đang chạy 5 lượt Fable song song, theo design/ux-review/BRIEF.md: U0 onboarding, U1 vòng lặp hằng ngày, U2 hội và tủ đồ, U3 tiến độ, tôi, tình huống đặc biệt, U4 mô phỏng hệ thống 12 tuần cho 5 người. Kết quả ở design/ux-review/U*.md. Ảnh chụp chữ của prototype ở design/ux-review/text/ (gitignore).
+- 2026-12-06: 5 lượt Fable soát UX xong, 148 mục: U0 27, U1 28, U2 26, U3 41, U4 26 (U4 mô phỏng 12 tuần, có bảng phụ lục). Lỗi chặn chính: mất dữ liệu iPhone khi cài sau, không hỏi ngày tập, buổi dở qua đêm, hai buổi một ngày, không gỡ được thành viên (thành viên ma sau khôi phục), khôi phục làm mất chuỗi, đổi lời hứa giữa tuần ra 2–3 món, hết bản màu làm 1.6b kẹt. Token Fable khoảng 1,5 triệu (272–350 nghìn mỗi lượt). Đang gộp vào design/ux-review/TONG-HOP.md (Q = câu cần người dùng quyết, F = lỗi sửa ngay).
+- 2026-12-06: gộp soát UX: 148 mục còn 83 (design/ux-review/TONG-HOP.md): 21 câu Q1–Q21c, 56 lỗi F1–F56, 4 câu sức khoẻ Q22–Q25. Người dùng duyệt TẤT CẢ Q1–Q21c theo đề xuất, kể cả 7 câu sửa luật cũ (Q1, Q2, Q4, Q5, Q6, Q9, Q21c). Phần sức khoẻ Q22–Q25 (kể cả tuổi tối thiểu, giới hạn buổi ở chế độ nhẹ): người dùng bảo Fable tự nghiên cứu có nguồn chuyên môn, ra research/02-safety-rules.md. Đang viết design/12-system-rules.md (nguồn luật chuẩn) và sửa CLAUDE.md, tài liệu 06/08/11 theo. Sau đó sửa màn theo F1–F56 và các Q.
+- 2026-12-06: người dùng chốt phần sức khoẻ (theo research/02-safety-rules.md): tuổi tối thiểu 18; nhóm đỏ chỉ đi bộ cho tới khi xác nhận đã hỏi bác sĩ, nhóm vàng tập ngay ở chế độ nhẹ; thang đau chặt hơn (1–2 tập tiếp, 3–4 chỉnh, 5–6 đổi/bỏ bài, 7–8 dừng vùng, 9–10 nghỉ buổi; đau ngực, chóng mặt, khó thở, tim loạn luôn sang 6.1); chế độ nhẹ gợi ý 3 buổi, tắt sớm phải xác nhận đã hỏi bác sĩ, chuyển tiếp 2 tuần. Kẽ hở phép đặt trước: xin nghỉ mà vẫn đủ N thì tính lại cho hội và trả phép. Tuần ốm hết phép: không mảnh kể cả buổi đã tập. Sổ luật design/12-system-rules.md (162 luật) đang gắn phần sức khoẻ. Vòng 13 xong: 77/79 trang dựng lại, mọi Khăn hết nhãn giặt, chữ "ĐỒ" đúng dấu, 10 trang nặng còn 0,34–1,07 MB.
+- 2026-12-06: sổ luật design/12-system-rules.md xong: 197 luật, §17 sức khoẻ 46 luật (23 luật chờ người rà chuyên môn), §19 bảng số cấu hình, §21 có 16 ví dụ kiểm tra. Đã sửa CLAUDE.md (thang đau, an toàn sức khoẻ, D12, mời, người lập hội, ốm, đổi lời hứa, khôi phục, buổi dở) và research/01-programming.md cho khớp. Đang lập kế hoạch sửa màn (design/ux-review/SCREEN-CHANGES.md), cập nhật 08-screen-plan.md và screens.json.

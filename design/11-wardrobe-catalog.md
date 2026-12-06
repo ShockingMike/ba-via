@@ -25,7 +25,7 @@
 
 Ba điều cần chủ dự án biết trước khi chọn (chi tiết ở mục 8):
 1. **Số mảnh không ghi theo món.** Theo tài liệu 06, một món thường cần N mảnh, N là lời hứa tuần của từng người. "3 mảnh" của Băng đô len trên màn 0.15 là vì bản mẫu có N = 3. Món mốc và món kỷ lục không cần mảnh.
-2. **Bản màu chỉ bắt đầu sau khi gom đủ 6 món thường (người tập đều: tuần 7).** Từ lúc đó lộ trình tuần chỉ còn bản màu (luật 6, tài liệu 06) cho tới khi có đợt món mới.
+2. **Bản màu chỉ bắt đầu sau khi gom đủ 6 món thường (người tập đều: tuần 7).** Từ lúc đó lộ trình tuần chỉ còn bản màu (luật 6, tài liệu 06) cho tới khi có đợt món mới. Mỗi món thường có 3 bản màu, tức 18 bản màu. Bộ khởi đầu, món mốc, món kỷ lục và băng tay không có bản màu. Gom hết cả bản màu thì app ngừng phát mảnh tới đợt món mới (chốt 2026-12-06, xem 12-system-rules.md R4.12–R4.13).
 3. **Món "cả hội cùng nhận"** (màn 1.6a, 3.1) không có trong 12 món; đề xuất nằm ở mục dự bị.
 
 ## 1. Ô trang bị cho ba bạn đồng hành
@@ -57,12 +57,12 @@ Không có ô **lưng** trong 12 món: avatar nhìn từ phía trước nên đ�
 
 Luật chung giữ từ tài liệu 06: không món nào che lông mày hay mắt; khăn trùm của Khăn vẫn kéo sụp và hất ra được; nắp Bình vẫn bật; năm ngón của Găng vẫn diễn đủ 7 dáng (`open`, `fist`, `thumb`, `limp`, `five`, `point`, `lazy`). Vì vậy **không món nào gắn lên ngón của Găng** và không có mũ kín chóp.
 
-## 2. Luật mảnh, bậc và mốc (theo tài liệu 06, không đổi)
+## 2. Luật mảnh, bậc và mốc (luật đủ ở 12-system-rules.md, cập nhật 2026-12-06)
 
-- Mỗi buổi đạt cho 1 mảnh, tối đa 1 mảnh mỗi ngày. Một món thường cần **N mảnh** (N = lời hứa tuần), tối đa 1 món mỗi tuần. Buổi dừng giữa chừng tính buổi nhưng không cho mảnh; buổi đi bộ không tính.
+- Mỗi buổi tính cho 1 mảnh. Một ngày tối đa 1 buổi tính, một tuần tối đa N buổi tính, nên tối đa N mảnh mỗi tuần. Một món thường cần **N mảnh**, với N là lời hứa của tuần món đó bắt đầu; tối đa 1 món mỗi tuần. Buổi dừng giữa chừng vẫn tính buổi: tự bỏ dở thì không có mảnh, còn dừng sau khi báo đau hoặc qua 6.1 thì có mảnh (đổi 2026-12-06). Buổi đi bộ không tính. Xem 12-system-rules.md R2, R4.
 - Bậc nói cách lấy, không phải xác suất: **thường** = lộ trình tuần; **hiếm** = mốc và sự kiện; **huyền thoại** = mốc dài.
-- Ba mốc streak: **4 tuần → Kính bơi lạc bể · 12 tuần → Huy chương "Tiến bộ nhất" 2009 · 26 tuần → Vương miện giấy sinh nhật.** Nhận ngay khi chạm mốc, không cần mảnh, và nhận thêm ngoài món thường của tuần đó.
-- Kỷ lục đầu tiên → Tạ lon sữa tự đúc, một lần duy nhất. Kỷ lục về sau chỉ có lời khen.
+- Ba mốc streak: **4 tuần → Kính bơi lạc bể · 12 tuần → Huy chương "Tiến bộ nhất" 2009 · 26 tuần → Vương miện giấy sinh nhật.** Nhận ngay khi chạm mốc, không cần mảnh, và nhận thêm ngoài món thường của tuần đó. Mỗi mốc chỉ nhận một lần trong đời; đứt chuỗi rồi chạm lại mốc đã có thì chỉ có lời khen (12-system-rules.md R5.5).
+- Kỷ lục đầu tiên → Tạ lon sữa tự đúc, một lần duy nhất. Kỷ lục về sau chỉ có lời khen. Lần đầu làm một bài là mốc gốc, chưa phải kỷ lục (12-system-rules.md R11.1–R11.4).
 - Mốc 4 tuần khớp luật của thế giới: "món nào quá ba mươi ngày không ai nhận thì thuộc về bạn đồng hành".
 
 ## 3. Mười hai món

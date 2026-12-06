@@ -331,7 +331,7 @@ Bước nhảy tạ đơn và nấc máy ở phòng gym Việt Nam: [UNVERIFIED]
 
 | Điều kiện | Thuật toán | Rep range |
 |---|---|---|
-| `novice`, 4 tuần đầu (config 4–8 tuần), mọi bài | B (double progression) | 8–12, RIR 2–3 (giai đoạn học kỹ thuật, mục 2.2) |
+| `novice`, 4 tuần đầu (config 4–8 tuần; đổi 2026-12-06: tới khi đủ 4 tuần có tập VÀ 8 buổi, xem 12-system-rules.md §17, R17.41), mọi bài | B (double progression) | 8–12, RIR 2–3 (giai đoạn học kỹ thuật, mục 2.2) |
 | `novice` sau giai đoạn đầu, bài **#1 và #2** của buổi nếu là compound tạ đòn / máy nấc nhỏ và bước nhảy ≤10% | **A (LP)** | theo mục tiêu: `strength` 5–8; `hypertrophy` và `fat_loss` 6–10; `general_health` 8–12 |
 | Mọi bài còn lại của `novice`; mọi bài của `intermediate` | B | theo bảng 2.2 |
 | Bất kỳ bài nào có bước nhảy >10% tải hiện tại | C (B với rep range nới rộng) | xem 4.6 |
@@ -435,7 +435,7 @@ DELOAD WEEK:
 
 ### 5.3 Plateau
 
-Định nghĩa [D]: một bài không tăng tải **và** không tăng tổng rep trong **3 buổi liên tiếp** (LP), hoặc **3–4 tuần** (double progression).
+Định nghĩa [D]: một bài không tăng tải **và** không tăng tổng rep trong **3 buổi liên tiếp** (LP), hoặc **3–4 tuần** (double progression). **Đã thay (2026-12-06):** ít nhất 4 lần tập tính được liên tiếp, VÀ trải qua ít nhất 3 tuần có tập; buổi vùng đỏ, buổi rút gọn, tuần giảm tải, buổi đang chịu luật đau, buổi quay lại sau khi vắng và chế độ nhẹ không được đếm (xem 12-system-rules.md §17, R17.42).
 
 Thứ tự xử lý [D, ghép từ R31, R32, R33]:
 
@@ -470,8 +470,11 @@ overdue_days     = max(0, days_since_last_same_slot - planned_interval)
 | 0–3 (đúng lịch hoặc dời vài ngày) | theo thuật toán | 100% | **bình thường, vẫn được tăng** | — |
 | 4–10 (lỡ khoảng 1 tuần) | **giữ tải buổi trước**, không tăng | 100% | tiếp tục từ buổi sau | [D]; sức mạnh giữ được đến khoảng 3 tuần [R46] |
 | 11–21 (nghỉ khoảng 2–3 tuần) | −10% | 100%, RIR +1 trong buổi đầu | tăng lại bình thường | [D]; −10% mượn từ luật reset của LP [R32][R33] |
-| 22–56 (nghỉ 3–8 tuần) | −20% đến −30% | khoảng 2/3 số set trong tuần đầu | 1–2 tuần "bridge" rồi về bình thường | [D]; nội suy giữa [R46] và [R37] |
-| > 56 (nghỉ > 8 tuần) | bắt đầu ở 50–60% tải cũ, RPE ≤5 | 2–3 set/bài | bridge 2–4 tuần, sau đó LP lại | [R37] |
+| 22–56 (nghỉ 3–8 tuần) | −25% (chốt 2026-12-06; trước ghi −20% đến −30%) | khoảng 2/3 số set trong tuần đầu | 1–2 tuần "bridge" rồi về bình thường | [D]; nội suy giữa [R46] và [R37] |
+| 57–180 (nghỉ > 8 tuần) | một nửa tải cũ (chốt 2026-12-06; trước ghi 50–60%), dừng khi còn 4–5 lần | 2 set/bài | bridge 2–4 tuần, sau đó LP lại | [R37] |
+| > 180 | coi như người mới: dò mức lại, học kỹ thuật rút gọn 4 buổi | 2 set/bài | như người mới | [D] (thêm 2026-12-06) |
+
+Từ 65 tuổi lùi thêm một dòng. Bảng chuẩn: xem 12-system-rules.md §17, R17.44–R17.46.
 
 Luật lịch [D]:
 
@@ -649,14 +652,14 @@ Tập tạ là hoạt động rủi ro thấp; app nên truyền đạt điều 
 - ACSM: sàng lọc dựa trên 3 yếu tố: (1) mức hoạt động hiện tại, (2) có dấu hiệu/triệu chứng hoặc bệnh tim mạch, chuyển hóa, thận đã biết, (3) cường độ mong muốn. Không còn dùng bảng đếm yếu tố nguy cơ, để tránh rào cản không cần thiết [R88].
 - PAR-Q+ là bảng câu hỏi tự sàng lọc chuẩn; nếu có câu trả lời "có" thì nên hỏi bác sĩ hoặc chuyên gia vận động trước khi tăng hoạt động nhiều [R89]. Nội dung 7 câu hỏi: [UNVERIFIED], tôi không trích được nguyên văn; hãy lấy bản chính thức tại nguồn.
 
-Luật onboarding [D]: hỏi (a) bệnh tim, huyết áp, tiểu đường, thận đã được chẩn đoán; (b) đau ngực, khó thở bất thường, chóng mặt hoặc ngất khi gắng sức; (c) đang mang thai hoặc sau sinh; (d) chấn thương hoặc phẫu thuật gần đây. Có bất kỳ mục nào ở (a)–(c): hiển thị khuyến cáo gặp bác sĩ trước, và chỉ cho phép chương trình cường độ nhẹ đến vừa cho đến khi người dùng xác nhận.
+Luật onboarding [D]: hỏi (a) bệnh tim, huyết áp, tiểu đường, thận đã được chẩn đoán; (b) đau ngực, khó thở bất thường, chóng mặt hoặc ngất khi gắng sức; (c) đang mang thai hoặc sau sinh; (d) chấn thương hoặc phẫu thuật gần đây. Có bất kỳ mục nào ở (a)–(c): hiển thị khuyến cáo gặp bác sĩ trước, và chỉ cho phép chương trình cường độ nhẹ đến vừa cho đến khi người dùng xác nhận. **Đã thay (2026-12-06):** 8 câu, chia nhóm đỏ và nhóm vàng. Nhóm đỏ chỉ được đi bộ tới khi xác nhận đã hỏi bác sĩ, rồi vào chế độ nhẹ. Nhóm vàng tập ngay ở chế độ nhẹ. Tuổi từ 18 (xem 12-system-rules.md §17, R17.4–R17.16).
 
 ### 9.3 Dừng buổi tập ngay (red flags toàn thân)
 
 | Dấu hiệu | Hành động | Nguồn |
 |---|---|---|
 | Đau ngực đột ngột không hết (cảm giác bóp nghẹt, đè nặng, nóng rát); đau lan ra tay, cổ, hàm, bụng, lưng; đau ngực kèm vã mồ hôi, buồn nôn, choáng, khó thở | **Gọi cấp cứu ngay** (Việt Nam: 115) | [R87] |
-| Chóng mặt, sắp ngất, khó thở bất thường, tim đập loạn | Dừng buổi, nghỉ; nếu không hết thì đi khám | [D] |
+| Chóng mặt, sắp ngất, khó thở bất thường, tim đập loạn | **Kết thúc buổi hôm nay**; đi khám trước khi tập lại; nghỉ khoảng 10 phút không đỡ thì gọi 115 (đổi 2026-12-06, xem 12-system-rules.md §17, R17.34–R17.35) | [D] |
 | Đau nhói đột ngột, nghe/cảm thấy "rắc" hoặc "bựt", sưng nhanh, biến dạng, không chịu được lực | Dừng, không tập tiếp vùng đó, đi khám | [D]; khớp với danh sách khẩn cấp của NHS [R85][R86] |
 
 Số cấp cứu 115 là thông tin phổ thông tại Việt Nam, tôi không tra nguồn riêng: [UNVERIFIED].
@@ -691,12 +694,14 @@ App nên nhắc dừng set hoặc hạ tải khi:
 |---|---|
 | 0–2, không tăng qua các set | Tập bình thường; ghi lại |
 | 3–4, âm ỉ, ổn định | **Chỉnh bài**: giảm tải 10–20%, RIR +2, tempo chậm, hoặc rút ngắn biên độ. Không tăng tải bài đó hôm nay |
-| ≥ 5, hoặc tăng dần qua từng set [R82] | **Dừng bài đó**, đổi sang biến thể không đau cùng slot. Không còn biến thể nào ≤ 2/10 thì bỏ slot đó hôm nay |
+| 5–6, hoặc tăng dần qua từng set [R82] | **Dừng bài đó**, đổi sang biến thể không đau cùng slot. Không còn biến thể nào ≤ 2/10 thì bỏ slot đó hôm nay |
+| 7–8 (thêm 2026-12-06) | **Dừng tập vùng đó hôm nay**; mời xem màn "Nên đi khám" |
+| 9–10 (thêm 2026-12-06) | **Kết thúc buổi**; khuyên đi khám |
 | Đau nhói, buốt, lan, tê, yếu chi, khớp kẹt hoặc sụm | **Dừng tập vùng đó**; xem red flags từng vùng bên dưới |
 
 | Sau buổi tập | Hành động |
 |---|---|
-| Đau về mức nền vào sáng hôm sau [R79] | Tiếp tục; có thể tăng lại 5–10% mỗi buổi [R82] |
+| Đau về mức nền vào sáng hôm sau [R79] | Tiếp tục; có thể tăng lại 5–10% mỗi buổi [R82]. **Đã thay (2026-12-06):** buổi sau bắt đầu thấp hơn một nấc, 2 buổi không đau chạm đỉnh số lần mới về mức cũ (xem 12-system-rules.md §17, R17.29–R17.31) |
 | Đau tệ hơn trong 24–48 giờ, hoặc chưa về nền trước buổi kế [R82] | Buổi kế: giảm thêm tải / volume cho vùng đó, hoặc đổi bài |
 | Đau không cải thiện sau **2 tuần** điều chỉnh (vai [R86]) hoặc "vài tuần" (gối [R85]) | Khuyên đi khám bác sĩ / vật lý trị liệu; khóa slot liên quan ở chế độ biến thể nhẹ |
 
@@ -737,6 +742,10 @@ NHS khuyên: vẫn vận động nhẹ nhàng, **không ngừng hẳn** việc d
 ON pain_report(area, score, type):
   IF type in {sharp, radiating, numbness, locking, giving_way} OR red_flag(area):
         block(area_slots); show("Đi khám"); STOP
+  ELIF score >= 9:                      # thêm 2026-12-06
+        end_session(); show("Đi khám")
+  ELIF score >= 7:                      # thêm 2026-12-06
+        block(area_slots, today); show("Nên đi khám")
   ELIF score >= 5 OR increasing_across_sets:
         substitute(exercise, same_slot, pain_free=True) ELSE skip_slot
   ELIF score in 3..4:
@@ -750,6 +759,8 @@ NEXT MORNING check-in:
 Trở lại: khi 2 buổi liên tiếp <= 2/10 -> tăng lại 5-10% mỗi buổi (R82) đến tải cũ,
          rồi mới bật lại progression.
 ```
+
+**Đã thay (2026-12-06):** đau ngực, chóng mặt, khó thở quá mức, tim đập loạn ở mọi mức thì sang 6.1 và kết thúc buổi. Phần "Trở lại" theo luật đã duyệt: buổi sau hạ một nấc, 2 buổi không đau chạm đỉnh số lần mới về mức cũ; 5–6 giữ bài thay thế; 7–10 khoá bài, thử lại ở khoảng một nửa (xem 12-system-rules.md §17, R17.26–R17.32).
 
 ---
 
@@ -777,10 +788,10 @@ Trở lại: khi 2 buổi liên tiếp <= 2/10 -> tăng lại 5-10% mỗi buổi
 | `deload.sets_factor` | 0.5 | [D] từ R42 |
 | `deload.rir_min` | 4 | [D] từ R42, R15 |
 | `deload.scheduled_for_novice` | false | [D] từ R43 |
-| `gap.hold_overdue_days` / `gap.minus10_overdue_days` / `gap.restart_overdue_days` | 4–10 / 11–21 / > 56 (tính theo số ngày **trễ lịch**) | [D] từ R46, R37 |
+| `gap.hold_overdue_days` / `gap.minus10_overdue_days` / `gap.restart_overdue_days` | 4–10 / 11–21 / > 56 (tính theo số ngày **trễ lịch**); thêm 22–56 = −25%, 57–180 = một nửa, > 180 = người mới (2026-12-06, xem 12-system-rules.md §17, R17.44) | [D] từ R46, R37 |
 | `readiness.bands` | GREEN ≥ 11, YELLOW 8–10, RED ≤ 7 (thang 4–20; ngày bình thường = 12) | [D] |
 | `readiness.sleep_flag_hours` | ≤ 6 | [S] R53 (ngưỡng định nghĩa thiếu ngủ) |
-| `pain.modify_at` / `pain.stop_at` | 3 / 5 | [D] từ R79, R82 |
+| `pain.modify_at` / `pain.stop_at` | 3 / 5; thêm `pain.stop_area_at` 7, `pain.end_session_at` 9 (2026-12-06, xem 12-system-rules.md §17) | [D] từ R79, R82 |
 | `pain.refer_after_days` | 14 | [S] R86 (vai); gối "vài tuần" R85 |
 | `cardio.steps` | 7,000 sàn; 8,000–10,000 cho fat loss | [S] R67, R66 |
 | `cardio.weekly_min` | 150 phút vừa (WHO); 250+ cho giảm cân rõ | [S] R63, R64 |

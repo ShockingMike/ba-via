@@ -2,6 +2,8 @@
 
 Ngày: 2026-11-20. Đọc cùng: [00-plan.md](../research/00-plan.md) mục 4, [03-app-patterns.md](../research/03-app-patterns.md) mục 8, [01-design-brief.md](01-design-brief.md) (giọng "bạn tập, không quát").
 
+> **Cập nhật 2026-12-06:** luật thưởng ở mục 3 và 4 đã được gộp và sửa trong [12-system-rules.md](12-system-rules.md). Danh mục món ở mục 5 đã thay bằng [11-wardrobe-catalog.md](11-wardrobe-catalog.md). Chỗ nào khác nhau thì theo 12 và 11. Các dòng đã đổi có ghi "Đã thay".
+
 **Phạm vi đã đổi giữa chừng.** Ba nhân vật Nghé / Ớt / Bự bị loại (chuyện nền yếu, không liên quan nhau); dàn nhân vật mới sẽ thiết kế riêng. Vì vậy file này **không** có hồ sơ nhân vật, không có lời thoại và không có ảnh dựng Blender. Mọi thứ viết để dùng được cho bất kỳ dàn nhân vật nào; luật vừa đồ mô tả theo kiểu thân hình chứ không theo tên.
 
 Số nguồn (S1, U3…) là số riêng của file này, không trùng với số trong 03-app-patterns.
@@ -16,7 +18,7 @@ Nhãn: **[S]** nguồn đã đọc trong phiên này (qua công cụ tóm tắt 
 - **Đơn vị thưởng là "mảnh".** Mỗi buổi đạt cho 1 mảnh, bằng 1/N món (N = mục tiêu tuần tự chọn), tối đa một món mỗi tuần. Đầy thanh thì nhận 1 món do chính mình chọn trong 3 món đang bày. Người tập 2 buổi/tuần và người tập 5 buổi/tuần nhận đồ nhanh như nhau.
 - **Tiến độ không bao giờ mất.** Tuần hụt, tuần nghỉ có phép, nghỉ cả tháng: phần đã tích vẫn nằm đó.
 - **Bậc đồ nói lên cách lấy, không phải xác suất:** *thường* = lộ trình tuần, *hiếm* = mốc và sự kiện, *huyền thoại* = mốc dài.
-- Danh mục đề xuất: 4 món khởi đầu + 32 món (18 thường, 10 hiếm, 4 huyền thoại), sau đó là bản màu.
+- Danh mục đề xuất: 4 món khởi đầu + 32 món (18 thường, 10 hiếm, 4 huyền thoại), sau đó là bản màu. **Đã thay:** danh mục 11 (12 món, bộ khởi đầu 2 món).
 - Có một câu hỏi cần bạn chốt ở mục 9: bạn nói "thưởng đồ cho mỗi ngày tập thành công"; tôi đề xuất mỗi ngày tập cho một **mảnh** chứ không cho hẳn một món, lý do nằm ở bảng tính mục 3.3.
 
 ---
@@ -97,17 +99,26 @@ Luật chung [D]:
 
 ### 3.1 Mảnh và món
 
-1. **Buổi đạt** = buổi có ít nhất 1 bài ghi đủ set (đúng định nghĩa ở 03-app-patterns mục 8c). Buổi ngắn lúc mệt và buổi vùng vàng / đỏ đã cắt bài đều tính. Buổi vùng đỏ đổi hẳn sang đi bộ 20–30 phút cũng nên tính [D: định nghĩa buổi đạt hiện chưa nói tới trường hợp này, cần bổ sung ở kế hoạch].
-2. Mỗi buổi đạt cho **1 mảnh**, tối đa 1 mảnh mỗi ngày. Một mảnh làm đầy thêm **1/N thanh tiến độ**, với N là mục tiêu tuần **tại lúc tập**. Thanh tăng tối đa đúng 1 món mỗi tuần.
+1. **Buổi đạt** = buổi có ít nhất 1 bài ghi đủ set (đúng định nghĩa ở 03-app-patterns mục 8c). Buổi ngắn lúc mệt và buổi vùng vàng / đỏ đã cắt bài đều tính. **Đã thay (2026-12-06):** đi bộ không tính (D9); buổi dừng giữa chừng tính buổi, nhưng chỉ có mảnh khi dừng vì an toàn (xem 12-system-rules.md R2.5–R2.7, R2.12).
+2. Mỗi buổi đạt cho **1 mảnh**, tối đa 1 mảnh mỗi ngày. Một mảnh làm đầy thêm **1/N thanh tiến độ**, với N là mục tiêu tuần **tại lúc tập**. Thanh tăng tối đa đúng 1 món mỗi tuần. (Đã thay cách tính N của một món: xem điểm 3.)
 3. Đầu mỗi chu kỳ, app bày **3 món bậc thường** chưa có; người dùng chọn 1. Thanh đầy thì món về tủ, app bày 3 món mới.
-   Tiến độ lưu dưới dạng **phần của một món**, không phải số mảnh. Nhờ vậy đổi N không lách được: đặt N = 6, tập 6 buổi rồi hạ xuống N = 2 vẫn chỉ ra đúng 1 món cho tuần đó.
+   **Đã thay (2026-12-06):** tiến độ lưu bằng **số mảnh**, không lưu "phần của một món". Mỗi món cần số mảnh bằng lời hứa của tuần món đó bắt đầu. Giảm lời hứa thì số mảnh còn thiếu không vượt lời hứa mới. Mỗi tuần tối đa 1 món (xem 12-system-rules.md R4.4–R4.8).
 4. Buổi vượt quá N trong tuần: không mảnh, không gì cả. Màn hình kết thúc buổi vẫn khen bình thường và nói rõ "tuần này đủ rồi".
 5. Tiến độ **không bao giờ mất và không có hạn**. Tuần chỉ tập 1/3 buổi thì 1/3 món đó nằm chờ sang tuần sau.
-6. Hết món bậc thường thì chu kỳ chuyển sang **bản màu** của món đã có.
+6. Hết món bậc thường thì chu kỳ chuyển sang **bản màu** của món đã có. Hết cả bản màu thì ngừng phát mảnh tới đợt món mới (12-system-rules.md R4.13).
 
 Hệ quả: ai đạt mục tiêu của chính mình thì cứ 1 tuần được 1 món, bất kể N. Người chỉ đạt 2/3 buổi mỗi tuần vẫn được 1 món sau 1,5 tuần, không bị trắng tay.
 
 ### 3.2 Sự kiện trong app → phần thưởng
+
+> **Đã thay (2026-12-06):** bảng này là đề xuất cũ.
+> - Bộ khởi đầu chỉ có 2 món.
+> - Mốc chuỗi 4/12/26 tuần liền nhận Kính bơi, Huy chương, Vương miện.
+> - Kỷ lục đầu tiên nhận Tạ lon sữa.
+> - Thử thách hội nhận Băng tay "Hội mình".
+> - Đã bỏ: mốc cộng dồn 10/25/50 tuần, "Streak nhóm", hoodie "Tái xuất", món mùa ở bản đầu.
+>
+> Xem 11-wardrobe-catalog.md và 12-system-rules.md R4, R5, R9.13.
 
 | Sự kiện | Thưởng | Bậc | Ghi chú |
 |---|---|---|---|
@@ -125,7 +136,7 @@ Hệ quả: ai đạt mục tiêu của chính mình thì cứ 1 tuần được
 | Quay lại sau khi vắng từ 3 tuần | Hoodie "Tái xuất" | hiếm | Một lần. Ai cũng nhận được món này ở mốc **12 tuần đạt cộng dồn**, nên không ai phải nghỉ mới có. Người vắng rồi quay lại có thể nhận sớm hơn vài tuần, nhưng đã mất các món thường của những tuần vắng |
 | Trong cửa sổ mùa, thanh đầy | Món theo mùa, thay cho món thường của chu kỳ đó nếu người dùng chọn | hiếm | 4 tuần, năm sau quay lại |
 
-Mốc theo **số buổi** (buổi thứ 10 / 50 / 100 trong kế hoạch) giữ làm huy hiệu, **không gắn đồ**: người tập 5 buổi/tuần chạm buổi thứ 50 ở tuần 10, người tập 2 buổi/tuần phải tới tuần 25.
+Mốc theo **số buổi** (buổi thứ 10 / 50 / 100 trong kế hoạch) giữ làm huy hiệu, **không gắn đồ** (đã đổi 2026-12-06: chỉ đếm buổi giữ lời, tối đa N mỗi tuần, 12-system-rules.md R11.7): người tập 5 buổi/tuần chạm buổi thứ 50 ở tuần 10, người tập 2 buổi/tuần phải tới tuần 25.
 
 ### 3.3 Bảng tính nhịp phát đồ
 
@@ -159,7 +170,7 @@ Với danh mục khoảng 30 món, người tập 5 buổi/tuần hết đồ �
 | 1 | Trần 1 mảnh/ngày, 1 món/tuần | Tập hai buổi một ngày, tập 7 ngày/tuần để lấy đồ |
 | 2 | Buổi vượt N không cho gì | Như trên |
 | 3 | Tiến độ không mất, không hạn | Cố tập khi ốm để "khỏi phí" |
-| 4 | **Tuần nghỉ có phép đóng băng mọi bộ đếm**: streak, cửa sổ mùa, tiến độ thử thách cá nhân. Nghỉ có phép trong mùa thì món mùa được giữ chỗ tới tuần quay lại | Mất đồ mùa vì ốm đúng dịp |
+| 4 | **Tuần nghỉ có phép đóng băng mọi bộ đếm**: streak, cửa sổ mùa, tiến độ thử thách cá nhân. Nghỉ có phép trong mùa thì món mùa được giữ chỗ tới tuần quay lại. **Đã thay (2026-12-06):** tuần nghỉ chỉ giữ chuỗi đứng yên; buổi tập trong tuần nghỉ vẫn có mảnh, vẫn góp cho hội, đủ N thì thành tuần đạt (12-system-rules.md R6.4) | Mất đồ mùa vì ốm đúng dịp |
 | 5 | Tuần deload và buổi vùng vàng / đỏ cho mảnh như buổi thường | Giấu mệt để được tính |
 | 6 | **Không món nào gắn với mức tạ, cân nặng, số đo hay ngoại hình.** PR chỉ thưởng đồ đúng một lần | Ép tăng tạ để lấy đồ; thưởng cho việc gầy đi |
 | 7 | Không tiền thật, không tiền ảo, không cửa hàng | Các phàn nàn về tiền ở Fortnite và Fall Guys |
@@ -169,7 +180,7 @@ Với danh mục khoảng 30 món, người tập 5 buổi/tuần hết đồ �
 | 11 | Không thông báo đẩy nào nhắc về món đang dở | Giọng app: ngày nghỉ không có lời nhắc (brief, dòng 8) |
 | 12 | Tuần hụt: avatar mặc nguyên đồ, không buồn, không xuống sắc. Màn hình chỉ hiện số mảnh đang có | Cảm giác tội lỗi |
 | 13 | Thưởng nhóm phát cho cả nhóm; không có món "người đứng đầu bảng" | Bảng nhóm thành cuộc đua khối lượng |
-| 14 | Tắt được tủ đồ; khi tắt, streak và huy hiệu vẫn chạy | Người thấy đồ thưởng làm mình phân tâm [S31] |
+| 14 | Tắt được tủ đồ; khi tắt, streak và huy hiệu vẫn chạy (đã đổi 2026-12-06: mảnh và món cũng tích ngầm, bật lại là thấy đủ, 12-system-rules.md R4.15) | Người thấy đồ thưởng làm mình phân tâm [S31] |
 | 15 | Nếu hơn nửa số buổi trong 3 tuần là vàng / đỏ (luật chống lạm dụng, kế hoạch mục 3.6), app gợi ý giảm N; giảm N **không** làm mất tiến độ và không làm chậm nhịp nhận đồ (cũng không làm nhanh hơn: trần vẫn là 1 món/tuần) | Giữ N cao vì sợ thiệt |
 
 Lỗ hổng đã biết: người dùng có thể tích cho có để lấy mảnh, đúng điều Finch bị phàn nàn [S2]. App không chống được bằng kỹ thuật; với nhóm 2–10 người quen nhau, feed nhóm là thứ giữ cho mọi người thật thà [D].
@@ -177,6 +188,8 @@ Lỗ hổng đã biết: người dùng có thể tích cho có để lấy mả
 ---
 
 ## 5. Danh mục
+
+> **Đã thay (2026-12-06):** danh mục dưới đây là bản cũ, kiểu quần áo người. Danh mục dùng thật nằm ở 11-wardrobe-catalog.md.
 
 Tất cả là đề xuất [D]. Không món nào dùng logo, tên hay màu áo của câu lạc bộ, giải đấu hoặc nhãn hàng có thật.
 
@@ -311,7 +324,7 @@ Chưa dựng món nào: lệnh dừng tới trước khi bắt đầu phần Ble
 
 - **Kết thúc buổi:** lời nhận xét về buổi tập trước, sau đó mới tới mảnh. Mảnh cuối cùng mở ra món đồ: đây là khoảnh khắc "mở khoá" cần hoạt ảnh riêng.
 - **Tủ đồ:** lưới theo ô; món chưa có hiện bóng mờ + một câu điều kiện ("Streak 4 tuần"). Món mùa chưa tới mùa ghi "Quay lại vào dịp Tết".
-- **Bảng nhóm và feed:** avatar hiện đúng bộ đang mặc; có món mới thì feed thêm một dòng để bạn bè thả cổ vũ. Thẻ chia sẻ Zalo / Messenger dùng avatar đang mặc đồ.
+- **Bảng nhóm và feed:** avatar hiện đúng bộ đang mặc; có món mới thì feed thêm một dòng để bạn bè thả cổ vũ. **Đã thay:** không có thẻ chia sẻ Zalo / Messenger; bài đăng chỉ vào bảng tin hội (12-system-rules.md R10.1).
 
 ---
 
