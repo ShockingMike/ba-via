@@ -23,8 +23,8 @@ def diet(html):
     found = [m for m in _IMG.finditer(html) if free(m.start())]
     count = {}
     for m in found: count[m.group(1)] = count.get(m.group(1), 0) + 1
-    rep = {u: n for n, u in enumerate([u for u, c in count.items() if c > 1])}
-    if not rep: return html
+    rep = {u: n for n, u in enumerate([u for u, c in count.items() if c > 1 and u != GIF1])}   # never re-diet placeholders
+    if not rep or 'data-dsrc="' in html: return html                                          # already dieted: idempotent
     out, last, seen, lastref = [], 0, set(), 0
     for m in found:
         u = m.group(1)
