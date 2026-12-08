@@ -4,6 +4,32 @@ Ngày: 2026-12-06. Viết từ `design/12-system-rules.md` (197 luật R1.1–R1
 
 Tài liệu này nói **màn nào phải sửa, sửa trạng thái nào, sửa thành gì**. Nó không đổi luật. Chỗ sổ luật để hở hoặc nói ngược nhau nằm ở mục 7, kèm đề xuất, chứ không tự đoán.
 
+## Bổ sung đợt 1 (lần 5, đã dựng)
+
+Đợt 0 và Đợt 1 đã dựng và đẩy lên (RUN 14, `blender/out/via/n1203/fix15`, commit 365a29b và b5e6fbc), qua ba vòng soát của Fable. Việc dựng và soát đổi một số luật và nhiều chữ trên màn; người dùng chốt thêm L-01, L-04 ngày 2026-12-08. Tất cả đã vào sổ luật ở lần sửa thứ năm (mục 22 của `12-system-rules.md`, ngày 2026-12-09), cùng L22–L24 của mục 7. Mục này ghi lại khung mới và chữ mới để kế hoạch khớp bản dựng; bảng từng màn ở mục 3 và 4 đã sửa theo (dòng có chữ "(lần 5)"). Chữ của bảng "Bổ sung đợt 1 (lần 4)" ngay dưới là của lần 4; chỗ đã đổi có ghi "(lần 5)".
+
+**Khung mới đã dựng (51)**
+
+| Màn | Khung mới | Chữ hoặc đường đi đã đổi | Luật |
+|---|---|---|---|
+| 0.8 | RX, MW | B tách câu hỏi và dòng gợi ý; M "Khớp, cột sống, dây chằng", "Dưới 12 tuần" mở MW; P hỏi số tuần (ô số), "Đã khám hậu sản chưa?" chỉ từ tuần 6, sinh mổ hỏi số tuần và "bác sĩ cho tập chưa" một lần; R hết câu mà nhóm đổi thì "Tiếp" (RX) | R17.6, R17.12, R17.14, R16.4 |
+| 0.8a | T, U, UJ, VH, D, DB, GB, DS, DC, EP, DP, SW, SC, RE, RV, RB, RM, RS, RT, RU, RH, RJ | W "bấm “Tôi đã hỏi bác sĩ, được tập”"; lời báo nhãn lúc onboarding "Từ tuần sau, hội thấy chủ có nhãn Nghỉ ốm. Không ai thấy lý do."; "Khăn chỉ xếp buổi đi bộ nhẹ"; G "Mục tiêu này đang tạm khoá." (GB "Hai mục tiêu này đang tạm khoá."); M "kỹ thuật viên vật lý trị liệu"; EP, DP nút "Tôi đã hỏi bác sĩ rồi" | R17.7–R17.14, R17.17, R17.20, R17.23, R16.4 |
+| 0.15 | — | W dòng chờ theo trạng thái, "Chủ tập tạ thì mới bắt đầu có mảnh."; O lời mới cho người từ 65 tuổi, dòng mảnh ngắn chỉ ở O | R17.8, R17.16 |
+| 1.1 | YL, HS, YP, HP, HB, PD, YC | Y, H: chip theo chữ chờ, "chờ chủ trả lời", nút viền trong thẻ, "Rồi" mở đúng màn xác nhận, "Chủ trả lời trong tuần này để Khăn giữ chuỗi nhé."; HP ngày mẫu Thứ Hai 14/12 | R17.10, R17.13, R17.14, R17.35 |
+| 1.2, 1.2a, 1.2c | — | 1.2 D "Đi bộ nhẹ, nếu đi không đau"; 1.2a H lời mới, S và X "Về câu hỏi đầu buổi"; 1.2c "[Vùng] hôm qua giờ sao rồi?", Hết đau / Như cũ / Đau hơn, đọc theo hàng đã áp, "ngày tập" | R17.27, R17.29, R17.30 |
+| 1.4b | — | P ghi chú mỏi cơ; B bỏ "Giữ nguyên, tập tiếp", số kg theo bài; C "ít nhất như 5–6"; T "Nghe rắc" kèm 9–10 sang 6.1 NX; K2 chỉ ở E | R17.26, R17.28, R2.6 |
+| 1.7 | V, WP | W dòng lý do theo trạng thái | R17.10, R17.13, R17.14 |
+| 5.1 | I | Dòng Sức khoẻ theo lý do còn lại | R17.8 |
+| 5.7 | IB, IP, IQ, JP, IO, IC | I giữ liên kết "Tôi đã hỏi bác sĩ, được tập"; G "Chủ tự bật", "dừng khi còn làm nổi 3 lần nữa"; C, D "ngày tập" | R17.8, R17.10, R17.13, R17.14, R17.30 |
+| 6.1 | GL, SL, NX, NC, EA, PE, PG, PH, HH, PR, PX | "Chỉ dừng chỗ đang đau"; N "Tập tiếp, bỏ bài dùng gối"; R "Tôi có đau ngực" / "Đúng, tôi bấm nhầm"; S trỏ câu hỏi tuần 1.1 HS; H chỉ cho người không có "giữ"; P nhóm sản khoa có "Kết thúc buổi" riêng, hai nút cùng kiểu, vệt mờ không phủ nút | R17.13, R17.34, R17.35 |
+| 6.2 | — | F "Chủ ốm sang tuần thứ hai rồi"; A "14 ngày tập"; G hiện cho mọi người sinh trong 12 tháng | R6.10, R17.14, R17.30 |
+
+Các khung 0.8 RX, MW; 0.8a T, U, D, VH, DS; 1.7 V; 5.1 I có trong bản dựng nhưng RULES-WORDING không kể tên; vẫn ghi ở đây và ở bảng từng màn.
+
+**Chuyển sang đợt sau** (phán 6 của Fable; chi tiết ở bảng từng màn): 1.1 E cho người ở trạng thái Y; 5.1 I còn mời "Xin nghỉ có phép" lúc chỉ đi bộ (5.1 A, I và 6.3 M mới); 1.4g P mang dòng K2 "có mảnh" cho các cửa B, C, X, D, S của 1.4b. Cả ba thuộc Đợt 3.
+
+**Dọn ở Đợt 0 (kparts), làm đầu Đợt 2:** đưa vào kparts các chuỗi chữ sức khoẻ còn định nghĩa riêng: WAIT_LABEL_NEXT, WAIT_MORE, WAIT_MORE_SAN, tiêu đề GB, dòng thẻ S, dòng UJ, SUB7_ASK, WAIT_SAN, WAIT_OB, ký hiệu (!), `WAIT_FOR["cs"] = "chờ bác sĩ cho tập"` (1.1 YC, 5.7 IC, 0.8a SC), EP_YES "Tôi đã hỏi bác sĩ rồi". Sửa ba chỗ chữ cũ: K.G3_TEXT còn mở đầu "Dừng chỗ này."; 6.2 C còn dòng 115 xám cũ; screens6_13 còn "bảy câu".
+
 ## Bổ sung đợt 1 (lần 4)
 
 Sổ luật có thêm lần sửa thứ tư (mục 22 của `12-system-rules.md`, theo `ux-review/RULES-CHECK.md`). Đợt 1 đang dựng, nên phần của Đợt 1 nằm riêng ở đây để người dựng thêm vào ngay. Các đợt khác đã ghi thẳng vào bảng của từng màn (dòng có chữ "(lần 4)") và tóm ở mục 5. Công thêm cho Đợt 1: khoảng 0,75 buổi.
@@ -12,7 +38,7 @@ Sổ luật có thêm lần sửa thứ tư (mục 22 của `12-system-rules.md`
 
 | Mã | Thêm gì | Luật |
 |---|---|---|
-| K2 · dòng "tính gì" | "Có mảnh" khi buổi dừng có một trong bốn cửa: báo đau từ mức 3; đau nhói, buốt, tê, lan ở mọi mức; app bảo dừng bài hay dừng vùng (đau tăng dần, dấu hiệu sau sinh, "Dừng chỗ này" của 6.1); kết thúc qua 6.1. Báo hơi ê 1–2 không tăng rồi dừng là tự dừng, không có mảnh. Thêm chữ "Tập thêm · giờ máy đang lùi" | R2.5, R2.6, R1.5 |
+| K2 · dòng "tính gì" | "Có mảnh" khi buổi dừng có một trong bốn cửa: báo đau từ mức 3; đau nhói, buốt, tê, lan ở mọi mức; app bảo dừng bài hay dừng vùng (đau tăng dần, dấu hiệu sau sinh, "Chỉ dừng chỗ đang đau" của 6.1, tên nút từ lần 5); kết thúc qua 6.1. Báo hơi ê 1–2 không tăng rồi dừng là tự dừng, không có mảnh. Thêm chữ "Tập thêm · giờ máy đang lùi" | R2.5, R2.6, R1.5 |
 | K3 · nhãn hội | Mỗi người một nhãn; nhiều nhãn thì lấy nhãn nói ít nhất: Tuần làm quen, Nghỉ có phép, Nghỉ ốm, Đang vắng, Nghỉ. "Nghỉ ốm" dùng cho cả tuần chỉ đi bộ | R8.17 |
 
 **Màn của Đợt 1**
@@ -20,41 +46,41 @@ Sổ luật có thêm lần sửa thứ tư (mục 22 của `12-system-rules.md`
 | Màn | Khung | Thêm hoặc đổi | Luật |
 |---|---|---|---|
 | 6.1 | mới Q · vào từ "Ngực" | Từ "Ngực" ở 1.2a hoặc 1.4b: coi như nhóm gọi 115. "Không có dấu hiệu nào, quay lại" thành "Tôi bấm nhầm". Mọi lối ra khác, kể cả đóng app ở màn này mà không chọn gì, kích hoạt R17.35 (lần mở sau là 6.1 E) | R17.34 (N2) |
-| 6.1 | mới R · xác nhận bấm nhầm | "Chủ không đau ngực, chỉ bấm nhầm thôi?" Nút chính "Không, quay lại", nút phụ "Đúng, tôi bấm nhầm" (về màn trước, không kích hoạt gì) | R17.34 (N2) |
+| 6.1 | mới R · xác nhận bấm nhầm | "Chủ không đau ngực, chỉ bấm nhầm thôi?" Nút chính "Tôi có đau ngực" (lần 5, L-08), nút phụ "Đúng, tôi bấm nhầm" (về màn trước, không kích hoạt gì) | R17.34 (N2) |
 | 6.1 | C · trước buổi | Nút của nhóm hai là "Hôm nay không tập tạ" (không có buổi để kết thúc), cũng kích hoạt R17.35 | R17.34 (N2) |
 | 6.1 | A | "Không có dấu hiệu nào, quay lại" không có khi vào từ "Ngực" | R17.34 |
 | 6.1 | H · đã đi khám | Lựa chọn đầu tên là "Bác sĩ cho tập". "Dặn nghỉ thêm" mở tấm S, không mở 6.3. Chọn một trong hai lựa chọn đầu giữa tuần: "Tuần này Khăn vẫn giữ chuỗi tới Chủ nhật; từ giờ buổi tạ có mảnh như thường." | R17.35, R6.7, R17.10 (a, N3) |
-| 6.1 | mới S · tấm "Dặn nghỉ thêm" | "Khăn giữ chuỗi cho chủ, không tốn phép." Dòng nhỏ "Trong hội chủ vẫn có nhãn Nghỉ ốm. Khi bác sĩ cho tập, chủ vào lại đây chọn." Một nút "Về Hôm nay" (1.1 Y). Không chọn tuần, không xét hạn còn kịp | R6.7, R17.35 (a) |
+| 6.1 | mới S · tấm "Dặn nghỉ thêm" | "Khăn giữ chuỗi cho chủ, không tốn phép." Dòng nhỏ nói nhãn Nghỉ ốm và chỗ báo khi bác sĩ cho tập: câu hỏi hằng tuần 1.1 HS (lần 5, L-20). Một nút "Về Hôm nay" (1.1 Y). Không chọn tuần, không xét hạn còn kịp | R6.7, R17.35 (a) |
 | 6.1 | G · chọn Ổn rồi | Thêm dòng báo trước: "Trong lúc chờ, trong hội chủ có nhãn Nghỉ ốm. Không ai thấy lý do." | R17.10 |
-| 6.1 | N · nhóm ba | "Dừng chỗ này" là app bảo dừng vùng: dừng buổi sau đó có mảnh | R2.6 (N1) |
+| 6.1 | N · nhóm ba | "Chỉ dừng chỗ đang đau" (tên nút từ lần 5) là app bảo dừng vùng: dừng buổi sau đó có mảnh | R2.6 (N1) |
 | 1.2a | O · Chỗ khác | "Ngực" vào 6.1 Q (có "Tôi bấm nhầm") | R17.34 |
 | 1.4b | P | "Ngực" vào 6.1 Q | R17.34 |
 | 1.4b | A · hơi ê 1–2 | Dừng buổi khi chỉ báo 1–2 không tăng là tự dừng, không có mảnh. Tấm không nói thêm; 1.4g Y nói lúc chủ dừng | R2.5 (CN2) |
-| 1.4b | B, X, D · 3–4, nhói, 7–8 | Dừng buổi sau đó có mảnh (K2) | R2.6 |
+| 1.4b | B, X, D · 3–4, nhói, 7–8 | Dừng buổi sau đó có mảnh (K2). Lần 5 (phán 5c): không hiện dòng K2 trên tấm vì buổi còn chạy; 1.4g (Đợt 3) nói "có mảnh" | R2.6 |
 | 1.4b | C · tăng dần | Đau tăng dần là app bảo dừng bài: dừng buổi sau đó có mảnh | R2.6 (N1) |
 | 1.4b | S · sau sinh | App bảo dừng bài, nên dừng buổi sau đó có mảnh | R2.6 (N1) |
-| 0.8a | W, B, S, M · chỉ đi bộ | Dòng báo trước: "Trong lúc chờ, trong hội chủ có nhãn Nghỉ ốm. Không ai thấy lý do." Vào lúc tuần không còn kịp: "Tuần này vẫn tính như thường; từ Thứ Hai Khăn giữ chuỗi cho chủ." Mang bầu chưa được cho tập và sau sinh còn chỉ đi bộ cũng là tuần chỉ đi bộ | R17.8, R17.10 (N3) |
+| 0.8a | W, B, S, M · chỉ đi bộ | Dòng báo trước: "Trong lúc chờ, trong hội chủ có nhãn Nghỉ ốm. Không ai thấy lý do." (lần 5: lúc onboarding là "Từ tuần sau, hội thấy chủ có nhãn Nghỉ ốm. Không ai thấy lý do.") Vào lúc tuần không còn kịp: "Tuần này vẫn tính như thường; từ Thứ Hai Khăn giữ chuỗi cho chủ." Mang bầu chưa được cho tập và sau sinh còn chỉ đi bộ cũng là tuần chỉ đi bộ | R17.8, R17.10 (N3) |
 | 0.8a | O, C · xác nhận đã hỏi bác sĩ | Lúc đang chỉ đi bộ: "Tuần này Khăn vẫn giữ chuỗi cho chủ tới hết Chủ nhật. Từ giờ buổi tạ có mảnh như thường; đủ 3 buổi là tuần giữ lời." | R17.10 (N3) |
 | 1.1 | Y · chỉ đi bộ | Khung dùng cho mọi trạng thái chỉ đi bộ do app đặt: nhóm đỏ chưa xác nhận, mang bầu chưa được cho tập, sau sinh còn chỉ đi bộ, sau 6.1 | R17.10 (N3) |
-| 1.1 | mới H · "Chủ đã đi khám chưa?" | Từ tuần chỉ đi bộ liền thứ ba, mỗi tuần một thẻ trong khung Y (sau sinh: "Chủ đã khám hậu sản chưa?"). "Rồi" mở đúng chỗ xác nhận (6.1 H, 0.8a C, 0.8a B hoặc S). "Chưa": "Được, tuần này Khăn vẫn giữ chuỗi cho chủ." Chưa trả lời thì thẻ nằm đó tới Chủ nhật, kèm "Trả lời trong tuần thì tuần này mới được giữ chuỗi." | R17.10 (V4) |
+| 1.1 | mới H · "Chủ đã đi khám chưa?" | Từ tuần chỉ đi bộ liền thứ ba, mỗi tuần một thẻ trong khung Y (sau sinh: "Chủ đã khám hậu sản chưa?"). "Rồi" mở đúng chỗ xác nhận (lần 5: 0.8a D, DP, DB, DS, DC; 6.1 H, HH, PR; lần 4 ghi "0.8a C, B hoặc S" là sai lối). "Chưa": "Được, tuần này Khăn vẫn giữ chuỗi cho chủ." Chưa trả lời thì thẻ nằm đó tới Chủ nhật, kèm "Chủ trả lời trong tuần này để Khăn giữ chuỗi nhé." (lần 5) | R17.10 (V4) |
 | 1.1 | mới I · tuần vừa được cho tập lại | Chip tuần "Tuần này vẫn giữ chuỗi tới Chủ nhật · buổi tạ có mảnh như thường", nút chính "Vào tập" | R17.10 (N3) |
 | 5.7 | I · chờ bác sĩ | Từ tuần chỉ đi bộ liền thứ ba có thêm câu "Chủ đã đi khám chưa?" như 1.1 H | R17.10 (V4) |
-| 5.7 | mới K · "Tôi không còn mang bầu" | Lựa chọn trung tính ở khung J, không hỏi lý do. Khăn nói "Cảm ơn chủ đã báo Khăn." rồi mở 0.8 R. Trong lúc chờ D16 soạn lời và đường đi riêng, chủ ở chế độ nhẹ, ra theo R17.24 (0.8a C). Chờ D16 | R17.13 (V9) |
+| 5.7 | mới K · "Tôi không còn mang bầu" | Lựa chọn trung tính ở khung J, không hỏi lý do. Khăn nói "Cảm ơn chủ đã báo Khăn." rồi mở 0.8 R. Lần 5 (L24): làm lại xong thì bên thận trọng hơn thắng: ra đỏ thì chỉ đi bộ; ra vàng hoặc xanh thì ở chế độ nhẹ, ra theo R17.24 (0.8a C). Chờ D16 | R17.13 (V9) |
 | 1.2c | (mọi khung) | Chỉ tự hiện từ ngày hôm sau theo giờ máy. Chưa trả lời (bỏ qua hay bị dời) thì 1.2 hỏi ở bước đầu | R17.29 (n3) |
 
 ## Tóm tắt
 
 | | Số |
 |---|---|
-| Màn sửa | **74** trên 79 màn bản đầu (S 18, M 42, L 14), thêm **170 khung mới** (14 của lần 4) |
+| Màn sửa | **74** trên 79 màn bản đầu (S 18, M 42, L 14), thêm **170 khung mới** (14 của lần 4), cộng **51 khung** đã dựng thêm ở Đợt 1 (lần 5), 1 khung mới cho Đợt 3 (6.3 M) và ba dòng việc trên khung cũ chuyển sang Đợt 3 (1.1 E, 1.4g P, 5.1 A, I) |
 | Màn mới | **6**: 1.2c, 1.4h, 5.6b, 5.8a, 5.8b, 6.17 (38 khung) |
 | Không cần sửa riêng | 3: 0.3, 2.1a, 6.15 |
 | Chỉ sửa spec | 2: 1.4e, 5.4a |
 | Đợt | **8** (Đợt 0 nền chung, rồi 1–7) |
-| Công | **khoảng 24,5 buổi** (Đợt 0: 1,5 · 1: 5,25 · 2: 2,1 · 3: 5 · 4: 4 · 5: 3,25 · 6: 2,1 · 7: 1,5), gồm khoảng 2 buổi của lần 4 |
+| Công | **khoảng 24,5 buổi** (Đợt 0: 1,5 · 1: 5,25 · 2: 2,1 · 3: 5 · 4: 4 · 5: 3,25 · 6: 2,1 · 7: 1,5), gồm khoảng 2 buổi của lần 4. Lần 5 thêm khoảng 0,25 buổi cho Đợt 3 (mục 5), chưa cộng vào các số trên; phần Đợt 1 của lần 5 đã dựng xong |
 | Render Blender mới | **0** |
 | Cần người dùng | 2 (mục 6) |
-| Lỗ hổng sổ luật | 21 đã đóng; 3 chỗ mới của lần 4 có đề xuất tạm (mục 7) |
+| Lỗ hổng sổ luật | 24 đã đóng (L22–L24 vào sổ luật ở lần 5); L-01, L-04 người dùng chốt 2026-12-08 và đã vào sổ luật; 2 chỗ hở làm thận trọng và 1 tính năng chưa quyết (mục 7) |
 
 Cả 197 luật, F1–F56 và Q1–Q25 đều có chỗ trong tài liệu này: trên một màn, trong bảng thành phần chung, hoặc trong danh sách luật chỉ chạy trong máy (mục 2). Đã kiểm bằng script.
 
@@ -84,11 +110,11 @@ Làm trước mọi màn, vì nhiều màn dùng chung. Mỗi mục là một kh
 | Mã | Thành phần | Làm gì | Màn dùng | Luật |
 |---|---|---|---|---|
 | K1 | Bộ dữ liệu mẫu chung | Gộp data4x, data5x, data6x thành một bộ cho nhánh 1–6, script dựng kiểm theo từng ngày. Sửa số theo luật mới: 1.1 F chuỗi 7 (không phải 6); mục tiêu thử thách làm tròn xuống (tổng 19 → 15, tổng 17 → 13, tổng 31 → 24); 1.6 và 4.3 cùng số set; lời khen chỉ nhắc bài có trong buổi; buổi báo đau rồi dừng (4.3 D, 1.6) **có mảnh**. Thêm người mẫu cho các ca mới: Thảo (tuần làm quen), Đức (Đang vắng), Chi (Nghỉ ốm), Bảo (vào lại hội cũ), một người ở chế độ nhẹ (chỉ chủ thấy) | Mọi màn nhánh 1–6 | F16, R16.7, R9.3, R5.1 |
-| K2 | Dòng "tính gì" | Một dòng cùng kiểu, cùng chỗ cho mọi kết quả của một buổi: "Tính 1 buổi · có 1 mảnh", "Tính 1 buổi · không có mảnh (tự dừng giữa chừng)", "Tập thêm · không tính, không có mảnh", "Nháp · chưa tính", "Đi bộ · không tính vào lời hứa". Chữ sinh từ luật, không viết tay ở từng màn. Lần 4: "có mảnh" khi buổi dừng có một trong bốn cửa của R2.6 (báo đau từ mức 3; đau nhói, buốt, tê, lan ở mọi mức; app bảo dừng bài hay dừng vùng: đau tăng dần, dấu hiệu sau sinh, "Dừng chỗ này"; kết thúc qua 6.1); báo hơi ê 1–2 không tăng rồi dừng là tự dừng. Thêm "Tập thêm · giờ máy đang lùi" (R1.5) | 1.2b, 1.4g, 1.6, 4.2, 4.3, 6.12, 1.7 | R1.5, R2.1–R2.13, R4.2 |
+| K2 | Dòng "tính gì" | Một dòng cùng kiểu, cùng chỗ cho mọi kết quả của một buổi: "Tính 1 buổi · có 1 mảnh", "Tính 1 buổi · không có mảnh (tự dừng giữa chừng)", "Tập thêm · không tính, không có mảnh", "Nháp · chưa tính", "Đi bộ · không tính vào lời hứa". Chữ sinh từ luật, không viết tay ở từng màn. Lần 4: "có mảnh" khi buổi dừng có một trong bốn cửa của R2.6 (báo đau từ mức 3; đau nhói, buốt, tê, lan ở mọi mức; app bảo dừng bài hay dừng vùng: đau tăng dần, dấu hiệu sau sinh, "Chỉ dừng chỗ đang đau"; kết thúc qua 6.1, kể cả nút của nhóm sản khoa); báo hơi ê 1–2 không tăng rồi dừng là tự dừng. Thêm "Tập thêm · giờ máy đang lùi" (R1.5). Lần 5 (phán 5c): ở 1.4b chỉ khung E (buổi kết thúc ngay) có dòng K2; ở B, C, X, D, S buổi còn chạy nên không hiện K2, và 1.4g (Đợt 3) phải nói "có mảnh" cho các cửa đó. Ở 6.1, dòng K2 nằm trong nút "Kết thúc buổi" | 1.2b, 1.4g, 1.6, 4.2, 4.3, 6.12, 1.7, 1.4b E, 6.1 | R1.5, R2.1–R2.13, R4.2 |
 | K3 | Nhãn hội | Năm nhãn, cùng kiểu viên nỉ trung tính, không màu cảnh báo: "Nghỉ có phép", "Nghỉ ốm", "Nghỉ", "Tuần làm quen", "Đang vắng". Nhãn thay chỗ số buổi khi người đó không được tính; nhãn "Nghỉ" đứng cạnh số buổi vì người đó vẫn được tính. Thêm dòng không tên "Một thành viên đã rời". Lần 4: mỗi người một nhãn; nhiều nhãn cùng lúc thì lấy nhãn nói ít nhất, theo thứ tự Tuần làm quen, Nghỉ có phép, Nghỉ ốm, Đang vắng, Nghỉ. "Nghỉ ốm" dùng cho cả tuần chỉ đi bộ | 2.1, 2.3, 2.3a, 2.5 | R8.17, R8.11, R9.1 |
 | K4 | Danh sách chỗ đau | Bốn vùng có trên hình (vai, lưng dưới, cổ tay, gối) và nút "Chỗ khác" mở danh sách chữ: cổ, khuỷu tay, hông, cổ chân, bàn chân, vết mổ (chỉ khi câu 6 của 0.8 là Có). 1.2a và 1.4b thêm "Ngực" ở cuối danh sách, chạm là sang thẳng 6.1. 0.9 không có "Ngực". Dùng chung dữ liệu giữa 0.9, 1.2a, 1.4b, 5.7 | 0.9, 1.2a, 1.4b, 5.7 | R17.15, R17.26 |
 | K5 | Dòng "Dừng ngay" | Dòng hổ phách ở đầu tấm: "Đau ngực, chóng mặt, khó thở, tim đập loạn? **Dừng ngay**" (chờ D16). Chạm là sang 6.1 | 1.2a, 1.4b | R17.26, F6 |
-| K6 | Biến thể "mở lại từ mục Tôi" | Màn onboarding mở lại từ 5.x hoặc 2.9: không có thanh tiến độ, nút lùi về màn vừa rời, nút cuối là "Xong" về màn gốc, bỏ "Để sau, sang bước tiếp", không bao giờ dẫn tới 0.15 | 0.2, 0.8, 0.8a, 0.9, 0.10–0.13, 0.14a, 0.14b | F24, R16.4 |
+| K6 | Biến thể "mở lại từ mục Tôi" | Màn onboarding mở lại từ 5.x hoặc 2.9: không có thanh tiến độ, nút lùi về màn vừa rời, nút cuối là "Xong" về màn gốc, bỏ "Để sau, sang bước tiếp", không bao giờ dẫn tới 0.15. Lần 5 (L-03): 0.8 mở lại chỉ "Xong" về màn gốc khi nhóm không đổi (hoặc ra toàn Không); nhóm đổi thì "Tiếp" sang dạng K6 của biến thể 0.8a tương ứng (RE, RV, RB, RM, RS, RT, RU, RH, RJ) | 0.2, 0.8, 0.8a, 0.9, 0.10–0.13, 0.14a, 0.14b | F24, R16.4 |
 | K7 | Luật nút lùi | Nút lùi về màn vừa rời, không viết cứng. Toast bản mẫu "Bản mẫu: về <mã>" lấy theo màn đã mở | 0.4, 0.5, 0.9, 1.3 M, 2.6, 3.2, 3.3, 4.4, 4.5, 4.7, 5.3, 5.6, 5.6a, 6.3 H và mọi màn mới | F25, R16.4 |
 | K8 | Thanh tiến độ onboarding | Chia ba chặng có tên: "Bạn đồng hành" (0.3–0.4), "Về chủ" (0.5–0.9), "Phòng tập và hội" (0.10–0.14b). Không còn báo 90% khi còn bảy màn | 0.2–0.15 | F46 |
 | K9 | Nhãn chế độ nhẹ | Viên nhỏ "Chế độ nhẹ" ở 1.1; dòng ở 1.3 "Chế độ nhẹ: tạ nhẹ hơn, nghỉ lâu hơn, dừng sớm"; câu đích ở 1.4 "dừng khi còn dư 4 lần". Chỉ chủ thấy, hội không thấy | 1.1, 1.3, 1.4, 5.1, 5.7 | R17.22 |
@@ -188,15 +214,17 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 | Y · câu 6 chọn Có | Câu 6 giờ là "mổ trong 12 tháng", chọn Có thì mở câu phụ (khung M) | 1 |
 | L · câu 7 | Câu 7 giờ là mang bầu và không còn là câu cuối; câu cuối là câu 8 | 1 |
 | mới H · câu phụ của câu 2 | "Huyết áp của chủ lúc nghỉ gần đây có từ 160/90 trở lên không?" ba nút Có / Không / Không biết, cùng hàng với Có, Không | 1 |
-| mới B · câu phụ của câu 5 | "Bệnh của chủ đang ổn chứ? (uống thuốc đều, bác sĩ không dặn kiêng vận động)" Ổn / Chưa ổn / Không chắc, kèm ô chọn nhiều "Bệnh gì: Tiểu đường · Bệnh thận · Khác" | 1 |
-| mới M · câu phụ của câu 6 | Ba ý trong một thẻ: "Mổ cách đây bao lâu?" Dưới 12 tuần / 3–12 tháng · "Mổ gì?" Tim / Thay khớp, cột sống, dây chằng / Loại khác · "Bác sĩ mổ đã cho chủ tập lại chưa?" Rồi / Chưa / Chưa hỏi | 1 |
-| mới P · câu phụ của câu 7 | "Đang mang bầu" / "Đã sinh". Đã sinh thì hỏi tiếp: "Sinh thường hay sinh mổ?", "Sinh cách đây bao lâu?" (Dưới 6 tuần / 6–12 tuần / Hơn 12 tuần), "Đã khám hậu sản chưa?", sinh mổ thì thêm "Bác sĩ đã cho chủ tập lại chưa?". Đang mang bầu: xem mục 7 L6 | 1 |
+| mới B · câu phụ của câu 5 | Tiêu đề "Bệnh của chủ đang ổn chứ?", dòng gợi ý "Ổn là uống thuốc đều, bác sĩ không dặn kiêng vận động." (lần 5) Ổn / Chưa ổn / Không chắc, kèm ô chọn nhiều "Bệnh gì: Tiểu đường · Bệnh thận · Khác" | 1 |
+| mới M · câu phụ của câu 6 | Ba ý trong một thẻ: "Mổ cách đây bao lâu?" Dưới 12 tuần / 3–12 tháng · "Mổ gì?" Tim / Khớp, cột sống, dây chằng / Loại khác · "Bác sĩ mổ đã cho chủ tập lại chưa?" Rồi / Chưa / Chưa hỏi. "Dưới 12 tuần" mở khung MW (lần 5) | 1 |
+| mới P · câu phụ của câu 7 | "Đang mang bầu" / "Đã sinh". Đã sinh thì hỏi tiếp: "Sinh thường hay sinh mổ?", "Sinh cách đây mấy tuần?" (ô số như tuần thai; app tự đếm tới mốc 6 và 12 tuần), "Đã khám hậu sản chưa?" (chỉ hỏi khi đã từ tuần 6), sinh mổ thì thêm "Bác sĩ đã cho chủ tập lại chưa?" (chỉ hỏi một lần: ở câu phụ của câu 6 nếu câu 6 là Có). Đang mang bầu: hỏi tuần thai (mục 7 L6). (lần 5, L-01, L-18; R17.14) | 1 |
+| mới MW · số tuần sau mổ | "Mổ cách đây mấy tuần?" (ô số) khi mổ dưới 12 tuần, để app đếm tới hết tuần 12. Người có câu 7 thì câu này đứng sau câu 7, và bỏ qua khi ca mổ chính là ca sinh mổ của câu 7: số tuần chỉ hỏi một lần (N-06). Người Nam: ngay sau câu 6. Đã dựng (lần 5, R17.12) | 1 |
 | mới N · giới tính Nam | 7 câu, câu 7 không hiện, thanh câu "Câu 7/7" | 1 |
-| mới E · hết câu | Toàn Không: sang 0.9. Có đỏ, vàng, mổ, bầu, sau sinh: sang 0.8a đúng biến thể (bảng nhóm ở R17.7) | 1 |
-| mới R · mở lại | Từ 5.7 "Trả lời lại", từ dải 12 tháng ở 1.1 (R17.11) hay từ 6.4 G (R17.45): biến thể K6, dòng đầu "Trả lời lại 8 câu nhé. Câu trả lời mới thay câu cũ." | 1 |
+| mới E · hết câu | Toàn Không: sang 0.9. Có đỏ, vàng, mổ, bầu, sau sinh: sang 0.8a đúng biến thể (bảng nhóm ở R17.7); vàng mà có "giữ" (bầu, sau sinh, mổ chưa tới mốc) sang VH (lần 5) | 1 |
+| mới R · mở lại | Từ 5.7 "Trả lời lại", từ dải 12 tháng ở 1.1 (R17.11) hay từ 6.4 G (R17.45): biến thể K6, dòng đầu "Trả lời lại 8 câu nhé. Câu trả lời mới thay câu cũ." Hết câu: nhóm không đổi hoặc toàn Không thì "Xong" về 5.7; nhóm đổi thì "Tiếp" (khung RX) (lần 5, L-03; ra toàn Không là chỗ hở làm thận trọng, sổ luật mục 20) | 1 |
+| mới RX · trả lời lại, nhóm đổi | Hết câu không về thẳng 5.7 mà "Tiếp" sang dạng mở lại của 0.8a: đỏ RE, vàng RV (có "giữ": RH), bầu RB, mổ RM, sau sinh RS hoặc RT, mổ đã được cho tập RU hoặc RJ. Đã dựng (lần 5, L-03, R16.4) | 1 |
 
 #### 0.8a · Khuyên hỏi bác sĩ trước · L
-**Luật:** R17.7–R17.10, R17.11–R17.14, R17.17, R17.18, R17.20, R17.23, R17.24; F47, F24; Q22, Q23. **Hình:** dùng lại "Khăn đứng yên bên cạnh, chăm chú". Chữ sức khoẻ chờ D16.
+**Luật:** R17.7–R17.10, R17.11–R17.14, R17.17, R17.18, R17.20, R17.23, R17.24, R16.4; F47, F24; Q22, Q23. **Hình:** dùng lại "Khăn đứng yên bên cạnh, chăm chú". Chữ sức khoẻ chờ D16. Lần 5: mọi màn chỉ đi bộ viết "Khăn chỉ xếp buổi đi bộ nhẹ" (E, O, W, M, RE, RM, B, RB, SC), không viết "chỉ ra" (M-07).
 
 | Khung | Thay đổi | Đợt |
 |---|---|---|
@@ -204,13 +232,27 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 | O · đã hỏi bác sĩ, được tập | Nhóm đỏ: vào chế độ nhẹ, không ra bài thường (R17.8, R17.17). Bệnh tim, câu 8: "Chủ ở chế độ nhẹ tới khi bác sĩ cho tập bình thường." Khăn ghi ngày xác nhận (R17.11) Xác nhận lúc đang chỉ đi bộ: "Tuần này Khăn vẫn giữ chuỗi cho chủ tới hết Chủ nhật. Từ giờ buổi tạ có mảnh như thường; đủ 3 buổi là tuần giữ lời." (lần 4) | 1 |
 | L · đã chọn chế độ nhẹ | "đổi lại được trong Cài đặt" thành "Xem và đổi ở Tôi › Sức khoẻ" (F47). Ba ý: "tạ nhẹ hơn, nghỉ lâu hơn, dừng sớm" | 1 |
 | mới V · **nhóm vàng** | "Chủ nên hỏi bác sĩ khi tiện. Trong lúc chờ, chủ tập được ở chế độ nhẹ." (R17.9). Nút chính "Tập ở chế độ nhẹ" (sang L), nút phụ "Tôi đã hỏi bác sĩ, được tập bình thường" (ra bài thường; tiểu đường, bệnh thận chỉ ra bằng nút này, R17.23) | 1 |
-| mới W · đỏ, chọn "Tôi sẽ hỏi" | "Trong lúc chờ, Khăn chỉ ra buổi đi bộ nhẹ và bài học động tác không tạ. Hỏi xong, chủ vào Tôi › Sức khoẻ bấm Đã hỏi bác sĩ." Dòng "Tuần chờ bác sĩ không làm mất chuỗi tuần." (R17.10). Nhãn hội: mục 6, CN1 Dòng báo trước: "Trong lúc chờ, trong hội chủ có nhãn Nghỉ ốm. Không ai thấy lý do." Vào lúc tuần không còn kịp: "Tuần này vẫn tính như thường; từ Thứ Hai Khăn giữ chuỗi cho chủ." (lần 4) | 1 |
+| mới W · đỏ, chọn "Tôi sẽ hỏi" | "Trong lúc chờ, Khăn chỉ xếp buổi đi bộ nhẹ và bài học động tác không tạ. Hỏi xong, chủ vào Tôi › Sức khoẻ bấm “Tôi đã hỏi bác sĩ, được tập”." (lần 5: đúng tên nút ở 5.7 I) Dòng "Tuần chờ bác sĩ không làm mất chuỗi tuần." (R17.10). Nhãn hội: mục 6, CN1. Dòng báo trước lúc onboarding (tuần làm quen): "Từ tuần sau, hội thấy chủ có nhãn Nghỉ ốm. Không ai thấy lý do." (lần 5, L-15, M-07; xong onboarding đúng Thứ Hai thì "Trong lúc chờ, trong hội chủ có nhãn Nghỉ ốm. Không ai thấy lý do.") Vào lúc tuần không còn kịp: "Tuần này vẫn tính như thường; từ Thứ Hai Khăn giữ chuỗi cho chủ." (lần 4) | 1 |
 | mới K · lời hứa trên 3 khi vào chế độ nhẹ | Hỏi một lần: "Chủ đang hứa 5 buổi. Ở chế độ nhẹ, Khăn gợi ý khoảng 3 buổi tạ, cách ngày; ngày còn lại đi bộ." Nút "Đổi thành 3 buổi" / "Giữ 5 buổi" (R17.18) | 1 |
-| mới G · mục tiêu bị khoá | Chủ chọn "Sức mạnh" ở 0.6 rồi vào chế độ nhẹ (R17.20), hoặc mang bầu mà chọn Giảm mỡ, Sức mạnh (R17.13): "Mục tiêu này tạm khoá lúc này. Chủ chọn mục tiêu khác nhé." Bày các thẻ mục tiêu còn lại của 0.6 (mục 7 L4) | 1 |
+| mới G · mục tiêu bị khoá | Chủ chọn "Sức mạnh" ở 0.6 rồi vào chế độ nhẹ (R17.20): "Mục tiêu này đang tạm khoá." (lần 5) Bày các thẻ mục tiêu còn lại của 0.6 (mục 7 L4). Hiện mỗi khi chế độ nhẹ bật lên (0.8a O, D, các khung chế độ nhẹ, 6.1 H, 0.15), rồi tới tấm K nếu lời hứa trên 3 (lần 5, L-16). Mang bầu: khung GB | 1 |
 | mới B · đang mang bầu | "Chủ nên hỏi bác sĩ sản trước khi tập tạ." Nút "Bác sĩ đã đồng ý cho tôi tập" (chế độ nhẹ suốt thai kỳ, không có nút ra) và "Tôi sẽ hỏi. Trong lúc chờ, cho tôi đi bộ". Dòng nói thật: "Tạ Nhỏ chưa có chương trình riêng cho bà bầu. Đây là bài nhẹ đã bỏ các động tác nên tránh." (R17.13) Chọn "Tôi sẽ hỏi": tuần chờ tính như Nghỉ ốm, cùng dòng báo nhãn như W (lần 4) | 1 |
-| mới S · sau sinh | Theo R17.14: dưới 6 tuần, chưa khám hậu sản, hoặc sinh mổ chưa được cho tập: "Giai đoạn này chủ đi bộ nhẹ thôi nhé." (thêm "và tập cơ đáy chậu" khi đã có bài, mục 7 L5) Đã qua: "Chế độ nhẹ tới ít nhất tuần 12 sau sinh; tạm bỏ gập bụng, plank và bài nhảy." Giai đoạn chỉ đi bộ: cùng dòng báo nhãn như W (lần 4) | 1 |
-| mới M · mới mổ | Theo bảng R17.12. Dưới 12 tuần chưa được cho tập: như khung E. Đã được cho tập: "Chế độ nhẹ tới hết tuần 12 sau mổ. Chủ chỉ chỗ mổ ở bước sau để Khăn tránh." Mổ tim, thay khớp, cột sống, dây chằng trong 3–12 tháng: thêm "Loại mổ này có lịch tập lại riêng. Chủ theo lịch của bác sĩ hoặc kỹ thuật viên phục hồi chức năng nhé." Chưa được cho tập: cùng dòng báo nhãn như W (lần 4) | 1 |
-| mới C · mở lại từ 5.7 để xác nhận | K6. Tiêu đề "Xác nhận đã hỏi bác sĩ". Một nút "Tôi đã hỏi bác sĩ, được tập bình thường" (sang 6.17 B, hai tuần chuyển tiếp). Dòng nhỏ "Đây là lời chủ tự khai. Khăn ghi lại ngày hôm nay." (R17.11, R17.24) Cùng dòng tuần ra như O (lần 4) | 1 |
+| mới S · sau sinh | Theo R17.14 (lần 5): sinh thường dưới 6 tuần: "Giai đoạn này chủ đi bộ nhẹ thôi nhé." kèm "Còn {n} tuần nữa tới mốc khám hậu sản." (thêm "và tập cơ đáy chậu" khi đã có bài, mục 7 L5); không có học động tác. Từ tuần 6 chưa khám: khung SW. Sinh mổ chưa được cho tập: khung SC. Đã qua: khung T. Giai đoạn chỉ đi bộ: cùng dòng báo nhãn như W (lần 4) | 1 |
+| mới M · mới mổ | Theo bảng R17.12. Dưới 12 tuần chưa được cho tập: như khung E. Đã được cho tập: khung U. Mổ tim, khớp, cột sống, dây chằng trong 3–12 tháng: thêm "Loại mổ này có lịch tập lại riêng. Chủ theo lịch của bác sĩ hoặc kỹ thuật viên vật lý trị liệu nhé." (lần 5); đã được cho tập: khung UJ. Chưa được cho tập: cùng dòng báo nhãn như W (lần 4) | 1 |
+| mới C · mở lại từ 5.7 để xác nhận | K6. Tiêu đề "Xác nhận đã hỏi bác sĩ". Một nút "Tôi đã hỏi bác sĩ, được tập bình thường" (sang 6.17 B, hai tuần chuyển tiếp). Dòng nhỏ "Đây là lời chủ tự khai. Khăn ghi lại ngày hôm nay." (R17.11, R17.24) Cùng dòng tuần ra như O (lần 4). Đây là lối ra bài thường, không phải chỗ xác nhận của người đang chỉ đi bộ (lần 5, L-13) | 1 |
+| mới T · sau sinh, chế độ nhẹ | Đã qua giai đoạn chỉ đi bộ (sinh thường đã qua tuần 6 và đã khám, hoặc sinh mổ đã được cho tập): "Chế độ nhẹ tới ít nhất tuần 12 sau sinh; tạm bỏ gập bụng, plank và bài nhảy." Đã dựng (lần 5, R17.14, R17.17) | 1 |
+| mới U · mổ dưới 12 tuần, đã được cho tập | "Chế độ nhẹ tới hết tuần 12 sau mổ. Chủ chỉ chỗ mổ ở bước sau để Khăn tránh." Đã dựng (lần 5, R17.12) | 1 |
+| mới UJ · mổ đặc biệt 3–12 tháng, đã được cho tập | Chế độ nhẹ không có mốc tuần: tới khi chủ xác nhận "được tập bình thường" ở 5.7 (0.8a C); kèm dòng lịch tập lại riêng. Đã dựng (lần 5, R17.12) | 1 |
+| mới VH · vàng có "giữ" | Vàng kèm mang bầu, sau sinh hay mổ chưa tới mốc: không có nút "Tôi đã hỏi bác sĩ, được tập bình thường"; chế độ nhẹ tới mốc, các bài bị bỏ vẫn bỏ. Đã dựng (lần 5, L-09, R17.9) | 1 |
+| mới D · xác nhận lúc đang chỉ đi bộ (đỏ) | K6, mở từ 5.7 I hoặc nút viền "Đã hỏi bác sĩ rồi?" và câu hỏi tuần ở 1.1: vào chế độ nhẹ, tuần đang chỉ đi bộ vẫn giữ tới Chủ nhật; xong về màn vừa rời (K7). Tấm G, K nếu cần. Đã dựng (lần 5, L-13, R17.8, R17.10) | 1 |
+| mới DB · mang bầu, xác nhận bác sĩ sản | K6, nút "Bác sĩ đã đồng ý cho tôi tập": chế độ nhẹ suốt thai kỳ, rồi tấm GB. Đã dựng (lần 5, L-02, R17.13) | 1 |
+| mới GB · mục tiêu bị khoá khi mang bầu | "Hai mục tiêu này đang tạm khoá." Giảm mỡ và Sức mạnh cùng khoá; chọn Tăng cơ hoặc Khoẻ tổng quát. Đã dựng (lần 5, R17.13, R17.20) | 1 |
+| mới DS · sau sinh thường, xác nhận khám hậu sản | K6, nút "Tôi đã khám hậu sản, được tập": chế độ nhẹ tới ít nhất tuần 12. Mở từ câu hỏi tuần 1.1 HP hoặc 5.7 IP. Đã dựng (lần 5, L-01, R17.14) | 1 |
+| mới DC · sinh mổ, xác nhận bác sĩ cho tập | K6, nút "Bác sĩ đã cho tập": chế độ nhẹ tới ít nhất tuần 12, kể cả dưới 6 tuần (lời bác sĩ mổ thắng). Mở từ 1.1 YC, 5.7 IC, 0.8a SC. Đã dựng (lần 5, L-01, L-18, R17.12, R17.14) | 1 |
+| mới EP · đỏ kèm lý do chỉ đi bộ khác | Ví dụ đau, tức ngực và sinh thường dưới 6 tuần. Nút "Tôi đã hỏi bác sĩ rồi" (kết quả vẫn là đi bộ, M-04) và lối chỉ đi bộ nhẹ, không có học động tác (M-03). Thẻ nói lý do còn lại (M-01): "Chủ vẫn chỉ đi bộ nhẹ. Còn 2 tuần nữa tới mốc khám hậu sản."; từ tuần 6 chưa khám, sinh mổ hay mổ chưa được cho tập thì dùng chữ chờ của lý do đó. Đã dựng (lần 5, N-01, R17.8, R17.10, R17.14) | 1 |
+| mới DP · xác nhận, cùng người mẫu EP | K6 từ 5.7 hoặc 1.1: Khăn ghi lại, chủ vẫn chỉ đi bộ, thẻ nói lý do còn lại; chế độ nhẹ khi hết mọi lý do (ví dụ qua 0.8a DS). Nút "Tôi đã hỏi bác sĩ rồi". Đã dựng (lần 5, N-01, M-01, M-04) | 1 |
+| mới SW · sau sinh thường từ tuần 6, chưa khám | Vẫn chỉ đi bộ; thẻ không đếm tuần: "Chủ khám hậu sản xong thì báo Khăn ở Hôm nay hoặc Tôi › Sức khoẻ." Đã dựng (lần 5, N-07, R17.14) | 1 |
+| mới SC · sinh mổ, bác sĩ chưa cho tập | Chỉ đi bộ nhẹ, không đếm tuần (không có mốc 6 tuần); chữ chờ "chờ bác sĩ cho tập"; nút "Bác sĩ đã cho tập" sang DC; "Khăn chỉ xếp buổi đi bộ nhẹ". Đã dựng (lần 5, L-01, R17.14) | 1 |
+| mới RE, RV, RB, RM, RS, RT, RU, RH, RJ · dạng mở lại | Dạng K6 của E, V, B, M, S (gồm SW, SC), T, U, VH, UJ, mở từ 0.8 RX khi trả lời lại mà nhóm đổi: không thanh tiến độ, nút lùi về màn vừa rời, nút cuối "Xong" về 5.7. Nhãn Nghỉ ốm có ngay tuần này: "Trong lúc chờ, trong hội chủ có nhãn Nghỉ ốm. Không ai thấy lý do." Đã dựng (lần 5, L-03, R16.4, R17.8) | 1 |
 
 #### 0.9 · Vùng hay đau hoặc chấn thương cũ · M
 **Luật:** R17.15, R17.12; F24, F25; Q23, Q24. **Hình:** dùng lại hình trong gương mặt trước và sau. "Chỗ khác" là danh sách chữ như 1.2a O, không thêm lớp hình.
@@ -298,14 +340,14 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 | H, S | Cuối thẻ có liên kết nhỏ "Tập ở chế độ nhẹ" cho mọi người (R17.17) | 1 |
 | H, S | Lùi về thì 0.14 hiện hội đang có (0.14 H) | 4 |
 | L · chế độ nhẹ | Dòng K9; lời hứa là số chủ đã chọn ở 0.8a K | 1 |
-| mới W · chờ bác sĩ | "Trong lúc chờ hỏi bác sĩ: đi bộ nhẹ và học động tác không tạ." Thanh mảnh 0/N ghi "Mảnh bắt đầu khi chủ tập tạ." | 1 |
-| mới O · từ 65 tuổi | Dòng không chặn: "Chủ từ 65 tuổi, Khăn cho bắt đầu chậm hơn một chút. Lâu rồi chủ chưa khám sức khoẻ thì nên khám một lần." kèm nút nhỏ "Tập ở chế độ nhẹ" | 1 |
+| mới W · chờ bác sĩ | Dòng chờ theo trạng thái, dùng chữ chờ của R17.8 (lần 5, L-17): nhóm đỏ "Trong lúc chờ hỏi bác sĩ: đi bộ nhẹ và học động tác không tạ."; mang bầu "Trong lúc chờ bác sĩ sản cho tập: đi bộ nhẹ."; sau sinh "chờ mốc khám hậu sản" hay "chờ khám hậu sản": đi bộ nhẹ, không có học động tác. Thanh mảnh 0/N ghi "Chủ tập tạ thì mới bắt đầu có mảnh." (lần 5) | 1 |
+| mới O · từ 65 tuổi | Dòng không chặn: "Chủ ngoài 65 rồi, Khăn cho mình bắt đầu chậm hơn một chút. Lâu rồi chủ chưa khám sức khoẻ thì nên khám một lần." kèm nút nhỏ "Tập ở chế độ nhẹ" (lần 5, R17.16). Riêng khung này, dòng mảnh rút ngắn: "Mỗi buổi xong: 1 mảnh. Đủ 3 mảnh là của Khăn." | 1 |
 | mới R · lời hứa 1 | Thanh "0/1", "Mỗi buổi là một món." | 3 |
 
 ### Nhánh 1: Vòng lặp hằng ngày
 
 #### 1.1 · Hôm nay · L
-**Luật:** R2.2, R2.8, R2.10, R2.12, R3.1, R3.2, R5.1, R6.4, R6.8, R7.1, R7.2, R8.14, R6.9, R17.8, R17.10, R17.11, R17.22, R4.10; F4, F5, F17; Q6, Q7, Q8, Q10. **Hình:** dùng lại kh_sleepy (C), ảnh Khăn đi bộ của 1.7 (Y), các dáng đã có.
+**Luật:** R2.2, R2.8, R2.10, R2.12, R3.1, R3.2, R5.1, R6.4, R6.8, R7.1, R7.2, R8.14, R6.9, R17.8, R17.10, R17.11, R17.13, R17.14, R17.22, R17.35, R4.10; F4, F5, F17; Q6, Q7, Q8, Q10. **Hình:** dùng lại kh_sleepy (C), ảnh Khăn đi bộ của 1.7 (Y), các dáng đã có.
 
 | Khung | Thay đổi | Đợt |
 |---|---|---|
@@ -318,12 +360,20 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 | W · tuần đầu | "Tuần làm quen · tập được buổi nào hay buổi đó", "Chuỗi tuần bắt đầu từ Thứ Hai." Xong onboarding đúng Thứ Hai thì là tuần thường, không có dòng này | 3 |
 | mới C · hôm nay nghỉ theo ý chủ | Sau "Nghỉ hôm nay" ở 1.2 hoặc 1.2b: Khăn ngủ trong hộp, "Hôm nay nghỉ. Mai gặp lại chủ." Không tốn phép. Nút nhỏ "Đổi ý, vào tập" | 3 |
 | mới E · đã đi bộ hôm nay | "Đi bộ 25 phút xong rồi. Đi bộ không tính vào lời hứa." Tuần chưa đủ thì nút chính vẫn "Vào tập" (đi bộ không chiếm suất trong ngày) | 3 |
+| E · người đang chỉ đi bộ (khung Y) | Chuyển từ Đợt 1 (phán 6): người ở trạng thái Y đã đi bộ hôm nay thì không có "Vào tập"; thẻ giữ lời chờ của Y và nút viền xác nhận (R17.10) (lần 5) | 3 |
 | mới S · tuần Nghỉ ốm | Thẻ tuần "Nghỉ ốm · chuỗi tuần đứng yên · từ lúc khai không có mảnh"; mảnh trước lúc khai vẫn giữ (chờ D16; lần 4). Nút "Vào tập" vẫn có | 3 |
 | mới N · lời hứa 1 | Chip "1 buổi mỗi tuần · toàn thân 3 bài" | 3 |
 | mới L · chế độ nhẹ | Viên "Chế độ nhẹ" cạnh tên buổi (K9) | 2 |
-| mới Y · chờ bác sĩ | Khăn đi bộ. "Trong lúc chờ hỏi bác sĩ, hôm nay mình đi bộ nhẹ nhé." Nút chính "Đi bộ" (1.7 W), nút phụ "Học trước động tác, không tạ" (1.3 H), dòng chữ "Đã hỏi bác sĩ rồi?" (0.8a C; vào trạng thái này sau 6.1 nhóm gọi 115 hoặc nhóm hai thì là "Đã đi khám rồi?", sang 6.1 H). Chip tuần "Tuần chờ bác sĩ · chuỗi tuần đứng yên"; vào trạng thái này khi tuần không còn kịp: "Tuần này vẫn tính như thường. Từ Thứ Hai, chuỗi tuần đứng yên trong lúc chờ." Mọi trạng thái chỉ đi bộ do app đặt dùng khung này: nhóm đỏ chưa xác nhận, mang bầu chưa được cho tập, sau sinh còn chỉ đi bộ, sau 6.1 (lần 4) | 1 |
-| mới H · thẻ "Chủ đã đi khám chưa?" | Từ tuần chỉ đi bộ liền thứ ba, mỗi tuần một thẻ trong khung Y: "Chủ đã đi khám chưa?" (sau sinh: "Chủ đã khám hậu sản chưa?"). "Rồi" mở đúng chỗ xác nhận (6.1 H, 0.8a C, 0.8a B hoặc S). "Chưa" thì "Được, tuần này Khăn vẫn giữ chuỗi cho chủ." Chưa trả lời thì thẻ nằm đó tới Chủ nhật, kèm "Trả lời trong tuần thì tuần này mới được giữ chuỗi." Không phải màn tự hiện (mục 7, L22) (lần 4) | 1 |
+| mới Y · chờ bác sĩ | Khăn đi bộ. "Trong lúc chờ hỏi bác sĩ, hôm nay mình đi bộ nhẹ nhé." Nút chính "Đi bộ" (1.7 W), liên kết "Học trước động tác, không tạ" (1.3 H) chỉ cho nhóm đỏ (lần 5, L-17). Lối ra là nút viền trong thẻ (lần 5): "Đã hỏi bác sĩ rồi?" sang 0.8a D (không phải 0.8a C, L-13; đỏ kèm sau sinh dưới 6 tuần: 0.8a DP), mang bầu sang 0.8a DB; vào trạng thái này sau 6.1 nhóm gọi 115 hoặc nhóm hai thì là "Đã đi khám rồi?", sang 6.1 H. Chip tuần theo chữ chờ của R17.8, ví dụ "Tuần chờ hỏi bác sĩ · chuỗi tuần tạm dừng, không mất" (lần 5); vào trạng thái này khi tuần không còn kịp: khung YL. Tuần đầu (tuần làm quen): nhãn hội là "Tuần làm quen", dòng nhắc "Từ tuần sau, hội thấy chủ có nhãn Nghỉ ốm. Không ai thấy lý do." (lần 5, L-15). Mọi trạng thái chỉ đi bộ do app đặt dùng khung này: nhóm đỏ chưa xác nhận, mang bầu chưa được cho tập, sau sinh còn chỉ đi bộ (khung YP, YC), sau 6.1 (lần 4), mang bầu sau nhóm sản khoa (khung HB) | 1 |
+| mới H · thẻ "Chủ đã đi khám chưa?" | Từ tuần chỉ đi bộ liền thứ ba, mỗi tuần một thẻ trong khung Y. Câu theo trạng thái (R17.10, lần 5): "Chủ đã đi khám chưa?" (đỏ, mang bầu chờ bác sĩ sản, sau 6.1), "Chủ đã khám hậu sản chưa?" (khung HP), "Bác sĩ cho tập lại chưa?" (sinh mổ chưa được cho tập; sau "Dặn nghỉ thêm": khung HS), "Bác sĩ sản cho tập lại chưa?" (khung HB). "Rồi" mở đúng màn xác nhận, đã chọn sẵn, có nút lùi: 0.8a D (DP), DB, DS, DC; 6.1 H (HH), PR (lần 5; L22 và lần 4 ghi "0.8a C, B hoặc S", sai lối). "Chưa" thì "Được, tuần này Khăn vẫn giữ chuỗi cho chủ.", thẻ nhường chỗ cho thẻ đi bộ có nút viền. Lúc chưa trả lời, chip nói "chờ chủ trả lời" (L-20); thẻ nằm đó tới Chủ nhật, kèm "Chủ trả lời trong tuần này để Khăn giữ chuỗi nhé." (lần 5, WAIT_ASK_LATE). Không phải màn tự hiện (mục 7, L22) (lần 4) | 1 |
 | mới I · tuần vừa được cho tập lại | Ra khỏi chỉ đi bộ giữa tuần: chip tuần "Tuần này vẫn giữ chuỗi tới Chủ nhật · buổi tạ có mảnh như thường", nút chính "Vào tập" (lần 4) | 1 |
+| mới YL · vào chỉ đi bộ khi tuần không còn kịp | Chip "Tuần này vẫn tính như thường; từ Thứ Hai Khăn giữ chuỗi cho chủ.", không có nhãn Nghỉ ốm tuần này; còn lại như Y. Đã dựng (lần 5, L-05, R17.10) | 1 |
+| mới HS · câu hỏi tuần sau "Dặn nghỉ thêm" | "Bác sĩ cho tập lại chưa?" thay cho "Chủ đã đi khám chưa?". "Rồi" sang 6.1 H; "Chưa" thì thẻ đi bộ có nút viền "Bác sĩ cho tập rồi?". Đã dựng (lần 5, L-20, R17.35) | 1 |
+| mới YP · sau sinh thường, trước tuần 6 | Chỉ đi bộ; thẻ "Còn 2 tuần nữa tới mốc khám hậu sản."; chữ chờ "chờ mốc khám hậu sản"; chưa có câu hỏi tuần và nút xác nhận; không có học động tác. Đã dựng (lần 5, L-01, R17.14) | 1 |
+| mới HP · sau sinh thường, từ tuần 6 | Thẻ "Chủ đã khám hậu sản chưa?" theo mẫu H; "Rồi" sang 0.8a DS. Ngày mẫu Thứ Hai 14/12 (sinh 28/10, mốc 9/12; N-04). Đã dựng (lần 5, L-01, R17.14) | 1 |
+| mới HB · mang bầu, sau nhóm sản khoa | Chỉ đi bộ, giữ chuỗi, không tốn phép, nhãn Nghỉ ốm; dòng dấu hiệu sản khoa; nút viền "Bác sĩ sản cho tập lại rồi?" sang 6.1 PR; từ tuần chờ thứ ba câu "Bác sĩ sản cho tập lại chưa?"; không có học động tác, không có "Cho tập bình thường". Đã dựng (lần 5, L-04, R17.13) | 1 |
+| mới PD · mang bầu, chính ngày dừng ở nhóm sản khoa | Không mời đi bộ hay tập. Nút chính "Mở điện thoại để gọi", dòng nhỏ "Tạ Nhỏ không lưu số bác sĩ, chủ chọn số trong máy."; liên kết "Tôi gọi rồi" trả lời bong bóng ("Tốt rồi. Giờ chủ nghỉ ngơi nhé."), nút chính lặng xuống. Thẻ có dòng K2 của buổi đã dừng, dòng dấu hiệu sản khoa, và lời "từ mai chỉ đi bộ nhẹ". Không có nút xác nhận trong thẻ hôm đó (vòng sửa 3 bỏ nút "Bác sĩ sản cho tập lại rồi?"); từ hôm sau là khung HB. Đã dựng (lần 5, N-02, R17.13) | 1 |
+| mới YC · sinh mổ, bác sĩ chưa cho tập | Chỉ đi bộ ở mọi tuần, không đếm "còn mấy tuần"; chip "Tuần 3 sau sinh"; chữ chờ "chờ bác sĩ cho tập"; nút viền "Bác sĩ đã cho tập" bấm được lúc nào cũng được, sang 0.8a DC; từ tuần chờ thứ ba câu "Bác sĩ cho tập lại chưa?". Đã dựng (lần 5, L-01, R17.14) | 1 |
 | mới Z · dải hỏi lại sức khoẻ | Dải K13: "Đã một năm từ lần Khăn hỏi sức khoẻ. Trả lời lại 8 câu nhé?" sang 0.8 R; x là Để sau | 1 |
 | mới K · thẻ Chọn món kế tiếp | K11: "Chọn món kế tiếp · đang giữ 2 mảnh", chạm mở 1.6b K | 6 |
 | mới V · dải bị gỡ khỏi hội | Dải K13: "Chủ không còn ở Hội Tạ Nhỏ Cầu Giấy. Nhật ký và tủ đồ vẫn nguyên." Chạm sang 2.9 F | 4 |
@@ -337,8 +387,8 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 | G, Y · kết quả | Thẻ kết quả thêm dòng chỗ đau. Chữ vùng vàng thống nhất với 1.3 Y: "Hơi mệt: mỗi bài bớt 1 lượt, tạ giữ nguyên." | 3 |
 | G · ở chế độ nhẹ, chọn Sung | Biến thể chữ: "Sung thì tốt. Ở chế độ nhẹ, Khăn vẫn giữ tạ như kế hoạch." | 2 |
 | V · ốm có sốt | Hai nút: "Nghỉ hôm nay" (sang 1.1 C, không tốn gì) và "Xin nghỉ cả tuần" (sang 6.3 F). Bỏ câu "Xin nghỉ có phép thì chuỗi tuần vẫn giữ". Còn phép: "Xin nghỉ cả tuần thì dùng 1 phép, chuỗi tuần đứng yên." Hết phép: "Hết phép thì tuần này là Nghỉ ốm: chuỗi tuần đứng yên, không tốn gì. Từ giờ tới hết tuần, buổi tập không có mảnh; mảnh đã có vẫn giữ." (chờ D16; lần 4). Tuần không còn kịp: còn phép thì nút thành "Xin nghỉ tuần sau" (dùng phép); hết phép thì không đặt trước được: "Tuần sau còn ốm thì chủ khai lại vào tuần sau nhé." (lần 4). Dòng "Tuần này chỉ còn 1 ngày mà thiếu 3 buổi, nên tuần này tính như thường." Sau 21:00 hôm nay không còn đếm là một ngày: "Đã quá 21:00 nên hôm nay không tính vào hạn." (lần 4) | 3 |
-| P · hôm qua có báo đau | Thay bằng câu của 1.2c khi chủ chưa trả lời lúc mở app: "Chỗ gối trái hôm qua giờ sao rồi?" Hết / Như cũ / Đau hơn | 1 |
-| mới D · đau 9–10 (từ 1.2a) | "Đau mức này thì hôm nay nghỉ tạ, và chủ nên đi khám. Không tốn phép." Nút chính "Nghỉ hôm nay" (1.1 C), nút phụ "Đi bộ nhẹ, nếu chỗ đau không cản", dòng chữ "Khi nào nên đi khám?" (6.2) (chờ D16) | 1 |
+| P · hôm qua có báo đau | Thay bằng câu của 1.2c khi chủ chưa trả lời lúc mở app: "Gối trái hôm qua giờ sao rồi?" Hết đau / Như cũ / Đau hơn; dòng nhỏ nói buổi tới làm gì theo hàng luật đã áp hôm qua (lần 5, L-07, R17.29) | 1 |
+| mới D · đau 9–10 (từ 1.2a) | "Đau mức này thì hôm nay nghỉ tạ, và chủ nên đi khám. Không tốn phép." Nút chính "Nghỉ hôm nay" (1.1 C), nút phụ "Đi bộ nhẹ, nếu đi không đau" (lần 5), dòng chữ "Khi nào nên đi khám?" (6.2) (chờ D16) | 1 |
 | mới B · đang mang bầu | Thẻ nhắc mỗi buổi: "Uống đủ nước, tránh chỗ nóng, thấy không khoẻ thì dừng." Dòng dấu hiệu: "Ra máu, rỉ nước ối, cơn gò đau đều: dừng tập và gọi bác sĩ sản." (chờ D16) | 1 |
 | (vùng đã khai ở 0.9) | Không hỏi lại mỗi ngày; chỉ hỏi khi vùng đó có báo đau trong 14 ngày gần nhất (R17.15) | 1 |
 
@@ -350,10 +400,10 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 | P · vừa mở | Dòng K5 ở đầu tấm | 1 |
 | O · Chỗ khác | Danh sách K4, cuối là "Ngực". Chạm "Ngực" sang thẳng 6.1 C, không qua mức và kiểu đau Vào từ "Ngực" thì 6.1 có "Tôi bấm nhầm" (6.1 Q) (lần 4) | 1 |
 | R · gối đau nhẹ 3–4 | "Hôm nay bài dùng gối hạ một nấc, biên độ ngắn hơn, không tăng tạ." | 1 |
-| H · lưng dưới đau vừa 5–6 | "Khăn đổi sang bài cùng kiểu mà chủ làm thử chỉ đau 0–2. Không có bài như vậy thì hôm nay bỏ nhóm bài đó." | 1 |
-| X · cổ tay nhói | "Đau nhói thì hôm nay không tập cổ tay. Các chỗ khác vẫn tập được." Nút chính "Xem khi nào nên đi khám" (6.2), nút phụ "Về check-in" | 1 |
+| H · lưng dưới đau vừa 5–6 | "Khăn đổi sang bài tương tự. Chủ làm thử, chỉ hơi ê (0–2) thì tập. Không có bài như vậy thì hôm nay bỏ nhóm bài đó." (lần 5, R17.27) | 1 |
+| X · cổ tay nhói | "Đau nhói thì hôm nay không tập cổ tay. Các chỗ khác vẫn tập được." Nút chính "Xem khi nào nên đi khám" (6.2), nút phụ "Về câu hỏi đầu buổi" (lần 5) | 1 |
 | mới A · hơi ê 1–2 | "Hơi ê thôi. Khăn ghi lại, hôm nay tập bình thường." | 1 |
-| mới S · đau nhiều 7–8 | "Đau nhiều thì hôm nay không tập gối. Các chỗ khác vẫn tập được." Nút như khung X | 1 |
+| mới S · đau nhiều 7–8 | "Đau nhiều thì hôm nay không tập gối. Các chỗ khác vẫn tập được." Nút như khung X ("Về câu hỏi đầu buổi", lần 5) | 1 |
 | mới Z · rất đau 9–10 | Sang 1.2 D | 1 |
 | mới M · thêm chỗ đau | Nút nhỏ "Thêm chỗ đau khác" ở kết quả, quay lại bước chọn chỗ; kết quả gộp hai chỗ, mỗi chỗ một dòng | 1 |
 
@@ -409,11 +459,11 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 
 | Khung | Thay đổi | Đợt |
 |---|---|---|
-| P · vừa mở | Dòng K5. "Chỗ khác" dùng K4, có "Ngực" (sang 6.1 A). Sửa lỗi JS khi chọn Chỗ khác rồi "Nhói, buốt" "Ngực" vào 6.1 Q (có "Tôi bấm nhầm") (lần 4) | 1 |
-| T · kiểu đau | Thêm lựa chọn "Nghe rắc, sưng nhanh, khớp lệch" (sang 6.1 N: dừng chỗ đó, chỗ khác tập tiếp) | 1 |
+| P · vừa mở | Dòng K5. "Chỗ khác" dùng K4, có "Ngực" (sang 6.1 A). Sửa lỗi JS khi chọn Chỗ khác rồi "Nhói, buốt" "Ngực" vào 6.1 Q (có "Tôi bấm nhầm") (lần 4). Dưới K5 có ghi chú mỏi cơ như 1.2a P, nói cả mỏi cơ ngực, để chủ biết trước khi chạm Ngực (lần 5, L-10) | 1 |
+| T · kiểu đau | Thêm lựa chọn "Nghe rắc, sưng nhanh, khớp lệch" (sang 6.1 N: dừng chỗ đó, chỗ khác tập tiếp); đã chọn mức 9–10 thì sang 6.1 NX, nút chính "Kết thúc buổi" (lần 5, L-11, R17.28) | 1 |
 | A · hơi ê 1–2 | Thêm "Lần sau vẫn theo kế hoạch." Dừng buổi khi chỉ báo 1–2 không tăng là tự dừng, không có mảnh (R2.5); tấm không nói thêm, 1.4g Y nói lúc chủ dừng (lần 4) | 1 |
-| B · đau nhẹ 3–4 | Câu mới: "Giảm tạ còn 10 kg và xuống chậm 3 giây. Lần sau Khăn bắt đầu thấp hơn một nấc; hai buổi không đau thì thử lại mức cũ." Bỏ "lần sau Khăn vẫn tăng tạ như bình thường" Dừng buổi sau đó có mảnh (lần 4) | 1 |
-| C · từ 5 hoặc tăng dần | Thêm "Các bài sau dùng gối hôm nay hạ một nấc." Kiểu "tăng dần" ở mọi mức về khung này Đau tăng dần là app bảo dừng bài: dừng buổi sau đó có mảnh (lần 4) | 1 |
+| B · đau nhẹ 3–4 | Câu mới: "Giảm tạ còn 10 kg và xuống chậm 3 giây. Lần sau Khăn bắt đầu thấp hơn một nấc; hai buổi không đau thì thử lại mức cũ." Bỏ "lần sau Khăn vẫn tăng tạ như bình thường" Dừng buổi sau đó có mảnh (lần 4). Số kg tính theo bài đang tập. Không có nút "Giữ nguyên, tập tiếp": không có lối từ chối giảm tạ (lần 5, L-21, R17.28) | 1 |
+| C · từ 5 hoặc tăng dần | Thêm "Các bài sau dùng gối hôm nay hạ một nấc." Kiểu "tăng dần" ở mức 1–6 về khung này; tăng dần ở 7–8, 9–10 về D, E vì hàng nghiêm hơn thắng: tăng dần xử lý "ít nhất như mức 5–6" (lần 5, phán 5a, R17.26) Đau tăng dần là app bảo dừng bài: dừng buổi sau đó có mảnh (lần 4) | 1 |
 | X · nhói, buốt | "Dừng bài này, hôm nay không tập gối nữa. Các chỗ khác vẫn tập được." Nút chính "Xem khi nào nên đi khám" (6.2 B), nút phụ "Sang bài sau" Dừng buổi sau đó có mảnh (lần 4) | 1 |
 | mới D · đau nhiều 7–8 | "Đau nhiều thì dừng bài này và không tập gối nữa hôm nay." Nút như X Dừng buổi sau đó có mảnh (lần 4) | 1 |
 | mới E · rất đau 9–10 | "Hôm nay mình dừng buổi ở đây, và chủ nên đi khám." Nút chính "Kết thúc buổi" (sang 1.5, rồi 1.6 S). Đã xong ít nhất 1 bài: K2 "Tính 1 buổi · có 1 mảnh"; chưa xong bài nào: "Buổi này chưa tính, không sao cả." | 1 |
@@ -453,6 +503,7 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 | Y · đã xong ít nhất 1 bài | "Kết thúc buổi tại đây" kèm K2 "Tính 1 buổi · không có mảnh (tự dừng giữa chừng)". "Để đó, lát quay lại tập nốt" thành "Để đó, tập tiếp trong hôm nay", dòng "Quá 3 tiếng không ghi set thì buổi tự kết thúc ở đây." Buổi chỉ báo hơi ê 1–2 (không tăng dần) cũng vào khung này (lần 4) | 3 |
 | N · chưa xong bài nào | "Lưu nháp · chưa tính. Tập tiếp được trong 3 tiếng." | 3 |
 | mới P · đã báo đau trong buổi | "Kết thúc buổi tại đây" kèm "Tính 1 buổi · có 1 mảnh. Dừng vì đau là đúng." Chỉ khi buổi có một trong bốn cửa của R2.6: báo đau từ mức 3; nhói, buốt, tê, lan; app đã bảo dừng bài hay dừng vùng; qua 6.1 (lần 4) | 3 |
+| P · dòng K2 cho các cửa của 1.4b | Chuyển từ Đợt 1 (phán 5c, phán 6): 1.4b chỉ có dòng K2 ở khung E, nên dừng buổi sau khi qua 1.4b B, C, X, D hay S thì chính 1.4g phải nói "có mảnh" (khung P), không rơi vào khung Y (lần 5) | 3 |
 
 #### 1.5 · Buổi này thế nào? · S
 **Luật:** R16.3, R17.19, R17.37. **Hình:** không cần.
@@ -526,7 +577,9 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 | Khung | Thay đổi | Đợt |
 |---|---|---|
 | B · mở từ 1.1 | Mở từ nút phụ "Đi bộ" của 1.1 A, R, E; lùi về 1.1 | 3 |
-| mới W · chờ bác sĩ hoặc đau 9–10 | Lời mở "Đi nhẹ thôi, vẫn nói được cả câu là vừa." Mang bầu thêm "Uống nước, tránh chỗ nóng." | 1 |
+| mới W · chờ bác sĩ hoặc đau 9–10 | Lời mở "Đi nhẹ thôi, vẫn nói được cả câu là vừa." Mang bầu thêm "Uống nước, tránh chỗ nóng." Dòng lý do theo chữ chờ của R17.8 (ví dụ sau 6.1 "Trong lúc chờ đi khám"; đau 9–10 "Vì hôm nay chủ đau nhiều", mở từ nút "Đi bộ nhẹ, nếu đi không đau" của 1.2 D) (lần 5) | 1 |
+| mới V · mang bầu, chờ bác sĩ sản | Như W, thẻ mở đầu thêm "Uống đủ nước, tránh chỗ nóng, thấy không khoẻ thì dừng." và dòng dấu hiệu "Ra máu, rỉ nước ối, cơn gò đau đều: dừng tập và gọi bác sĩ sản.", vì người chỉ đi bộ không qua 1.2. Đã dựng (lần 5, L-12, R17.13) | 1 |
+| mới WP · sau sinh thường, trước tuần 6 | Như W, dòng lý do "Trong lúc chờ mốc khám hậu sản", thẻ thêm "Còn 2 tuần nữa tới mốc khám hậu sản." Không đặt dòng dấu hiệu sau sinh ở đây (dòng đó thuộc màn tập). Đã dựng (lần 5, L-01, R17.14) | 1 |
 
 ### Nhánh 2: Hội
 
@@ -730,9 +783,11 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 | Khung | Thay đổi | Đợt |
 |---|---|---|
 | A · vừa mở | Dòng Lịch tập khi đang chờ áp dụng: "3 buổi · từ 30/11: 4 buổi". Dòng phép: "Phép nghỉ: 1"; đang nghỉ: "Đang nghỉ · xem" (sang 6.3 H, không có huỷ) | 3 |
+| A, I · phép lúc chỉ đi bộ | Chuyển từ Đợt 1 (phán 6): 5.1 I còn mời "Xin nghỉ có phép · còn 1 phép" trong lúc chỉ đi bộ. Tuần chỉ đi bộ đã được giữ không tốn phép (R17.10), nên 6.3 mở từ đây phải nói tuần này đã được giữ, không cần phép (xem thêm 6.3). Vẽ thêm lời dòng Sức khoẻ của các trạng thái ngoài nhóm đỏ (hiện chỉ có trong chú thích, sổ luật mục 20) (lần 5) | 3 |
 | B · cuộn xuống | Dòng "Nối Google" sang 5.6b, ghi trạng thái ("Đã nối" / "Chưa nối, không bắt buộc") | 5 |
 | D · chưa cài app | Thẻ dẫn qua ba bước Sao lưu, Cài, Khôi phục (0.2 H) | 5 |
 | E · chế độ nhẹ | Giữ. Thêm biến thể chờ bác sĩ: "Đang chờ hỏi bác sĩ · đi bộ nhẹ" ở dòng Sức khoẻ | 1 |
+| mới I · chờ hỏi bác sĩ | Khung riêng cho biến thể chờ bác sĩ của E (không phải chế độ nhẹ nên không có nhãn chế độ nhẹ): dòng Sức khoẻ "Đang chờ hỏi bác sĩ · đi bộ nhẹ", chạm sang 5.7 I. Dòng đổi theo lý do còn lại (chữ chờ R17.8): "Đang chờ bác sĩ sản cho tập", "Đang chờ mốc khám hậu sản", "Đang chờ khám hậu sản", "Đang chờ bác sĩ sản cho tập lại"; đỏ đã xác nhận mà còn sau sinh dưới 6 tuần: "Đang chờ mốc khám hậu sản · đi bộ nhẹ" (M-02). Đã dựng (lần 5, R17.8, R17.10) | 1 |
 | F, G · Bình, Găng | Chú thích khung: đổi bạn đồng hành giữ nguyên màu | 7 |
 
 #### 5.2 · Sửa hồ sơ · M
@@ -797,20 +852,26 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 | mới N · máy có dấu "đã tự xoá" | Xem trước nói thật: "Chủ đã tự xoá dữ liệu ngày 20/11, nên các tuần sau ngày sao lưu tính như thường: tuần thiếu buổi là hụt." Chuỗi xem trước tính theo luật đó (R13.3, R13.11) (lần 4) | 5 |
 
 #### 5.7 · Sức khoẻ và vùng đau · L
-**Luật:** R17.5, R17.10, R17.11, R17.13, R17.15, R17.17, R17.23, R17.24, R17.30, R17.31, R17.35, R17.45. **Hình:** dùng lại dáng nghiêm túc của 0.8 và hình trong gương. Chữ chờ D16.
+**Luật:** R17.5, R17.8, R17.10, R17.11, R17.12, R17.13, R17.14, R17.15, R17.17, R17.23, R17.24, R17.30, R17.31, R17.35, R17.45. **Hình:** dùng lại dáng nghiêm túc của 0.8 và hình trong gương. Chữ chờ D16.
 
 | Khung | Thay đổi | Đợt |
 |---|---|---|
 | A · vừa mở | "bảy câu" thành "8 câu". Ngày trả lời gần nhất, "Khăn hỏi lại sau 12 tháng". Liên kết "Sức khoẻ có gì thay đổi?" sang 0.8 R | 1 |
-| C · đang theo dõi | "6 ngày" thành "6 ngày có check-in" | 1 |
-| D · quá 14 ngày | "14 ngày có check-in" | 1 |
+| C · đang theo dõi | "6 ngày" thành "6 ngày tập" (ngày tập là ngày có check-in; lần 5, R17.30) | 1 |
+| D · quá 14 ngày | "14 ngày tập" (lần 5, R17.30) | 1 |
 | E · chế độ nhẹ do câu trả lời | Bỏ nút "Tắt chế độ nhẹ". Thay bằng "Tôi đã hỏi bác sĩ, được tập bình thường" (sang 0.8a C). Dòng "Đủ 12 tuần và 24 buổi, Khăn sẽ hỏi chủ có muốn sang bài thường." Bệnh tim, tiểu đường, thận, câu 8: chỉ có nút xác nhận bác sĩ | 1 |
 | F · xem câu hỏi | "Xem 7 câu" thành "Xem 8 câu", nguyên văn 0.8 mới | 1 |
-| G · tắt chế độ nhẹ | Chỉ cho người tự chọn chế độ nhẹ | 1 |
+| G · tắt chế độ nhẹ | Chỉ cho người tự chọn chế độ nhẹ. Thẻ ghi "Chủ tự bật" (bật ở Cài đặt hay ở 0.15); tắt thì qua 2 tuần chuyển tiếp, "dừng khi còn làm nổi 3 lần nữa" (lần 5, L-17) | 1 |
 | mới H · bài đang khoá | "Bài cho gối đang tạm khoá." Nút "Hết đau rồi": mở lại ở khoảng một nửa mức cũ, 2 set | 1 |
-| mới I · chờ bác sĩ | "Đang chờ hỏi bác sĩ: đi bộ nhẹ và học động tác." Nút "Đã hỏi bác sĩ, được tập" (0.8a C). Sau 6.1 nhóm gọi 115 hoặc nhóm hai thì nút là "Đã đi khám" (6.1 H) Từ tuần chỉ đi bộ liền thứ ba có thêm câu "Chủ đã đi khám chưa?" như 1.1 H (lần 4) | 1 |
+| mới I · chờ bác sĩ | "Đang chờ hỏi bác sĩ: đi bộ nhẹ và học động tác." Nút "Tôi đã hỏi bác sĩ, được tập" (0.8a D; lần 5: không phải 0.8a C, L-13). Sau 6.1 nhóm gọi 115 hoặc nhóm hai thì nút là "Đã đi khám" (6.1 H) Từ tuần chỉ đi bộ liền thứ ba có thêm câu "Chủ đã đi khám chưa?" như 1.1 H (lần 4); khi đó câu hỏi là lối chính, và ngay dưới ô hỏi vẫn có liên kết nhỏ "Tôi đã hỏi bác sĩ, được tập", đúng tên nút 0.8a W hứa (lần 5, V-31). Đỏ kèm sau sinh dưới 6 tuần: "Rồi" và liên kết sang 0.8a DP; xác nhận xong thẻ thành dạng IQ (lần 5, M-02) | 1 |
 | mới J · đang mang bầu | "Đang mang bầu: chế độ nhẹ suốt thai kỳ." Không có nút tắt. Nút "Tôi đã sinh em bé" (mục 7 L7) Thêm lựa chọn trung tính "Tôi không còn mang bầu" (khung K) (lần 4) | 1 |
-| mới K · "Tôi không còn mang bầu" | Không hỏi lý do. Khăn nói một câu "Cảm ơn chủ đã báo Khăn." rồi mở 0.8 R như khi sức khoẻ thay đổi. Trong lúc chờ D16 soạn lời và đường đi riêng, chủ ở chế độ nhẹ, ra theo R17.24 (xác nhận bác sĩ ở 0.8a C). Chờ D16; mục 7, L24 (lần 4) | 1 |
+| mới K · "Tôi không còn mang bầu" | Không hỏi lý do. Khăn nói một câu "Cảm ơn chủ đã báo Khăn." rồi mở 0.8 R như khi sức khoẻ thay đổi. Làm lại xong thì bên thận trọng hơn thắng: ra đỏ thì chỉ đi bộ (R17.8); ra vàng hoặc xanh thì ở chế độ nhẹ, ra bằng xác nhận bác sĩ (0.8a C). Lời và đường đi riêng chờ D16 (lần 5: L24 đã vào R17.13) | 1 |
+| mới IB · mang bầu, chờ bác sĩ sản | "Đang chờ bác sĩ sản cho tập: đi bộ nhẹ" (không có học động tác). Nút "Bác sĩ đã đồng ý cho tôi tập" sang 0.8a DB (rồi tấm GB), kèm "Tôi đã sinh em bé" và "Tôi không còn mang bầu". Từ tuần chờ thứ ba có câu hỏi tuần như I. Dòng dấu hiệu sản khoa. Đã dựng (lần 5, L-02, R17.13) | 1 |
+| mới IQ · sau sinh thường, trước tuần 6 | "Đang chờ mốc khám hậu sản"; "Còn 2 tuần nữa tới mốc khám hậu sản."; nút "Tôi đã khám hậu sản, được tập" chưa bấm được, dòng nhỏ nói nút mở từ tuần 6. Đã dựng (lần 5, L-01, R17.14) | 1 |
+| mới IP · sau sinh thường, từ tuần 6, chưa khám | "Đang chờ khám hậu sản"; nút "Tôi đã khám hậu sản, được tập" bấm được lúc nào cũng được (sang 0.8a DS), không chờ câu hỏi tuần. Đã dựng (lần 5, L-01, R17.14, R17.10) | 1 |
+| mới IC · sinh mổ, bác sĩ chưa cho tập | "Đang chờ bác sĩ cho tập"; "Tuần 3 sau sinh" (không đếm còn mấy tuần); nút "Bác sĩ đã cho tập" bấm được lúc nào cũng được, sang 0.8a DC. Đã dựng (lần 5, L-01, R17.14) | 1 |
+| mới JP · sau sinh, chế độ nhẹ | "Tuần 8 sau sinh · Chế độ nhẹ tới ít nhất tuần 12 sau sinh"; tạm bỏ gập bụng, plank, bài nhảy; không có nút tắt hay lối sang bài thường trước mốc ("giữ"); dòng nhỏ nói cách ra: qua tuần 12, đã khám, 8 buổi gần nhất không báo dấu hiệu sau sinh, rồi 2 tuần chuyển tiếp. Đã dựng (lần 5, L-09, R17.23) | 1 |
+| mới IO · mang bầu, sau nhóm sản khoa | "Đang chờ bác sĩ sản cho tập lại"; Khăn giữ chuỗi, không tốn phép, hội thấy Nghỉ ốm. Nút "Bác sĩ sản cho tập lại" bấm được lúc nào cũng được, sang 6.1 PR (đã chọn sẵn, có nút lùi; N-03); không có "Cho tập bình thường". Vẫn có "Tôi đã sinh em bé", "Tôi không còn mang bầu". Đã dựng (lần 5, L-04, R17.13) | 1 |
 
 #### 5.8 · Cài đặt · M
 **Luật:** R4.15, R12.3, R13.11, R17.17, R17.19; F10; Q4, Q15. **Hình:** không cần.
@@ -832,32 +893,44 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 ### Nhánh 6: Hệ thống và tình huống đặc biệt
 
 #### 6.1 · Dừng ngay: dấu hiệu nguy hiểm · L
-**Luật:** R2.6, R2.7, R6.7, R17.8, R17.10, R17.13, R17.23, R17.25, R17.28, R17.33–R17.35. **Hình:** dùng lại dáng nghiêm túc. Chữ chờ D16.
+**Luật:** R2.6, R2.7, R6.7, R16.4, R17.8, R17.10, R17.12, R17.13, R17.14, R17.23, R17.25, R17.28, R17.33–R17.35. **Hình:** dùng lại dáng nghiêm túc. Chữ chờ D16.
 
 | Khung | Thay đổi | Đợt |
 |---|---|---|
-| A · từ 1.4b | Nhóm gọi 115 thêm "khó thở nặng, không nói hết câu" và "ngất". Nhóm hai đổi lời: "Dừng buổi hôm nay. Ngồi hoặc nằm nghỉ, có người ở cạnh. Kèm đau ngực, ngất, hoặc nghỉ khoảng 10 phút không đỡ: gọi 115. Đỡ rồi cũng nên đi khám trước khi tập lại." Thêm dòng "Mệt lạ, buồn nôn, khó thở bất thường cũng có thể là dấu hiệu tim." Nút "Kết thúc buổi" kèm K2 "Tính 1 buổi · có 1 mảnh" khi đã xong ít nhất 1 bài. Mỗi nhóm một việc riêng để app biết chủ đang ở nhóm nào: nhóm gọi 115 "Gọi 115", nhóm hai "Kết thúc buổi", nhóm ba "Dừng chỗ này" (khung N). "Không có dấu hiệu nào, quay lại" giữ nguyên và không kích hoạt gì (mục 7 L20), trừ khi vào từ "Ngực" (khung Q, lần 4) | 1 |
-| C, D | Nhóm hai đổi lời như A. C (trước buổi): không có buổi để kết thúc, nên nút của nhóm hai là "Hôm nay không tập tạ", cũng kích hoạt R17.35 (lần 4) | 1 |
-| E · lần mở app sau | Chỉ sau 6.1 vì nhóm gọi 115 hoặc nhóm hai (đau ngực, chóng mặt, khó thở quá mức, tim đập loạn, ngất). Kể cả khi chọn "Ổn rồi", Khăn vẫn nói "Chủ nên đi khám trước khi tập tạ lại." Bong bóng "vẫn tính 1 buổi vì đã xong 2 bài" thêm "có mảnh"; chưa xong bài nào: "Buổi đó chưa tính, không sao cả." | 1 |
-| mới G · chọn Ổn rồi | Cùng phạm vi với E. "Mừng chủ ổn. Trong lúc chờ đi khám, Khăn chỉ ra buổi đi bộ nhẹ." Nút "Đã đi khám" (khung H), "Về Hôm nay" (1.1 Y) Dòng báo trước: "Trong lúc chờ, trong hội chủ có nhãn Nghỉ ốm. Không ai thấy lý do." (lần 4) | 1 |
-| mới H · đã đi khám | "Bác sĩ dặn sao?" ba lựa chọn: "Bác sĩ cho tập" (vào chế độ nhẹ), "Cho tập bình thường" (ra luôn, qua 2 tuần chuyển tiếp), "Dặn nghỉ thêm" (tấm S, không qua 6.3). Cùng phạm vi với E. Chọn một trong hai lựa chọn đầu giữa tuần: "Tuần này Khăn vẫn giữ chuỗi tới Chủ nhật; từ giờ buổi tạ có mảnh như thường." (lần 4) | 1 |
-| mới N · nhóm ba | Từ "Dừng chỗ này" hoặc từ kiểu đau "Nghe rắc, sưng nhanh, khớp lệch" ở 1.4b: "Dừng chỗ này. Các chỗ khác vẫn tập được. Chủ nên đi khám sớm." Nút chính "Tập tiếp, bỏ chỗ này" (về 1.4, mọi bài dùng chỗ đó rời khỏi buổi), nút phụ "Kết thúc buổi", dòng chữ "Khi nào nên đi khám?" (6.2). Không chuyển sang chỉ đi bộ "Dừng chỗ này" là app bảo dừng vùng: dừng buổi sau đó có mảnh (lần 4) | 1 |
+| A · từ 1.4b | Nhóm gọi 115 thêm "khó thở nặng, không nói hết câu" và "ngất". Nhóm hai đổi lời: "Dừng buổi hôm nay. Ngồi hoặc nằm nghỉ, có người ở cạnh. Kèm đau ngực, ngất, hoặc nghỉ khoảng 10 phút không đỡ: gọi 115. Đỡ rồi cũng nên đi khám trước khi tập lại." Thêm dòng "Mệt lạ, buồn nôn, khó thở bất thường cũng có thể là dấu hiệu tim." Nút "Kết thúc buổi" kèm K2 "Tính 1 buổi · có 1 mảnh" khi đã xong ít nhất 1 bài. Mỗi nhóm một việc riêng để app biết chủ đang ở nhóm nào: nhóm gọi 115 "Gọi 115", nhóm hai "Kết thúc buổi", nhóm ba "Chỉ dừng chỗ đang đau" (chủ chỉ chỗ đau rồi sang khung N; lần 5). "Không có dấu hiệu nào, quay lại" giữ nguyên và không kích hoạt gì (mục 7 L20), trừ khi vào từ "Ngực" (khung Q, lần 4) | 1 |
+| C, D | Nhóm hai đổi lời như A. C (trước buổi): không có buổi để kết thúc, nên nút của nhóm hai là "Hôm nay không tập tạ", cũng kích hoạt R17.35 (lần 4). Nhóm ba của C là "Chỉ dừng chỗ đang đau", sang khung NC (lần 5) | 1 |
+| E · lần mở app sau | Chỉ sau 6.1 vì nhóm gọi 115 hoặc nhóm hai (đau ngực, chóng mặt, khó thở quá mức, tim đập loạn, ngất). Kể cả khi chọn "Ổn rồi", Khăn vẫn nói "Chủ nên đi khám trước khi tập tạ lại." Bong bóng "vẫn tính 1 buổi vì đã xong 2 bài" thêm "có mảnh"; chưa xong bài nào: "Buổi đó chưa tính, không sao cả." Mở từ 1.2a: khung EA. Người mang bầu không bao giờ thấy E: khung PE hoặc PX (lần 5) | 1 |
+| F · vẫn chưa khoẻ | Nghỉ hôm nay là nút chính; thêm "Khăn giữ chuỗi cho chủ, không tốn phép." và dòng báo nhãn Nghỉ ốm (tuần không còn kịp: "Tuần này vẫn tính như thường; từ Thứ Hai Khăn giữ chuỗi cho chủ."). Không có "Xin nghỉ cả tuần" (lần 5, L-05, L-06, R17.10) | 1 |
+| mới G · chọn Ổn rồi | Cùng phạm vi với E. "Mừng chủ ổn. Trong lúc chờ đi khám, Khăn chỉ xếp buổi đi bộ nhẹ." (lần 5, M-07) Nút "Đã đi khám" (khung H), "Về Hôm nay" (1.1 Y) Dòng báo trước: "Trong lúc chờ, trong hội chủ có nhãn Nghỉ ốm. Không ai thấy lý do." (lần 4); tuần không còn kịp: khung GL | 1 |
+| mới H · đã đi khám | "Bác sĩ dặn sao?" ba lựa chọn: "Bác sĩ cho tập" (vào chế độ nhẹ), "Cho tập bình thường" (ra luôn, qua 2 tuần chuyển tiếp), "Dặn nghỉ thêm" (tấm S, không qua 6.3). Cùng phạm vi với E. Chọn một trong hai lựa chọn đầu giữa tuần: "Tuần này Khăn vẫn giữ chuỗi tới Chủ nhật; từ giờ buổi tạ có mảnh như thường." (lần 4). Khung này chỉ cho người không có "giữ": người sau sinh hay mới mổ chưa qua tuần 12 thấy HH; người mang bầu đi PE hoặc PX rồi PH (lần 5, L-04, R17.35) | 1 |
+| mới N · nhóm ba | Từ "Chỉ dừng chỗ đang đau" hoặc từ kiểu đau "Nghe rắc, sưng nhanh, khớp lệch" ở 1.4b dưới mức 9: "Dừng chỗ này. Các chỗ khác vẫn tập được. Chủ nên đi khám sớm." (chữ đầu còn là chữ cũ, sửa cùng K.G3_TEXT ở việc dọn kparts) Nút chính "Tập tiếp, bỏ bài dùng gối" (lần 5; về 1.4, mọi bài dùng chỗ đó rời khỏi buổi), nút phụ "Kết thúc buổi" có dòng K2 trong nút, dòng chữ "Khi nào nên đi khám?" (6.2). Không chuyển sang chỉ đi bộ. "Chỉ dừng chỗ đang đau" là app bảo dừng vùng: dừng buổi sau đó có mảnh (lần 4) | 1 |
 | mới Q · vào từ "Ngực" | Từ "Ngực" ở 1.2a (dựa trên khung C) hoặc 1.4b (dựa trên khung A): coi như nhóm gọi 115. Lối "Không có dấu hiệu nào, quay lại" thay bằng "Tôi bấm nhầm". Mọi lối ra khác, kể cả đóng app ở màn này mà không chọn gì, kích hoạt R17.35; lần mở sau là E (lần 4) | 1 |
-| mới R · xác nhận bấm nhầm | Hỏi lại một câu: "Chủ không đau ngực, chỉ bấm nhầm thôi?" Nút chính "Không, quay lại" (về Q), nút phụ "Đúng, tôi bấm nhầm" (về màn trước, không kích hoạt gì) (lần 4) | 1 |
-| mới S · tấm "Dặn nghỉ thêm" | Tấm xác nhận ngắn thay cho 6.3: "Khăn giữ chuỗi cho chủ, không tốn phép." Dòng nhỏ: "Trong hội chủ vẫn có nhãn Nghỉ ốm. Khi bác sĩ cho tập, chủ vào lại đây chọn." Một nút "Về Hôm nay" (1.1 Y). Không chọn tuần, không xét hạn còn kịp (lần 4) | 1 |
-| mới P · đang mang bầu | Thêm nhóm: "Ra máu, rỉ nước ối, cơn gò đau đều: dừng và gọi bác sĩ sản." | 1 |
+| mới R · xác nhận bấm nhầm | Hỏi lại một câu: "Chủ không đau ngực, chỉ bấm nhầm thôi?" Nút chính "Tôi có đau ngực" (về Q), nút phụ "Đúng, tôi bấm nhầm" (về màn trước, không kích hoạt gì) (lần 5, L-08) | 1 |
+| mới S · tấm "Dặn nghỉ thêm" | Tấm xác nhận ngắn thay cho 6.3: "Khăn giữ chuỗi cho chủ, không tốn phép." Dòng nhỏ nói nhãn Nghỉ ốm và chỗ thật để báo khi bác sĩ cho tập: câu hỏi hằng tuần ở Hôm nay (1.1 HS, "Bác sĩ cho tập lại chưa?") (lần 5, L-20). Một nút "Về Hôm nay" (1.1 Y). Không chọn tuần, không xét hạn còn kịp (lần 4); tuần vào không còn kịp: khung SL | 1 |
+| mới P · đang mang bầu | Thêm nhóm: "Ra máu, rỉ nước ối, cơn gò đau đều: dừng và gọi bác sĩ sản." Nhóm này có nút "Kết thúc buổi" riêng (có mảnh, không kích hoạt R17.35; người dùng chốt L-04). Nút của nhóm sản khoa và của nhóm chóng mặt cùng một kiểu (nút phụ hai dòng, dòng K2 trong nút); chỉ "Gọi 115" nổi; màu không lái việc chọn nhóm. Cột dài hơn một màn: cắt gọn trên một khối trọn vẹn, có vệt mờ thật ở đáy (chỉ bật khi có nội dung bị khuất), vệt mờ chỉ phủ chữ, không phủ nút (lần 5, V-04, vòng sửa 3, R17.34) | 1 |
+| mới GL · Ổn rồi, tuần không còn kịp | Vào 6.1 tối Thứ Bảy, tuần đang 0/3: dòng dưới nút "Tuần này vẫn tính như thường; từ Thứ Hai Khăn giữ chuỗi cho chủ.", không có dòng nhãn Nghỉ ốm. Đã dựng (lần 5, L-05, R17.10) | 1 |
+| mới SL · "Dặn nghỉ thêm", tuần không còn kịp | "Từ Thứ Hai, Khăn giữ chuỗi cho chủ, không tốn phép."; tuần này vẫn tính như thường, nhãn Nghỉ ốm từ tuần sau. Đã dựng (lần 5, L-05, R17.35) | 1 |
+| mới NX · nhóm ba ở mức 9–10 | "Nghe rắc" kèm mức 9–10: nút chính "Kết thúc buổi" (dòng K2), nút phụ "Tập tiếp, bỏ bài dùng gối"; không chỉ đi bộ, không kích hoạt R17.35. Đã dựng (lần 5, L-11, R17.28) | 1 |
+| mới NC · nhóm ba trước buổi | Từ khung C: nút chính "Vào tập, bỏ bài dùng gối" (1.3), nút phụ "Hôm nay nghỉ" (1.1); không kích hoạt R17.35, không chỉ đi bộ. Đã dựng (lần 5, L-19, R17.34) | 1 |
+| mới EA · lần mở sau, khi 6.1 mở từ 1.2a | Chưa có buổi nên không có dòng tính 1 buổi; bong bóng nói hôm qua chủ nghỉ trước khi vào tập; còn lại như E. Đã dựng (lần 5, L-19, R17.35) | 1 |
+| mới PE · mang bầu, lần mở sau nhóm sản khoa | Lời riêng: "Chủ gặp bác sĩ sản chưa?", dòng dấu hiệu sản khoa. Ba lựa chọn: "Bác sĩ sản cho tập lại" (chế độ nhẹ tới hết thai kỳ), "Bác sĩ sản dặn nghỉ thêm" (tấm giữ chuỗi), "Chưa gặp bác sĩ sản" (PG). Không có "Cho tập bình thường". Đã dựng (lần 5, L-04, R17.13) | 1 |
+| mới PG · chưa gặp bác sĩ sản | Chỉ đi bộ nhẹ tới khi bác sĩ sản cho tập lại; "Khăn giữ chuỗi cho chủ, không tốn phép." kèm dòng nhãn Nghỉ ốm (hoặc dòng tuần không còn kịp); câu hỏi tuần ở 1.1 HB. Đã dựng (lần 5, R17.13, R17.10) | 1 |
+| mới PH · "Bác sĩ sản dặn sao?" | Hai lựa chọn "Bác sĩ sản cho tập lại", "Dặn nghỉ thêm"; có nút lùi K7 (N-03). Không có "Cho tập bình thường". Đã dựng (lần 5, R17.13, R16.4) | 1 |
+| mới PR · PH mở từ câu hỏi tuần hay 5.7 | Mở từ 1.1 HB ("Rồi") hoặc 5.7 IO: "Bác sĩ sản cho tập lại" đã chọn sẵn, nút Xong bấm được ngay, nút lùi về màn vừa rời. Xong: chế độ nhẹ tới hết thai kỳ, tuần này vẫn giữ chuỗi tới Chủ nhật. Đã dựng (lần 5, N-03, R16.4, R17.13) | 1 |
+| mới HH · đã đi khám, người có "giữ" | Thẻ trên đầu nhắc mốc; hai lựa chọn: "Bác sĩ cho tập" (dòng phụ ghi thẳng "tới ít nhất tuần 12"; người mới mổ: tới hết tuần 12 sau mổ) và "Dặn nghỉ thêm"; không có "Cho tập bình thường". Đã dựng (lần 5, L-04 vòng 2, M-09, R17.35) | 1 |
+| mới PX · mang bầu, lần mở sau "Gọi 115" hay nhóm chóng mặt | Lời chung "Chủ đi khám chưa?" và dòng "Chủ nên đi khám trước khi tập tạ lại" của R17.35, dạng cho người mang bầu: "Bác sĩ cho tập lại" (chế độ nhẹ tới hết thai kỳ), "Bác sĩ dặn nghỉ thêm" (tấm giữ chuỗi, câu hỏi tuần "Bác sĩ cho tập lại chưa?"), "Chưa đi khám". Không có "Cho tập bình thường". Đã dựng (lần 5, M-08, R17.13, R17.35) | 1 |
 
 #### 6.2 · Nên đi khám · M
 **Luật:** R6.7, R6.8, R6.10, R17.14, R17.27, R17.28, R17.30, R17.31; F56. **Hình:** dùng lại hình trong gương. Chữ chờ D16.
 
 | Khung | Thay đổi | Đợt |
 |---|---|---|
-| A · từ 5.7 | "15 ngày" thành "14 ngày có check-in" | 1 |
+| A · từ 5.7 | "15 ngày" thành "14 ngày tập" (ngày có check-in; lần 5, R17.30) | 1 |
 | B · từ 1.4b | Mở cả từ mức 7–8 (1.2a S, 1.4b D) và từ 1.2c "Đau hơn" | 1 |
 | D · đã đi khám | "Dặn nghỉ thêm" sang 6.3 với lý do Chấn thương chọn sẵn; hết phép thì thành Nghỉ ốm | 1 |
 | E · bác sĩ cho tập lại | "mở lại từ mức nhẹ" thành "Bài cho gối mở lại ở khoảng một nửa mức cũ, 2 set. Mỗi buổi không đau Khăn lên một nấc." | 1 |
-| mới F · tuần ốm thứ hai liền | "Tuần thứ hai liền chủ khai ốm. Chủ nên đi khám nhé." | 1 |
-| mới G · sau sinh | "Són tiểu khi tập, nặng tức vùng chậu, hay bụng còn hở rõ sau 8 tuần: chủ nên gặp bác sĩ hoặc kỹ thuật viên vật lý trị liệu." | 1 |
+| mới F · tuần ốm thứ hai liền | "Chủ ốm sang tuần thứ hai rồi. Chủ nên đi khám nhé." (lần 5) Tuần chờ bác sĩ không đếm vào lời mời này | 1 |
+| mới G · sau sinh | "Són tiểu khi tập, nặng tức vùng chậu, hay bụng còn hở rõ sau 8 tuần: chủ nên gặp bác sĩ hoặc kỹ thuật viên vật lý trị liệu." Hiện cho mọi người sinh trong 12 tháng qua, kể cả khi tập bài thường; app bảo dừng bài nên dừng buổi sau đó có mảnh; nút lùi và "Về buổi tập" về màn vừa rời (lần 5, R17.14) | 1 |
 
 #### 6.3 · Xin tuần nghỉ · L
 **Luật:** R5.3, R6.2–R6.11, R9.2, R16.9; F13, F56; Q2, Q3, Q10. **Hình:** dùng lại kh_sleepy, k3_sleepy. Chữ khung Nghỉ ốm chờ D16.
@@ -874,6 +947,7 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 | mới J · hết phép (Ốm, Chấn thương) | "Hết phép thì tuần này là Nghỉ ốm: chuỗi tuần đứng yên, không tốn gì. Từ giờ tới hết tuần, buổi tập không có mảnh; mảnh đã có vẫn giữ. Chỉ cho tuần này, không có "Tuần sau" (lần 4). Hội thấy nhãn Nghỉ ốm." | 3 |
 | mới K · từ 6.2 dặn nghỉ thêm | Chọn sẵn Chấn thương 6.1 H không còn mở 6.3: "Dặn nghỉ thêm" sau 6.1 dùng tấm 6.1 S (lần 4) | 3 |
 | mới L · tuần ốm thứ hai liền | Sau khi xin: "Tuần thứ hai liền rồi. Chủ xem khi nào nên đi khám nhé." sang 6.2 F | 3 |
+| mới M · mở lúc đang chỉ đi bộ | Mở từ 5.1 (hay 1.1) trong tuần chỉ đi bộ (R17.10): nói tuần này đã được giữ chuỗi, không cần phép (lời nháp, chờ D16: "Tuần này Khăn đã giữ chuỗi cho chủ, không cần phép."). Không trừ phép cho tuần đang được che. Chuyển từ Đợt 1 (phán 6, 5.1 I) (lần 5) | 3 |
 
 #### 6.4 · Quay lại sau khi vắng · L
 **Luật:** R5.7, R6.6, R8.8, R8.9, R17.30, R17.44–R17.46; F14, F54; Q25. **Hình:** dùng lại kh_box.
@@ -961,7 +1035,7 @@ Tám câu, nguyên văn `research/02` mục 2.2 A (chờ D16). Câu "chấn thư
 Sáu mã mới. Mọi việc khác mà sổ luật đòi đều thành khung mới của màn cũ (mục 1).
 
 #### 1.2c · Chỗ đau hôm qua giờ sao rồi? (tấm trượt) · M · Đợt 1
-- **Mục đích:** câu hỏi sáng hôm sau cho mọi lần báo đau từ mức 3 (R17.29), để biết buổi tới hạ thêm hay đi tiếp.
+- **Mục đích:** câu hỏi sáng hôm sau cho mọi lần báo đau đã áp một hàng luật: từ mức 3, và cả mức 1–2 khi đau tăng dần hay nhói, tê, lan (R17.29, lần 5, L-07), để biết buổi tới hạ thêm hay đi tiếp.
 - **Luật:** R17.29, R17.30, R17.31, R17.15; Q24. Chữ chờ D16.
 - **Vào từ:** tự hiện trên 1.1 ở lần mở app kế tiếp sau một lần báo đau từ mức 3 (ở 1.2a hoặc 1.4b), nhưng chỉ từ ngày hôm sau theo giờ máy, để chữ "hôm qua" luôn đúng (lần 4). Chủ chưa trả lời, vì vuốt bỏ qua hay vì tấm bị dời, thì 1.2 hỏi ở bước đầu (1.2 P). **Đi tới:** 1.1, hoặc tiếp check-in; "Đau hơn" có lối sang 6.2.
 - **Bố cục:** tấm trượt nửa màn. Khăn lo lắng, tay đặt lên đúng chỗ (ảnh của 1.2a) ở trái, bong bóng ở phải. Một câu to, ba nút cao bằng nhau xếp dọc. Không có nút đóng nổi bật, chỉ có thanh kéo.
@@ -969,12 +1043,12 @@ Sáu mã mới. Mọi việc khác mà sổ luật đòi đều thành khung m�
 
 | Khung | Nội dung |
 |---|---|
-| A · vừa mở | "Chỗ gối trái hôm qua giờ sao rồi?" Ba nút: Hết / Như cũ / Đau hơn |
+| A · vừa mở | "Gối trái hôm qua giờ sao rồi?" Ba nút: Hết đau / Như cũ / Đau hơn (lần 5, L-07) |
 | B · hai chỗ | Hỏi lần lượt trong cùng tấm, đầu tấm ghi "1/2" |
-| C · Hết | Đau 3–4 hôm qua: "Tốt quá. Buổi tới Khăn bắt đầu thấp hơn một nấc như đã hẹn; hai buổi không đau thì thử lại mức cũ." Đau 5–6: "Buổi tới Khăn cho thử lại bài gốc, nhẹ hơn khoảng 20%." Bài đang khoá vì 7–10: "Chủ thấy hẳn rồi thì vào Tôi › Sức khoẻ chọn Hết đau, Khăn mở lại bài." |
-| D · Như cũ | "Buổi tới, bài dùng gối hạ thêm một nấc và bớt một set." |
+| C · Hết đau | Đọc theo hàng R17.31 đã áp hôm qua, không theo mức thô (lần 5). Hàng 3–4: "Tốt quá. Buổi tới Khăn bắt đầu thấp hơn một nấc như đã hẹn; hai buổi không đau thì thử lại mức cũ." Hàng 5–6 hay đau tăng dần: "Buổi tới Khăn cho thử lại bài gốc, nhẹ hơn khoảng 20%." Bài đang khoá (7–10, hay nhói, tê, lan): "Chủ thấy hẳn rồi thì vào Tôi › Sức khoẻ chọn Hết đau, Khăn mở lại bài." |
+| D · Như cũ | Bài gốc đang dùng (hàng 3–4): "Buổi tới, bài dùng gối hạ thêm một nấc và bớt một set." Bài gốc đang được thay (hàng 5–6, tăng dần) hay đang khoá: giữ bài thay thế, không hạ thêm (lần 5, L-21) |
 | E · Đau hơn | Như D, thêm dòng chữ "Khi nào nên đi khám?" sang 6.2 |
-| F · đã 14 ngày có check-in | "Gối đã đau 14 ngày có check-in. Chủ nên đi khám." Nút chính sang 6.2 A |
+| F · đã 14 ngày tập | "Gối vẫn đau qua 14 ngày tập. Chủ nên đi khám." ("ngày tập" là ngày có check-in; lần 5, R17.30) Nút chính sang 6.2 A |
 
 #### 1.4h · Dò mức lần đầu làm bài (tấm trượt) · M · Đợt 2
 - **Mục đích:** hai lần đầu gặp một bài, dò mức tạ từ mức thử nhẹ bằng một câu ba lựa chọn sau mỗi set; với người "Đã tập", hỏi mức đang nâng (R17.36–R17.40).
@@ -1087,6 +1161,14 @@ Mỗi đợt dựng xong, tự soát checklist, Fable chấm, sửa, rồi đưa
 | 6 | 1.6 Y, 1.6a M (món chờ xếp hàng, mỗi tuần một món); 1.6b K (số mảnh theo tuần của mảnh đầu tiên) | 0,1 |
 | 7 | không có | 0 |
 
+**Bổ sung lần 5 theo đợt** (sổ luật mục 22, lần 5). Chi tiết ở mục "Bổ sung đợt 1 (lần 5, đã dựng)" và bảng từng màn, dòng có chữ "(lần 5)".
+
+| Đợt | Màn và khung thêm hoặc đổi | Công thêm (buổi) |
+|---|---|---|
+| 0 | Dọn kparts (chuỗi chữ sức khoẻ, K.G3_TEXT, 6.2 C, screens6_13), làm đầu Đợt 2 | tính vào Đợt 2 |
+| 1 | Đã dựng: 0.8 RX, MW; 0.8a T, U, UJ, VH, D, DB, GB, DS, DC, EP, DP, SW, SC, RE, RV, RB, RM, RS, RT, RU, RH, RJ; 1.1 YL, HS, YP, HP, HB, PD, YC; 1.7 V, WP; 5.1 I; 5.7 IB, IP, IQ, JP, IO, IC; 6.1 GL, SL, NX, NC, EA, PE, PG, PH, HH, PR, PX; sửa chữ ở mọi màn của Đợt 1 | đã làm |
+| 3 | 1.1 E cho người ở trạng thái Y; 5.1 A, I (phép lúc chỉ đi bộ) và 6.3 M mới; 1.4g P (K2 "có mảnh" cho các cửa của 1.4b) | khoảng 0,25 (chưa cộng vào bảng Đợt ở trên và Tóm tắt) |
+
 Song song: Đợt 5 và Đợt 7 không đụng màn của nhau trừ 5.1 và 5.2; nếu hai người làm cùng lúc thì một người giữ hai file đó. Các đợt còn lại nên đi lần lượt vì cùng sửa 1.1, 1.3, 1.4, 1.6.
 
 ## 6. Cần người dùng
@@ -1103,6 +1185,8 @@ Chỉ hai việc sổ luật chưa chốt mà là lựa chọn sản phẩm th�
 ## 7. Lỗ hổng sổ luật
 
 > **Đã đóng hết 2026-12-06.** Người dùng nhận đề xuất tạm của kế hoạch này cho cả 21 chỗ (L3 là CN1, L13 là CN2). Mỗi chỗ đã thành luật trong 12-system-rules.md, ghi "(chốt 2026-12-06, theo đề xuất kế hoạch màn)"; L6–L8 còn chờ người rà chuyên môn. Bảng đối chiếu L → luật nằm ở mục 22 của sổ luật. Bản bảng cũ của mục này nằm trong lịch sử git.
+>
+> **Lần 5 (2026-12-09):** L22–L24 của lần 4 và các chỗ hở Fable tìm khi dựng Đợt 1 (L-01, L-04, L-07, L-15, dòng đếm tuần) đã vào sổ luật; xem hai bảng dưới và mục 22, lần 5 của sổ luật. Mã có gạch nối (L-01…) là mục Fable ở fix15, khác L1–L24 của tài liệu này. Còn mở: bảng "Còn mở" cuối mục.
 
 | Mã | Luật nay ghi ở |
 |---|---|
@@ -1127,13 +1211,31 @@ Chỉ hai việc sổ luật chưa chốt mà là lựa chọn sản phẩm th�
 | L20 | R17.34 |
 | L21 | R14.4 |
 
-**Chỗ hở mới của lần 4** (kế hoạch đang tạm làm như cột phải):
+**Chỗ hở của lần 4** (đã vào sổ luật ở lần 5, 2026-12-09; cột cuối là chỗ ghi):
 
-| Mã | Luật | Chỗ hở | Kế hoạch tạm làm |
+| Mã | Luật | Chỗ hở | Kế hoạch tạm làm | Đã ghi ở (lần 5) |
+|---|---|---|---|---|
+| L22 | R17.10 (V4), R16.2 | "Mỗi tuần app hỏi một câu" nhưng R16.2 không có chỗ cho câu này, và không nói trả lời "Rồi" thì đi đâu | Thẻ trong 1.1 Y và dòng ở 5.7 I, không phải màn tự hiện. "Rồi" mở đúng chỗ xác nhận của trạng thái đó (6.1 H, 0.8a C, 0.8a B hoặc S) | R17.10, R16.2, R16.4. Sửa theo bản dựng: câu hỏi theo từng trạng thái; "Rồi" mở 0.8a D (DP), DB, DS, DC, 6.1 H (HH), PR, đã chọn sẵn và có nút lùi (0.8a C là lối ra bài thường, B và S là khung onboarding); thêm luật "xác nhận bất cứ lúc nào"; tuần chưa có câu hỏi không cần trả lời |
+| L23 | R8.11 (V10) | Bản mới xác nhận "Đây là tôi" ở đâu, và "Không phải tôi" thì sao | Tấm ở 2.1 Q cho đúng người được chọn. "Không phải tôi": bản cũ giữ nguyên, người lập hội thấy "Lan (mới) nói không phải", gỡ thường thì theo R8.11 | R8.11, như đề xuất |
+| L24 | R17.13 (V9), R17.24 | Sau "Tôi không còn mang bầu", làm lại 0.8 ra nhóm đỏ hay xanh thì luật nào thắng "ở chế độ nhẹ" | Bên thận trọng hơn thắng: ra đỏ thì chỉ đi bộ (R17.8); ra vàng hoặc xanh thì ở chế độ nhẹ, ra bằng xác nhận bác sĩ (0.8a C) | R17.13, như đề xuất; ý "điều kiện chặt hơn thắng" mở rộng cho mọi người có nhiều lý do (N-01): R17.7, R17.8, R17.10, R17.14, R17.23 |
+
+**Chỗ hở tìm thấy khi dựng Đợt 1** (Fable, fix15; đã vào sổ luật ở lần 5):
+
+| Mã | Chỗ hở | Đã chốt | Đã ghi ở |
 |---|---|---|---|
-| L22 | R17.10 (V4), R16.2 | "Mỗi tuần app hỏi một câu" nhưng R16.2 không có chỗ cho câu này, và không nói trả lời "Rồi" thì đi đâu | Thẻ trong 1.1 Y và dòng ở 5.7 I, không phải màn tự hiện. "Rồi" mở đúng chỗ xác nhận của trạng thái đó (6.1 H, 0.8a C, 0.8a B hoặc S) |
-| L23 | R8.11 (V10) | Bản mới xác nhận "Đây là tôi" ở đâu, và "Không phải tôi" thì sao | Tấm ở 2.1 Q cho đúng người được chọn. "Không phải tôi": bản cũ giữ nguyên, người lập hội thấy "Lan (mới) nói không phải", gỡ thường thì theo R8.11 |
-| L24 | R17.13 (V9), R17.24 | Sau "Tôi không còn mang bầu", làm lại 0.8 ra nhóm đỏ hay xanh thì luật nào thắng "ở chế độ nhẹ" | Bên thận trọng hơn thắng: ra đỏ thì chỉ đi bộ (R17.8); ra vàng hoặc xanh thì ở chế độ nhẹ, ra bằng xác nhận bác sĩ (0.8a C) |
+| L-01 | Sau sinh không có đường ra khỏi chỉ đi bộ; app không biết mốc 6, 12 tuần; mổ cũng vậy | Người dùng chốt 2026-12-08: 0.8 hỏi số tuần (ô số), app tự đếm; từ tuần 6 hỏi hằng tuần "Chủ đã khám hậu sản chưa?", xác nhận thì vào chế độ nhẹ tới ít nhất tuần 12; sinh mổ đã được bác sĩ mổ cho tập vào chế độ nhẹ ngay. Kèm luật "xác nhận bất cứ lúc nào": nút xác nhận ở 5.7 và 1.1 bấm được ở mọi tuần, không chờ câu hỏi hằng tuần | R17.10, R17.12, R17.14, R17.17, R17.23 |
+| L-04 | 6.1 P: nhóm "Ra máu, rỉ nước ối, cơn gò đau đều" không có nút, và không có luật cho việc sau đó | Người dùng chốt 2026-12-08: nút "Kết thúc buổi" (có mảnh), rồi chỉ đi bộ tới khi chủ xác nhận "Bác sĩ sản cho tập lại" (bất cứ lúc nào, từ hôm sau), rồi chế độ nhẹ tới hết thai kỳ; không bao giờ có "Cho tập bình thường" | R17.13, R17.34, R17.35, R2.6 |
+| L-07 | Câu sáng hôm sau không nói gì về đau tăng dần hay nhói ở mức 1–2, và đọc câu trả lời theo mức thô | Hỏi cả khi mức 1–2 mà tăng dần hay nhói, tê, lan; đọc theo hàng R17.31 đã áp hôm qua; "hạ thêm một nấc, bớt một set" chỉ khi bài gốc đang dùng | R17.29, R17.31 |
+| L-15 | Tuần đầu là tuần làm quen nên nhãn hội là "Tuần làm quen", không phải "Nghỉ ốm" như 0.8a hứa | Lời onboarding: "Từ tuần sau, hội thấy chủ có nhãn Nghỉ ốm. Không ai thấy lý do." (chữ cuối của M-07) | R17.8 |
+| Dòng đếm tuần | Màn chỉ đi bộ sau sinh không nói còn bao lâu | Sinh thường dưới 6 tuần: "Còn {n} tuần nữa tới mốc khám hậu sản."; từ tuần 6 chưa khám: không đếm, "Chủ khám hậu sản xong thì báo Khăn ở Hôm nay hoặc Tôi › Sức khoẻ."; sinh mổ chưa được cho tập: "Tuần {n} sau sinh", không đếm "còn mấy tuần" | R17.14 |
+
+**Còn mở** (chưa thành luật):
+
+| Chỗ | Bản dựng đang làm | Cần gì |
+|---|---|---|
+| Trả lời lại 0.8 ra toàn Không | "Xong" về thẳng 5.7, không qua 0.8a | Người dùng chọn người đó ra khỏi chỉ đi bộ hay chế độ nhẹ thế nào (sổ luật mục 20) |
+| 5.1 I: lời dòng Sức khoẻ ngoài nhóm đỏ | Chỉ có trong chú thích | Vẽ ở Đợt 3 (bảng 5.1) |
+| Lưu số bác sĩ sản | Không lưu số. 1.1 PD có nút "Mở điện thoại để gọi" kèm "Tạ Nhỏ không lưu số bác sĩ, chủ chọn số trong máy." | Tính năng mới, CHƯA quyết, không làm. Fable đề xuất hỏi số một lần ở 0.8a B hoặc 1.1 PD; muốn đưa vào thì người dùng chốt, rồi mới thành luật |
 
 ## 8. Màn không cần sửa
 
@@ -1162,4 +1264,5 @@ Dòng Nhật ký:
 ```
 - 2026-12-06 · Opus · Viết `design/ux-review/SCREEN-CHANGES.md` từ sổ luật 12: 74 màn sửa (156 khung mới), 6 màn mới (1.2c, 1.4h, 5.6b, 5.8a, 5.8b, 6.17), 8 đợt, khoảng 22,5 buổi. Cập nhật `design/08-screen-plan.md` và `design/screens.json` theo kế hoạch (102 màn, 85 bản đầu). Hai việc chờ người dùng (CN1, CN2), 21 lỗ hổng sổ luật kèm đề xuất.
 - 2026-12-06 · Opus · Cập nhật `SCREEN-CHANGES.md`, `08-screen-plan.md`, `screens.json` theo sổ luật lần 4: 14 khung mới (6.1 Q, R, S; 1.1 H, I; 5.7 K; 1.6 ZC, ZD; 0.14b R; 2.5 J, K, L; 2.1 Q; 5.6a N), sửa chữ "dừng vì an toàn" ở mọi màn, thêm khoảng 2 buổi. Phần Đợt 1 nằm riêng ở mục "Bổ sung đợt 1 (lần 4)".
+- 2026-12-09 · Opus · Lượt sửa luật lần 5: áp `blender/out/via/n1203/fix15/RULES-WORDING.md` (ba vòng), L-01, L-04 (chốt 2026-12-08) và L22–L24 vào `12-system-rules.md` (mục 22, lần 5); cập nhật `SCREEN-CHANGES.md` (mục "Bổ sung đợt 1 (lần 5, đã dựng)": 51 khung đã dựng; ba việc chuyển sang Đợt 3; mục 7), `08-screen-plan.md`, `screens.json`.
 ```
