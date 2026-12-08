@@ -11,7 +11,7 @@
 - Bản đầu đã thiết kế: **79/85** · đã code xong: **0/85**.
 - Theo trạng thái (mọi bản): Chưa làm 23 · Đang thiết kế 0 · Đã thiết kế 79 · Đang code 0 · Xong 0.
 - Giai đoạn xong: **1/19** · quyết định đã chốt: **17/17**.
-- Cập nhật lúc: 2026-12-08 19:25.
+- Cập nhật lúc: 2026-12-08 20:21.
 <!-- SUMMARY:END -->
 
 ## Màn hình (theo thứ tự người dùng gặp)
@@ -315,3 +315,4 @@ Ghi phương án đã chọn vào cột **Đã chốt** (để trống = chưa c
 - 2026-12-09: CHẠY LẠI đợt sửa lỗi đợt 1 theo lệnh "tiếp đi": xoá STOP, gọi lại agent chính và agent S.
 - 2026-12-09: đợt sửa lỗi đợt 1 xong (RUN 14 fix15): 32 lỗi hình, 24 câu chữ, 21 lỗi logic đã sửa (L-17 còn một phần ở 5.1 I); 36 khung mới; 16 trang đổi, mọi trang ≤ 1,3 MB; add-shot 15 trang. Danh sách sửa chữ sổ luật và kế hoạch chờ áp: blender/out/via/n1203/fix15/RULES-WORDING.md. Đang cho Fable soát lại (fix15/review2/FABLE-recheck.md).
 - 2026-12-09: Fable soát lại (fix15/review2/FABLE-recheck.md): 18/19 trang ≥ 8, riêng 6.1 được 7,5; còn 6 chỗ chưa xong + 9 lỗi mới (không chặn, không nặng). Đang sửa vòng 2: người mang bầu luôn theo đường hỏi thăm riêng ở 6.1; đỏ + sinh thường dưới 6 tuần thì luật chặt hơn thắng (chỉ đi bộ tới khi qua tuần 6 và đã khám hậu sản).
+- 2026-12-09: ĐÃ ĐẨY đợt 0 + đợt 1 (commit 365a29b), trang sống đã cập nhật. Fable soát lần 2: 6 trang đổi ở vòng 2 đều ≥ 8 (fix15/review3/FABLE-recheck2.md). Đang làm vòng 3 đánh bóng (4 vừa, 9 nhẹ): lời thẻ theo lý do chờ, đổi dáng Khăn ở 0.8a SW/SC, nút 1.1 PD 'Mở điện thoại để gọi' + 'Tôi gọi rồi' (KHÔNG lưu số bác sĩ, chưa chốt), nút nhóm ở 6.1 P cùng kiểu, chỉ Gọi 115 nổi.
