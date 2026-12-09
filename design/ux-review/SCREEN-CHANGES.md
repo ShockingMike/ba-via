@@ -1166,6 +1166,7 @@ Mỗi đợt dựng xong, tự soát checklist, Fable chấm, sửa, rồi đưa
 | Đợt | Màn và khung thêm hoặc đổi | Công thêm (buổi) |
 |---|---|---|
 | 0 | Dọn kparts (chuỗi chữ sức khoẻ, K.G3_TEXT, 6.2 C, screens6_13), làm đầu Đợt 2 | tính vào Đợt 2 |
+| 2 | 0.8 RX đổi + 0.8a khung mới RG (dạng mở lại): trả lời lại ra toàn Không thì HẠ TỪNG BẬC (người dùng chốt 2026-12-10, R16.4): đang chỉ đi bộ → "Khăn chuyển chủ sang chế độ nhẹ" (như đã xác nhận bác sĩ, kèm tấm G/K nếu có); đang chế độ nhẹ → "Chủ vẫn ở chế độ nhẹ" kèm điều kiện ra (R17.23); lý do chỉ đi bộ khác còn lại thì giữ (R17.7). Nút "Xong" về màn gốc | 0,15 |
 | 1 | Đã dựng: 0.8 RX, MW; 0.8a T, U, UJ, VH, D, DB, GB, DS, DC, EP, DP, SW, SC, RE, RV, RB, RM, RS, RT, RU, RH, RJ; 1.1 YL, HS, YP, HP, HB, PD, YC; 1.7 V, WP; 5.1 I; 5.7 IB, IP, IQ, JP, IO, IC; 6.1 GL, SL, NX, NC, EA, PE, PG, PH, HH, PR, PX; sửa chữ ở mọi màn của Đợt 1 | đã làm |
 | 3 | 1.1 E cho người ở trạng thái Y; 5.1 A, I (phép lúc chỉ đi bộ) và 6.3 M mới; 1.4g P (K2 "có mảnh" cho các cửa của 1.4b) | khoảng 0,25 (chưa cộng vào bảng Đợt ở trên và Tóm tắt) |
 

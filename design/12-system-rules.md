@@ -612,7 +612,7 @@ Ngày: 2026-12-06. Sửa lần 5: 2026-12-09 (mục 22). **Từ 2026-12-06 đây
   Câu hỏi hằng tuần của tuần "chỉ đi bộ" (R17.10) không phải màn tự hiện và không phải dải: nó là một thẻ trong thẻ đi bộ ở 1.1 và một ô trong thẻ chờ ở 5.7, nên không chiếm suất nào ở trên. [lần 5 (L22)]
 - **R16.3** 1.5 là một bước riêng: chạm một lần rồi tự sang. Sửa câu trả lời được ở 1.6 hoặc 4.3. [CLAUDE, F44]
 - **R16.4** Nút lùi về màn vừa rời. Màn onboarding mở lại từ mục Tôi thì không có thanh tiến độ, nút cuối "Xong" về màn gốc. [F25, F24]
-  - 0.8 mở lại ("Trả lời lại"): nhóm không đổi, hoặc ra toàn Không, thì "Xong" về màn gốc. Nhóm đổi thì nút cuối là "Tiếp", sang dạng mở lại của biến thể 0.8a tương ứng (RE, RV, RB, RM, RS, RT, RU, RH, RJ), để chủ được báo và được chọn như lúc onboarding; nút cuối của 0.8a mới là "Xong" về màn gốc. [lần 5 (L-03)]
+  - 0.8 mở lại ("Trả lời lại"): nhóm không đổi thì "Xong" về màn gốc. Ra toàn Không mà chủ đang chỉ đi bộ hoặc ở chế độ nhẹ do sàng lọc thì HẠ TỪNG BẬC (người dùng chốt 2026-12-10): đang chỉ đi bộ thì sang chế độ nhẹ, như đã xác nhận bác sĩ (R17.8); đang ở chế độ nhẹ thì vẫn ở chế độ nhẹ, ra theo R17.23, R17.24. Không ai về thẳng bài thường chỉ vì trả lời lại. Nút cuối là "Tiếp" sang một khung báo kết quả ở dạng mở lại (Đợt 2), rồi "Xong" về màn gốc. Lý do chỉ đi bộ khác còn lại (sau sinh, mổ, sản khoa) vẫn giữ theo R17.7 (bên chặt hơn thắng). Nhóm đổi thì nút cuối là "Tiếp", sang dạng mở lại của biến thể 0.8a tương ứng (RE, RV, RB, RM, RS, RT, RU, RH, RJ), để chủ được báo và được chọn như lúc onboarding; nút cuối của 0.8a mới là "Xong" về màn gốc. [lần 5 (L-03)]
   - Màn xác nhận mở từ câu hỏi hằng tuần ("Rồi" ở 1.1) hoặc từ nút ở 5.7 thì đã chọn sẵn câu trả lời đó, nút Xong bấm được ngay, và có nút lùi về màn vừa rời, để bấm nhầm thì lùi lại được, không phải khai sai (6.1 PR; 6.1 PH cũng có nút lùi). [lần 5 (N-03)]
 - **R16.5** Tấm trượt lưu ngay khi bấm xác nhận. Riêng 5.3 có nút Lưu, và 4.3 có nút "Lưu thay đổi". [CLAUDE, TONG-HOP mục 5]
 - **R16.6** Kiểm số nhập: [F12, F22]
@@ -1051,7 +1051,7 @@ Mọi số dưới đây nằm trong file cấu hình và được chỉnh sau v
 | Mang bầu: bỏ bài nằm ngửa | từ tuần 13 | R17.13 |
 | Sau sinh | sinh thường chỉ đi bộ dưới 6 tuần (app đếm từ số tuần chủ nhập); chế độ nhẹ tới ít nhất 12 tuần; bụng hở sau 8 tuần thì đi khám; dòng dấu hiệu sau sinh hiện tới 12 tháng sau sinh | R17.14 |
 | Mốc tuổi có mặc định riêng | 65 | R17.16 |
-| Tuần "chỉ đi bộ" phải trả lời câu hỏi hằng tuần | từ tuần liền thứ 3; sau sinh thường: từ ngày qua mốc 6 tuần | R17.10, R17.14 |
+| Tuần "chỉ đi bộ" phải trả lời câu hỏi hằng tuần | từ tuần liền thứ 3; sau sinh thường: thẻ hiện từ ngày qua mốc 6 tuần, phải trả lời từ Thứ Hai sau mốc (tuần chứa mốc vẫn được che) | R17.10, R17.14 |
 | Chế độ nhẹ: gợi ý lời hứa | khoảng 3 buổi tạ/tuần (không phải trần) | R17.18 |
 | Chế độ nhẹ: số lần, số lần dư | 10–15 lần; còn ít nhất 4 lần | R17.19 |
 | Chế độ nhẹ: set, nghỉ, thời lượng | 1–2 set trong 2 tuần đầu rồi 2–3; nghỉ 2–3 phút; tạ tối đa 45 phút (60 cả buổi); thả lỏng 5 phút | R17.19 |
@@ -1122,8 +1122,8 @@ Những luật ghi `[mới]` ở trên. Người dùng xem lại; muốn khác t
 
 | Chỗ | Bản dựng đang làm | Còn hở |
 |---|---|---|
-| Trả lời lại 0.8 ra toàn Không (R16.4, R17.11), ví dụ người đang chỉ đi bộ hay ở chế độ nhẹ do sàng lọc | "Xong" về thẳng 5.7, không qua 0.8a, không có màn nào báo kết quả | Chưa nguồn nào nói người đó ra khỏi trạng thái cũ thế nào: ra ngay, hay vẫn qua xác nhận bác sĩ (R17.24) và 2 tuần chuyển tiếp (R17.25). Chờ người dùng chọn. Riêng đường "Tôi không còn mang bầu" đã có luật (R17.13, L24) |
-| Ngày bắt đầu câu hỏi tuần của sau sinh thường (R17.10, R17.14) | RULES-WORDING ghi "bắt đầu từ ngày qua mốc 6 tuần", mẫu là mốc Thứ Tư 9/12 và thẻ đầu ở Hôm nay Thứ Hai 14/12; bản dựng chỉ đếm tuần nguyên (`data_all.born_weeks`) | Chưa rõ tuần chứa mốc (mẫu: 7–13/12) có câu hỏi không, nên chưa rõ tuần đó có phải trả lời mới được che (R17.10). Chờ người dùng chọn: hỏi ngay từ ngày qua mốc, hay từ Thứ Hai sau mốc |
+| Trả lời lại 0.8 ra toàn Không (R16.4, R17.11) | ĐÃ CHỐT 2026-12-10: hạ từng bậc (xem R16.4). Khung báo kết quả vẽ ở Đợt 2 | Không còn hở |
+| Ngày bắt đầu câu hỏi tuần của sau sinh thường (R17.10, R17.14) | ĐÃ CHỐT 2026-12-10 (Claude, theo hướng nhẹ cho chủ): thẻ hiện từ ngày qua mốc 6 tuần; tuần chứa mốc vẫn được che dù chưa trả lời; từ Thứ Hai sau mốc phải trả lời mới được che. Mẫu 1.1 HP (Thứ Hai 14/12) khớp | Không còn hở |
 | Dòng Sức khoẻ ở 5.1 khi chỉ đi bộ (R17.8, L-17) | Khung 5.1 I chỉ vẽ lời của nhóm đỏ ("Đang chờ hỏi bác sĩ · đi bộ nhẹ"); lời của mang bầu, sau sinh, sau nhóm sản khoa chỉ ghi trong chú thích | Lời đã có trong luật (chữ chờ ở R17.8); chỉ thiếu khung vẽ. Vẽ ở Đợt 3, cùng việc 5.1 I còn mời "Xin nghỉ có phép" (SCREEN-CHANGES) |
 
 
