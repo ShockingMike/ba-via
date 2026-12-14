@@ -187,6 +187,32 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .more i{display:block;font:700 11px/1 var(--body);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--mint-deep);margin-bottom:6px}
 .w6 .opt .more b{display:inline;padding:0;font:700 15px/1.5 var(--body);color:var(--ink)}
 .goals .opt b{padding-right:0}
+/* Đợt 2 (R17.39, R17.41, R17.44): "Đã tập" opens the lay-off question in a box joined under its card (a second question about the same
+   card, never a new screen); the other card folds to one slim row so everything stays above the button. Before a level is picked the
+   "Đã tập" card carries one small line for people who stopped long ago (Z). */
+.lv .hint6{display:block;margin-top:6px;font:500 13px/1.35 var(--body);color:var(--ink-2);text-wrap:balance}      /* FABLE V-21: not a link */
+.lv.off{gap:8px}
+.lv.off .opt:not(.sel){min-height:48px;padding:6px 16px 6px 14px}
+.lv.off .opt:not(.sel) img{width:34px;height:34px}
+.lv.off .opt:not(.sel) small{display:none}
+.lv.off .opt.sel{min-height:0;padding:9px 16px 9px 14px;border-radius:22px 22px 0 0}
+.lv.off .opt.sel img{width:44px;height:44px}
+/* fix round 1 (FABLE V-08): while the lay-off list is open the companion and the gap above the button give up some height */
+.w6.lay6 .ask{height:160px}
+.w6.lay6 .panel{padding-top:8px}
+.lv.off .opt.sel .more{display:none}
+.off6{margin-top:-10px;padding:2px 12px 12px;border-radius:0 0 22px 22px;background:var(--mint-soft);box-shadow:0 0 0 2.5px var(--mint) inset;clip-path:inset(0 0 -4px 0)}
+.off6 .ql{margin:0 0 9px;padding-top:11px;box-shadow:0 -1.5px 0 rgba(34,184,169,.35);font:700 15px/1.35 var(--body);color:var(--ink)}
+.off6 .og{display:grid;gap:5px}
+.off6 .og button{position:relative;display:flex;align-items:center;min-height:38px;padding:6px 32px 6px 12px;border-radius:14px;background:#fff;box-shadow:0 0 0 1.5px var(--line) inset;font:700 13.5px/1.25 var(--body);color:var(--ink);text-align:left;white-space:nowrap}
+.off6 .og button .bdg{position:absolute;right:10px;top:50%;margin-top:-9px;width:18px;height:18px;border-radius:50%;background:transparent;box-shadow:0 0 0 2px #D9CFBF inset;display:grid;place-items:center}
+.off6 .og button .bdg svg{width:9px;height:9px;opacity:0}
+.off6 .og button.sel{background:#fff;box-shadow:0 0 0 2.5px var(--mint) inset}
+.off6 .og button.sel .bdg{background:var(--mint);box-shadow:none}
+.off6 .og button.sel .bdg svg{opacity:1}
+.off6 .on6{margin:9px 0 0;font:500 14px/1.45 var(--body);color:var(--ink-2);text-wrap:pretty}
+.off6 .on6 b{color:var(--ink);font-weight:700}
+.off6 .on6:empty{display:none}
 .w6 .panel{margin-top:auto;padding-top:14px;padding-bottom:28px}
 @media (prefers-reduced-motion:reduce){.nodding,.w6.moved .view{animation:none}.w6 .opt img{transition:none}}
 
@@ -255,7 +281,7 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     </div></div></div>
   </section>
   <section class="unit" id="uL">
-    <p class="cap">Bước 2 · giảm mỡ, mới tập</p>
+    <p class="cap">Bước 2 · giảm mỡ, mới tập · thẻ nói giai đoạn học kỹ thuật trong một câu: ít nhất 4 tuần và 8 buổi (tuần có tập), mỗi set 8–12 lần, chưa đủ thì Khăn kéo dài thêm; câu sau là phần sau của mục tiêu (V-14). Từ 65 tuổi (tuổi hỏi ở 0.5): khung LS. Người vào chế độ nhẹ ở 0.8, sau màn này, cũng 8 tuần và 12 buổi: 6.8 L (R17.41, L-10, chờ D16)</p>
     <div class="phone"><div class="fit"><div class="screen w6" data-who="Khăn" data-step="2">
       <div class="status"><span>17:47</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
       <div class="pad topbar"><button class="roundbtn" aria-label="Quay lại"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button><div class="k8" role="progressbar" aria-label="Tiến độ bắt đầu: chặng 2 trên 3, Về chủ" aria-valuenow="44" aria-valuemin="0" aria-valuemax="100"><span class="k8l"><b>Về chủ</b> · chặng 2/3</span><span class="k8s"><i style="width:100%"></i></span><span class="k8s"><i style="width:33%"></i></span><span class="k8s"><i style="width:0%"></i></span></div></div>
@@ -271,8 +297,8 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     </div></div></div>
   </section>
   <section class="unit" id="uO">
-    <p class="cap">Bước 2 · sức mạnh, đã tập</p>
-    <div class="phone"><div class="fit"><div class="screen w6" data-who="Khăn" data-step="2">
+    <p class="cap">Bước 2 · sức mạnh, đã tập · thẻ Đã tập mở thêm câu Lần gần nhất chủ tập đều là khi nào? bốn lựa chọn theo các dòng của bảng vắng lâu, xếp dọc mỗi dòng một ý như 5.2 EQ (V-08); thẻ Mới tập, thẻ Đã tập và Khăn thu nhỏ lại cho vừa; chưa trả lời câu này thì nút Tiếp tắt (R17.39, R17.44, R17.41, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w6" data-who="Khăn" data-step="2" data-off="-1">
       <div class="status"><span>17:47</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
       <div class="pad topbar"><button class="roundbtn" aria-label="Quay lại"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button><div class="k8" role="progressbar" aria-label="Tiến độ bắt đầu: chặng 2 trên 3, Về chủ" aria-valuenow="44" aria-valuemin="0" aria-valuemax="100"><span class="k8l"><b>Về chủ</b> · chặng 2/3</span><span class="k8s"><i style="width:100%"></i></span><span class="k8s"><i style="width:33%"></i></span><span class="k8s"><i style="width:0%"></i></span></div></div>
       <div class="hd6"><h2 class="q1">Chủ tập để làm gì?</h2><h2 class="q2">Chủ tập tạ bao lâu rồi?</h2></div>
@@ -287,7 +313,7 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     </div></div></div>
   </section>
   <section class="unit" id="uZ">
-    <p class="cap">Bước 2 · chưa chọn</p>
+    <p class="cap">Bước 2 · chưa chọn · thẻ Đã tập có thêm dòng nhỏ chữ xám, không bấm được (V-21): Nghỉ lâu rồi? Chọn Mới tập cũng được. (R17.39, R17.41)</p>
     <div class="phone"><div class="fit"><div class="screen w6" data-who="Khăn" data-step="2">
       <div class="status"><span>17:47</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
       <div class="pad topbar"><button class="roundbtn" aria-label="Quay lại"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button><div class="k8" role="progressbar" aria-label="Tiến độ bắt đầu: chặng 2 trên 3, Về chủ" aria-valuenow="44" aria-valuemin="0" aria-valuemax="100"><span class="k8l"><b>Về chủ</b> · chặng 2/3</span><span class="k8s"><i style="width:100%"></i></span><span class="k8s"><i style="width:33%"></i></span><span class="k8s"><i style="width:0%"></i></span></div></div>
@@ -302,10 +328,59 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
       <div class="home"></div>
     </div></div></div>
   </section>
+  <section class="unit" id="uP">
+    <p class="cap">Đã tập, nghỉ 2–6 tháng · lần đầu gặp mỗi bài chính, Khăn hỏi mức cũ rồi cho bắt đầu ở khoảng một nửa (dòng 57–180 ngày); ví dụ Minh khai squat ôm tạ 22,5 kg thì bắt đầu 10 kg. Nghỉ dưới 2 tháng: vào thẳng bài, bắt đầu thấp hơn mức khai một nấc (20 kg), buổi đầu dừng khi còn làm nổi 3 lần nữa. Khăn mặt ghi sổ như khung Z, không còn mặt ngạc nhiên (V-21) (R17.39, R17.44, R17.41, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w6" data-who="Khăn" data-step="2" data-off="1">
+      <div class="status"><span>17:47</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar"><button class="roundbtn" aria-label="Quay lại"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button><div class="k8" role="progressbar" aria-label="Tiến độ bắt đầu: chặng 2 trên 3, Về chủ" aria-valuenow="44" aria-valuemin="0" aria-valuemax="100"><span class="k8l"><b>Về chủ</b> · chặng 2/3</span><span class="k8s"><i style="width:100%"></i></span><span class="k8s"><i style="width:33%"></i></span><span class="k8s"><i style="width:0%"></i></span></div></div>
+      <div class="hd6"><h2 class="q1">Chủ tập để làm gì?</h2><h2 class="q2">Chủ tập tạ bao lâu rồi?</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:657/682"><img data-m="ask" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn Mây cầm sổ tay"><img data-m="ask2" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="nod" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="2" alt=""><img data-m="fat" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="3" alt=""><img data-m="muscle" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="4" alt=""><img data-m="power" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="5" alt=""><img data-m="health" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="6" alt=""><img data-m="new" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="7" alt=""><img data-m="old" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="8" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad form6">
+        <div class="view v1 goals" role="group" aria-label="Mục tiêu"><button class="opt" data-g="fat" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="9" alt=""><b>Giảm mỡ</b><small>Gọn hơn mà vẫn giữ cơ, giữ sức.</small></button><button class="opt" data-g="muscle" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="10" alt=""><b>Tăng cơ</b><small>Cơ đầy hơn, dáng rõ nét hơn.</small></button><button class="opt sel" data-g="power" aria-pressed="true"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="11" alt=""><b>Sức mạnh</b><small>Nâng được mức tạ nặng hơn.</small></button><button class="opt" data-g="health" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="12" alt=""><b>Khoẻ tổng quát</b><small>Khoẻ và dẻo dai cho việc hằng ngày.</small></button></div>
+        <div class="view v2"><div class="lv" role="group" aria-label="Trình độ"><button class="opt" data-l="new" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="13" alt=""><span class="tx"><b>Mới tập</b><small>Chưa tập, hoặc dưới 6 tháng</small></span><span class="more" aria-live="polite"></span></button><button class="opt sel" data-l="old" aria-pressed="true"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="14" alt=""><span class="tx"><b>Đã tập</b><small>Tập đều từ 6 tháng trở lên</small></span><span class="more" aria-live="polite"></span></button></div></div>
+      </div>
+      <div class="pad panel"><button class="btn-main">Tiếp</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uQ">
+    <p class="cap">Đã tập, nghỉ 6 tháng tới 2 năm · Khăn coi như mới tập lại: dò mức từ nhẹ, học kỹ thuật rút gọn còn 4 buổi. Chọn Nghỉ hơn 2 năm thì chủ học kỹ thuật đủ như người mới và Khăn tự ghi chủ là Mới tập (mốc 2 năm: chờ D16). Khăn mặt ghi sổ như khung Z (V-21) (R17.39, R17.44, R17.41, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w6" data-who="Khăn" data-step="2" data-off="2">
+      <div class="status"><span>17:47</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar"><button class="roundbtn" aria-label="Quay lại"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button><div class="k8" role="progressbar" aria-label="Tiến độ bắt đầu: chặng 2 trên 3, Về chủ" aria-valuenow="44" aria-valuemin="0" aria-valuemax="100"><span class="k8l"><b>Về chủ</b> · chặng 2/3</span><span class="k8s"><i style="width:100%"></i></span><span class="k8s"><i style="width:33%"></i></span><span class="k8s"><i style="width:0%"></i></span></div></div>
+      <div class="hd6"><h2 class="q1">Chủ tập để làm gì?</h2><h2 class="q2">Chủ tập tạ bao lâu rồi?</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:657/682"><img data-m="ask" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn Mây cầm sổ tay"><img data-m="ask2" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="nod" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="2" alt=""><img data-m="fat" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="3" alt=""><img data-m="muscle" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="4" alt=""><img data-m="power" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="5" alt=""><img data-m="health" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="6" alt=""><img data-m="new" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="7" alt=""><img data-m="old" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="8" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad form6">
+        <div class="view v1 goals" role="group" aria-label="Mục tiêu"><button class="opt" data-g="fat" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="9" alt=""><b>Giảm mỡ</b><small>Gọn hơn mà vẫn giữ cơ, giữ sức.</small></button><button class="opt" data-g="muscle" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="10" alt=""><b>Tăng cơ</b><small>Cơ đầy hơn, dáng rõ nét hơn.</small></button><button class="opt sel" data-g="power" aria-pressed="true"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="11" alt=""><b>Sức mạnh</b><small>Nâng được mức tạ nặng hơn.</small></button><button class="opt" data-g="health" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="12" alt=""><b>Khoẻ tổng quát</b><small>Khoẻ và dẻo dai cho việc hằng ngày.</small></button></div>
+        <div class="view v2"><div class="lv" role="group" aria-label="Trình độ"><button class="opt" data-l="new" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="13" alt=""><span class="tx"><b>Mới tập</b><small>Chưa tập, hoặc dưới 6 tháng</small></span><span class="more" aria-live="polite"></span></button><button class="opt sel" data-l="old" aria-pressed="true"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="14" alt=""><span class="tx"><b>Đã tập</b><small>Tập đều từ 6 tháng trở lên</small></span><span class="more" aria-live="polite"></span></button></div></div>
+      </div>
+      <div class="pad panel"><button class="btn-main">Tiếp</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uLS">
+    <p class="cap">Mới · bước 2, chủ từ 65 tuổi (Nam 67, tuổi hỏi ở 0.5), khoẻ tổng quát, mới tập · như khung L, giai đoạn học kỹ thuật dài hơn: ít nhất 8 tuần và 12 buổi, mỗi set 8–12 lần; câu sau theo mục tiêu (R17.41, L-10, V-14, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w6" data-who="Khăn" data-step="2" data-age="67">
+      <div class="status"><span>17:47</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar"><button class="roundbtn" aria-label="Quay lại"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button><div class="k8" role="progressbar" aria-label="Tiến độ bắt đầu: chặng 2 trên 3, Về chủ" aria-valuenow="44" aria-valuemin="0" aria-valuemax="100"><span class="k8l"><b>Về chủ</b> · chặng 2/3</span><span class="k8s"><i style="width:100%"></i></span><span class="k8s"><i style="width:33%"></i></span><span class="k8s"><i style="width:0%"></i></span></div></div>
+      <div class="hd6"><h2 class="q1">Chủ tập để làm gì?</h2><h2 class="q2">Chủ tập tạ bao lâu rồi?</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:657/682"><img data-m="ask" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn Mây cầm sổ tay"><img data-m="ask2" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="nod" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="2" alt=""><img data-m="fat" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="3" alt=""><img data-m="muscle" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="4" alt=""><img data-m="power" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="5" alt=""><img data-m="health" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="6" alt=""><img data-m="new" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="7" alt=""><img data-m="old" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="8" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad form6">
+        <div class="view v1 goals" role="group" aria-label="Mục tiêu"><button class="opt" data-g="fat" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="9" alt=""><b>Giảm mỡ</b><small>Gọn hơn mà vẫn giữ cơ, giữ sức.</small></button><button class="opt" data-g="muscle" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="10" alt=""><b>Tăng cơ</b><small>Cơ đầy hơn, dáng rõ nét hơn.</small></button><button class="opt" data-g="power" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="11" alt=""><b>Sức mạnh</b><small>Nâng được mức tạ nặng hơn.</small></button><button class="opt sel" data-g="health" aria-pressed="true"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="12" alt=""><b>Khoẻ tổng quát</b><small>Khoẻ và dẻo dai cho việc hằng ngày.</small></button></div>
+        <div class="view v2"><div class="lv" role="group" aria-label="Trình độ"><button class="opt sel" data-l="new" aria-pressed="true"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="13" alt=""><span class="tx"><b>Mới tập</b><small>Chưa tập, hoặc dưới 6 tháng</small></span><span class="more" aria-live="polite"></span></button><button class="opt" data-l="old" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="14" alt=""><span class="tx"><b>Đã tập</b><small>Tập đều từ 6 tháng trở lên</small></span><span class="more" aria-live="polite"></span></button></div></div>
+      </div>
+      <div class="pad panel"><button class="btn-main">Tiếp</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <script>(function(){var m={};document.querySelectorAll('img[data-dsrc]').forEach(function(i){m[i.dataset.dsrc]=i.getAttribute('src')});document.querySelectorAll('img[data-dref]').forEach(function(i){i.src=m[i.dataset.dref]})})()</script><script>window.TN06={"tech": ["Học kỹ thuật trước:", "ít nhất 4 tuần và 8 buổi, mỗi set 8–12 lần."], "tech65": ["Học kỹ thuật trước:", "ít nhất 8 tuần và 12 buổi, mỗi set 8–12 lần."], "layoffQ": "Lần gần nhất chủ tập đều là khi nào?", "layoff": ["Vẫn đang tập, hoặc nghỉ dưới 2 tháng", "Nghỉ 2–6 tháng", "Nghỉ 6 tháng tới 2 năm", "Nghỉ hơn 2 năm"], "notes": ["<b>Vào thẳng bài:</b> {now} Khăn hỏi mức gần đây rồi cho bắt đầu thấp hơn một nấc.", "Lần đầu gặp mỗi bài chính, Khăn hỏi mức cũ rồi cho bắt đầu ở khoảng một nửa. Ví dụ chủ khai 22,5 kg thì bắt đầu ở 10 kg.", "Nghỉ lâu rồi thì Khăn coi như mới tập lại: dò mức từ nhẹ. <b>Học kỹ thuật rút gọn còn 4 buổi.</b>", "Nghỉ lâu rồi thì Khăn coi như mới tập lại: dò mức từ nhẹ. <b>Chủ học kỹ thuật đủ như người mới tập</b>, Khăn ghi chủ là Mới tập."], "ck": "<svg width=\"9\" height=\"9\" viewBox=\"0 0 12 12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.800\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2.5 6.5l2.5 2.500 4.500-5.500\"/></svg>", "hint": "Nghỉ lâu rồi? Chọn Mới tập cũng được."};</script>
   </div>
 </main>
 
-<script>(function(){var m={};document.querySelectorAll('img[data-dsrc]').forEach(function(i){m[i.dataset.dsrc]=i.getAttribute('src')});document.querySelectorAll('img[data-dref]').forEach(function(i){i.src=m[i.dataset.dref]})})()</script><script>
+<script>
 (function(){
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   function fit(){document.querySelectorAll('.fit').forEach(function(f){var s=f.firstElementChild,k=Math.min(1,f.clientWidth/390);s.style.transform=k<1?'scale('+k+')':'';f.style.height=(844*k)+'px'})}
@@ -314,16 +389,30 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
   /* per goal: what the companion says (what it will DO, never a verdict), and what the goal changes in the training
      (research/01-programming.md, table 2.2 and the per-goal adjustments in 3.4) */
   var G={
-    fat:{name:'Giảm mỡ',say:'Giảm mỡ. {who} giữ sức cho chủ trong lúc giảm.',after:'vẫn giữ mức tạ, thêm ngày đi bộ.',now:'giữ mức tạ, thêm ngày đi bộ.'},
+    fat:{name:'Giảm mỡ',say:'Giảm mỡ. {who} giữ sức cho chủ trong lúc giảm.',after:'giữ mức tạ, thêm ngày đi bộ.',now:'giữ mức tạ, thêm ngày đi bộ.'},
     muscle:{name:'Tăng cơ',say:'Tăng cơ. {who} lo đủ bài cho từng nhóm cơ.',after:'mỗi set 6–10 lần, thêm bài riêng cho tay và vai.',now:'mỗi set 6–10 lần, thêm bài riêng cho tay và vai.'},
     power:{name:'Sức mạnh',say:'Sức mạnh. {who} lên tạ đều tay cho chủ.',after:'bài chính nặng hơn, ít lần hơn, nghỉ lâu hơn.',now:'bài chính 3–6 lần, nghỉ 3–5 phút.'},
     health:{name:'Khoẻ tổng quát',say:'Khoẻ tổng quát. {who} giữ nhịp vừa sức.',after:'giữ nhịp nhẹ nhàng, mỗi bài 2 set.',now:'nhịp nhẹ nhàng, mỗi set <span style="white-space:nowrap">8–12 lần</span>, mỗi bài 2 set.'}
   };
+  /* Đợt 2: strings written by build067.py (the technique line R17.41: [bold head, rest], tech65 from 65 years (L-10); LAYOFF_Q /
+     LAYOFF_OPTS R17.39, the lay-off notes R17.39 / R17.44) */
+  var T6=window.TN06||{},esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
   var PCT={1:66,2:70};
   document.querySelectorAll('.screen.w6').forEach(function(sc){
     var q=function(s){return sc.querySelector(s)},say=q('.bubble'),cta=q('.btn-main'),ts=q('.toast'),v=q('.ask .v'),who=sc.dataset.who,
         bar=q('.prog'),back=q('.topbar .roundbtn'),
-        goals=[].slice.call(sc.querySelectorAll('[data-g]')),lvs=[].slice.call(sc.querySelectorAll('[data-l]')),faces=[].slice.call(v.querySelectorAll('img')),first=true,t;
+        goals=[].slice.call(sc.querySelectorAll('[data-g]')),lvs=[].slice.call(sc.querySelectorAll('[data-l]')),faces=[].slice.call(v.querySelectorAll('img')),first=true,t,
+        lvBox=q('.lv'),oldCard=q('[data-l="old"]'),off=sc.dataset.off===undefined?-1:+sc.dataset.off,offBox=null,hint=null,
+        old65=+(sc.dataset.age||0)>=65;     /* FABLE L-10: the age is asked at 0.5, before this screen */
+    /* the lay-off question (R17.39): a box joined under the picked "Đã tập" card; its answer picks the R17.44 row */
+    if(T6.layoff&&oldCard){
+      offBox=document.createElement('div');offBox.className='off6';offBox.hidden=true;
+      offBox.innerHTML='<p class="ql">'+esc(T6.layoffQ)+'</p><div class="og" role="group" aria-label="'+esc(T6.layoffQ)+'">'+T6.layoff.map(function(o,i){
+        return '<button data-o="'+i+'" aria-pressed="false"><span class="bdg">'+(T6.ck||'')+'</span>'+esc(o)+'</button>'}).join('')+'</div><p class="on6" aria-live="polite"></p>';
+      oldCard.parentNode.insertBefore(offBox,oldCard.nextSibling);
+      hint=document.createElement('span');hint.className='hint6';hint.textContent=T6.hint;oldCard.querySelector('.tx').appendChild(hint);
+      [].forEach.call(offBox.querySelectorAll('[data-o]'),function(b){b.addEventListener('click',function(){off=+b.dataset.o;first=false;render(false)})});
+    }
     function step(){return +sc.dataset.step}
     function mood(m){faces.forEach(function(f){f.classList.toggle('on',f.dataset.m===m)})}
     function picked(list){return list.filter(function(b){return b.classList.contains('sel')})[0]}
@@ -333,14 +422,23 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
       if(st===1){
         rest=gk||'ask';
         line=gk?G[gk].say.replace('{who}',who):'Chủ chọn một mục, '+who+' ghi vào sổ.';
-        cta.disabled=!g;
+        cta.disabled=!g;sc.classList.remove('lay6');
       }else{
         rest=lk||'ask2';      /* the second question gets its own asking face, not a copy of step 1 */
-        line=lk==='new'?'Mới tập thì '+who+' tập cùng chủ từ đầu, chậm mà chắc.':lk==='old'?'Ồ, chủ tập lâu rồi! '+who+' vào bài luôn nhé.':(gk?G[gk].name+', '+who+' ghi rồi. Còn câu này nữa thôi.':'Còn câu này nữa thôi, chủ nhé.');
-        if(lk==='new')nt='<span><b>4 tuần đầu</b> chủ tập kỹ thuật, mỗi set <span style="white-space:nowrap">8–12 lần</span>. '+(gk?'<b>Sau đó:</b> '+G[gk].after:'Sau đó vào bài theo mục tiêu.')+'</span>';
+        if(lk==='old'&&off>=1)rest='ask2';   /* FABLE V-21: after "nghỉ 2 tháng trở lên" (Khăn ghi rồi ...) Z's notebook face, not the surprise */
+        line=lk==='new'?'Mới tập thì '+who+' tập cùng chủ từ đầu, chậm mà chắc.':lk==='old'?(off<0?'Ồ, chủ tập lâu rồi! '+who+' hỏi thêm một ý nhé.':off===0?'Ồ, chủ tập lâu rồi! '+who+' vào bài luôn nhé.':who+' ghi rồi. Mình bắt đầu vừa sức nhé.'):(gk?G[gk].name+', '+who+' ghi rồi. Còn câu này nữa thôi.':'Còn câu này nữa thôi, chủ nhé.');
+        /* R17.41: the technique phase is "at least 4 training weeks AND 8 sessions" (from 65: 8 and 12), extended until both are met;
+           fix round 1 (FABLE V-14): one sentence for it, one for after it */
+        if(lk==='new'){var tc=old65&&T6.tech65?T6.tech65:T6.tech;
+          nt='<span>'+(tc?'<b>'+esc(tc[0])+'</b> '+esc(tc[1]).replace('8–12 lần','<span style="white-space:nowrap">8–12 lần</span>')+' ':'<b>4 tuần đầu</b> chủ tập kỹ thuật. ')+(gk?'<b>Sau đó:</b> '+G[gk].after:'Sau đó vào bài theo mục tiêu.')+'</span>'}
         else if(lk==='old')nt='<span>'+(gk?'<b>Vào thẳng bài:</b> '+G[gk].now:'Chủ vào thẳng bài theo mục tiêu.')+'</span>';
         lvs.forEach(function(b){b.querySelector('.more').innerHTML=b===l?'<i>Bài của chủ</i>'+nt:''});
-        cta.disabled=!l;
+        if(offBox){
+          var open=lk==='old';offBox.hidden=!open;lvBox.classList.toggle('off',open);sc.classList.toggle('lay6',open);hint.hidden=!!lk;
+          [].forEach.call(offBox.querySelectorAll('[data-o]'),function(b){var on=+b.dataset.o===off;b.classList.toggle('sel',on);b.setAttribute('aria-pressed',on?'true':'false')});
+          offBox.querySelector('.on6').innerHTML=open&&off>=0?T6.notes[off].replace('{now}',gk?G[gk].now:'bài theo mục tiêu.'):'';
+        }
+        cta.disabled=!l||(lk==='old'&&offBox&&off<0);
       }
       if(say.textContent!==line){say.textContent=line;if(!first&&!reduce&&say.animate)say.animate([{transform:'scale(.94)',opacity:.4},{transform:'none',opacity:1}],{duration:240,easing:'cubic-bezier(.23,1,.32,1)'})}
       clearTimeout(t);
@@ -353,7 +451,8 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     function wire(list){list.forEach(function(b){b.addEventListener('click',function(){
       list.forEach(function(x){x.classList.toggle('sel',x===b);x.setAttribute('aria-pressed',x===b?'true':'false')});first=false;render(true)})})}
     wire(goals);wire(lvs);
-    cta.addEventListener('click',function(){if(step()===1)go(2);else toast(ts,'Bản mẫu: sang 0.7.')});
+    cta.addEventListener('click',function(){if(step()===1){go(2);return}
+      var l=picked(lvs);toast(ts,l&&l.dataset.l==='old'&&off===3?'Bản mẫu: sang 0.7 (nghỉ hơn 2 năm: Khăn ghi chủ là Mới tập).':'Bản mẫu: sang 0.7.')});
     back.addEventListener('click',function(){if(step()===2)go(1);else toast(ts,'Bản mẫu: về 0.5.')});
     render(false);
   });

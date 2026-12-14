@@ -402,40 +402,67 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .k68{font-size:12.5px!important}
 .bg68{display:block;margin-top:6px;font:800 20px/1.2 var(--display)}
 .w68 .dock6 .linkbtn{margin-top:2px}
+.ch68 .rw68:last-child{box-shadow:none}
+.nw68{white-space:nowrap;text-wrap:nowrap}
+.w68 .rw68.tx .k9{margin:2px 0 4px}
 
+
+/* ---------- shared parts K2–K13 (design/screen-shared-src/kparts.py, SCREEN-CHANGES §2) ---------- */
+:root{--warn:#A85F00;--warn-line:#F0AC20;--warn-soft:#FFF4DA}
+.k2{display:flex;align-items:center;gap:8px;margin:8px 0 0;font:700 14px/1.3 var(--body);color:var(--ink)}
+.k2 i{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--mint)}
+.k2.no i{background:var(--ink-3)}
+.k3{display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:12px;background:var(--chip);box-shadow:0 0 0 1.5px var(--line) inset;font:700 12px/1 var(--body);color:var(--ink-2);white-space:nowrap}
+.k5{display:flex;align-items:center;gap:10px;padding:6px 6px 6px 12px;border-radius:14px;background:var(--warn-soft);box-shadow:0 0 0 1.5px var(--warn-line) inset;font:600 13px/1.3 var(--body);color:var(--warn)}
+.k5 span{flex:1}
+.k5go{flex:none;height:40px;padding:0 14px;border-radius:12px;background:#fff;box-shadow:0 0 0 1.5px var(--warn-line) inset;font:800 13.5px/1 var(--body);color:var(--warn)}
+.k8{flex:1;display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:6px;row-gap:6px;align-content:center}
+.k8l{grid-column:1/-1;font:600 12.5px/1 var(--body);color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.k8l b{font-weight:800;color:var(--ink)}
+.k8s{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.k8s i{display:block;height:100%;border-radius:4px;background:var(--mint);transition:width .35s var(--ease-out)}
+.k8.nolab .k8s{height:10px;border-radius:5px}
+.k9{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:11px;background:var(--mint-soft);font:700 12px/1 var(--body);color:var(--mint-deep);white-space:nowrap}
+.k11{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border-radius:16px;background:var(--card);box-shadow:var(--sh-card);text-align:left;color:var(--ink)}
+.k11b{flex:1;display:flex;flex-direction:column;gap:2px}
+.k11b b{font:800 15px/1.2 var(--display)}
+.k11b small{font:600 12.5px/1.2 var(--body);color:var(--ink-2)}
+.k13{display:flex;align-items:center;gap:10px}
+.k13 span{flex:1}
+.k13x{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:var(--ink-2)}
 </style>
 <main class="desk">
   <header class="intro">
     <h1>6.8 · Hết giai đoạn học kỹ thuật</h1>
-    <p>Màn toàn phần, hiện một lần ở 1.1 đầu tuần tập thứ 5 (tuần nghỉ có phép không tính). Ăn mừng nhẹ: Khăn dáng tự hào, ánh sáng dịu, không pháo giấy, không có món mới (spec không nêu món nào). Ba con số của 4 tuần đầu lấy từ data4x (12 buổi, 4 tuần liền, 18 kỷ lục). Điều thay đổi không đụng tới số lần: khoảng số lần giữ nguyên như buổi tập 1.3/1.4 và cột Hiện tại của 5.2 (bài chính 8–12, bài phụ 12–15, build kiểm tra); thay đổi là tạ tăng đều theo luật 4.4 và lời nhắc động tác ngắn lại (tạm).  Học kỹ thuật thêm 2 tuần: Khăn vẫn nhắc động tác ở mọi set, dài nhất 8 tuần. Về sau: gợi ý 4 buổi Trên, Dưới (sang 5.3), không bắt buộc. Mũ tốt nghiệp bằng nắp chai của spec chưa có hình.</p>
+    <p>Màn toàn phần, hiện một lần ở 1.1 khi xong giai đoạn học kỹ thuật: đủ 4 tuần có tập và 8 buổi tạ (từ 65 tuổi và ở chế độ nhẹ: 8 tuần và 12 buổi; tuần nghỉ có phép và tuần 0 buổi không tính, R17.41). Chưa đủ 8 buổi thì không hiện, không khen đã quen động tác. Ăn mừng nhẹ: Khăn dáng tự hào, ánh sáng dịu, không pháo giấy, không có món mới. Ba con số của 4 tuần đầu lấy từ data4x (12 buổi, 4 tuần liền, 18 kỷ lục). Điều thay đổi (research 01 mục 4.4): hai bài đầu buổi tăng tạ theo từng buổi khi chủ đủ số lần, trong khoảng số lần của mục tiêu (Sức mạnh 5–8, Tăng cơ và Giảm mỡ 6–10, Khoẻ tổng quát 8–12; khung A là Tăng cơ, khung D là Sức mạnh), và lời nhắc động tác ngắn lại (R17.3). Học kỹ thuật thêm 2 tuần: Khăn vẫn nhắc động tác ở mọi set; sau 8 tuần mà chưa đủ 8 buổi thì giữ nhịp học kỹ thuật tới buổi thứ 8. Về sau: gợi ý 4 buổi Trên, Dưới (sang 5.3), không bắt buộc. Mũ tốt nghiệp bằng nắp chai của spec chưa có hình. Người ở chế độ nhẹ: khung L (8 tuần có tập và 12 buổi; vẫn 10–15 lần mỗi set, không đếm kỷ lục). Chữ chờ D16.</p>
   </header>
   <div class="frames">
 
   <section class="unit" id="uA">
-    <p class="cap">Vừa mở · Thứ Hai 9/11 (tuần tập thứ 5; tuần 2/11 nghỉ có phép không tính): 4 tuần đầu xong, ăn mừng nhẹ; khung 8–12 lần chuyển sang khoảng của mục tiêu Tăng cơ (như 5.2)</p>
+    <p class="cap">Vừa mở · Thứ Hai 9/11 (tuần tập thứ 5; tuần 2/11 nghỉ có phép không tính): đủ 4 tuần có tập và 12 buổi (ít nhất 8; từ 65 tuổi hay ở chế độ nhẹ: 8 tuần và 12 buổi), ăn mừng nhẹ. Chưa đủ 8 buổi thì 6.8 không hiện, không khen đã quen động tác. Từ tuần này hai bài đầu buổi tăng tạ theo từng buổi khi chủ đủ số lần, trong khoảng số lần của mục tiêu Tăng cơ: 6–10 lần (research 01 mục 4.4); bỏ câu số lần giữ nguyên. Khoảng số lần là mục thứ ba cùng kiểu (Số lần mỗi set · Theo mục tiêu Tăng cơ: 6–10 lần.), mục cuối không có đường kẻ (V-10, V-17). Ở chế độ nhẹ: khung L. R17.41, R17.3; chờ D16</p>
     <div class="phone"><div class="fit"><div class="screen w6 w68" data-who="Khăn" >
       <div class="status"><span>07:30</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
       <div class="sc2">
       <div class="pad st68"><span class="glow"></span><span class="floor"></span><i class="fig6 f6-proud"></i><div class="bubble down bub68">Bốn tuần rồi! Khăn tự hào về chủ.</div></div>
       <div class="pad hh64"><small>Thứ Hai, 9 tháng 11</small><div class="big68"><b>4</b><span>tuần đầu<br>xong rồi</span></div><p class="sb68">12 buổi, 18 kỷ lục. Chủ đã quen động tác rồi.</p></div>
       <div class="pad"><div class="card ch68"><span class="caps">Từ tuần này</span>
-          <div class="rw68 tx"><b>Tạ lên theo từng buổi</b><small>Buổi nào mọi set chạm số lần trên cùng thì buổi sau Khăn lên một nấc tạ.</small></div>
+          <div class="rw68 tx"><b>Tạ lên theo từng buổi</b><small>Hai bài đầu buổi tăng tạ theo từng buổi khi chủ đủ số lần.</small></div>
           <div class="rw68 tx"><b>Nhắc động tác ngắn lại</b><small>Chủ quen tay rồi, Khăn chỉ nhắc ở set đầu mỗi bài.</small></div>
-          <p>Số lần mỗi set giữ nguyên: bài chính 8–12, bài phụ 12–15.</p></div></div></div>
+          <div class="rw68 tx"><b>Số lần mỗi set</b><small>Theo mục tiêu <span class="nw68">Tăng cơ</span>: 6–10 lần.</small></div></div></div></div>
       <div class="dock6"><button class="btn-main" data-go="1.1">Hiểu rồi</button><button class="linkbtn" data-ext>Học kỹ thuật thêm 2 tuần</button></div>
       <div class="toast" role="status"></div>
       <div class="home"></div>
     </div></div></div>
   </section>
   <section class="unit" id="uB">
-    <p class="cap">Chọn Học kỹ thuật thêm 2 tuần: giữ khung cũ, hết tuần thứ 6 hỏi lại, dài nhất 8 tuần</p>
+    <p class="cap">Chọn Học kỹ thuật thêm 2 tuần: giữ khung cũ, hết tuần thứ 6 hỏi lại. Bỏ câu Sau 8 tuần mà chưa đủ 8 buổi… vì 6.8 chỉ hiện khi đã đủ buổi (L-20); mục cuối không có đường kẻ (V-17). R17.41; chờ D16</p>
     <div class="phone"><div class="fit"><div class="screen w6 w68" data-who="Khăn" >
       <div class="status"><span>07:30</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
       <div class="sc2">
       <div class="pad st68"><span class="glow"></span><span class="floor"></span><i class="fig6 f6-note2"></i><div class="bubble down bub68">Thong thả, Khăn ghi lại rồi.</div></div>
       <div class="pad hh64"><small>Thứ Hai, 9 tháng 11</small><h2>Học kỹ thuật thêm 2 tuần</h2><p class="sb68">Chắc tay rồi tính tiếp, không vội.</p></div>
       <div class="pad"><div class="card ch68"><span class="caps">Thêm 2 tuần học kỹ thuật</span>
-          <div class="rw68 tx"><b>Khăn vẫn nhắc động tác ở mọi set</b><small>Tạ vẫn tăng theo cách cũ. Hết tuần thứ 6 Khăn hỏi lại; học kỹ thuật dài nhất 8 tuần.</small></div></div></div></div>
+          <div class="rw68 tx"><b>Khăn vẫn nhắc động tác ở mọi set</b><small>Tạ vẫn tăng theo cách cũ. Hết tuần thứ 6 Khăn hỏi lại.</small></div></div></div></div>
       <div class="dock6"><button class="btn-main" data-go="1.1">Về Hôm nay</button></div>
       <div class="toast" role="status"></div>
       <div class="home"></div>
@@ -452,6 +479,52 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
           <div class="wk68"><span class="dy68"><i class="b6-amber">T</i><small>T2</small></span><span class="dy68"><i class="b6-violet">D</i><small>T3</small></span><span class="dy68"><i class="em"></i><small>T4</small></span><span class="dy68"><i class="b6-amber">T</i><small>T5</small></span><span class="dy68"><i class="b6-violet">D</i><small>T6</small></span><span class="dy68"><i class="em"></i><small>T7</small></span><span class="dy68"><i class="em"></i><small>CN</small></span></div><p class="k68"><b>Trên</b> = ngực, lưng, vai, tay · <b>Dưới</b> = chân, mông</p>
           <p>Mỗi buổi tập một nửa người, nên mỗi chỗ vẫn được tập hai lần một tuần. Không bắt buộc: 3 buổi toàn thân vẫn tốt.</p></div></div></div>
       <div class="dock6"><button class="btn-main" data-go="5.3">Xem lịch 4 buổi</button><button class="linkbtn" data-go="1.1">Giữ 3 buổi</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uD">
+    <p class="cap">Mới · khung A theo mục tiêu khác (cùng dữ liệu, giả định mục tiêu Sức mạnh): mục Số lần mỗi set · Theo mục tiêu Sức mạnh: 5–8 lần. (V-10). Hai biến thể còn lại chỉ đổi dòng này: Giảm mỡ 6–10 lần, Khoẻ tổng quát 8–12 lần (Tăng cơ 6–10 lần là khung A). Mục tiêu Sức mạnh không có ở chế độ nhẹ (R17.20). R17.41; research 01 mục 4.4; chờ D16</p>
+    <div class="phone"><div class="fit"><div class="screen w6 w68" data-who="Khăn" >
+      <div class="status"><span>07:30</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="sc2">
+      <div class="pad st68"><span class="glow"></span><span class="floor"></span><i class="fig6 f6-proud"></i><div class="bubble down bub68">Bốn tuần rồi! Khăn tự hào về chủ.</div></div>
+      <div class="pad hh64"><small>Thứ Hai, 9 tháng 11</small><div class="big68"><b>4</b><span>tuần đầu<br>xong rồi</span></div><p class="sb68">12 buổi, 18 kỷ lục. Chủ đã quen động tác rồi.</p></div>
+      <div class="pad"><div class="card ch68"><span class="caps">Từ tuần này</span>
+          <div class="rw68 tx"><b>Tạ lên theo từng buổi</b><small>Hai bài đầu buổi tăng tạ theo từng buổi khi chủ đủ số lần.</small></div>
+          <div class="rw68 tx"><b>Nhắc động tác ngắn lại</b><small>Chủ quen tay rồi, Khăn chỉ nhắc ở set đầu mỗi bài.</small></div>
+          <div class="rw68 tx"><b>Số lần mỗi set</b><small>Theo mục tiêu <span class="nw68">Sức mạnh</span>: 5–8 lần.</small></div></div></div></div>
+      <div class="dock6"><button class="btn-main" data-go="1.1">Hiểu rồi</button><button class="linkbtn" data-ext>Học kỹ thuật thêm 2 tuần</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uL">
+    <p class="cap">Mới · người ở chế độ nhẹ (giả định hồ sơ yellow2, huyết áp cao, đã ổn; cùng lịch với khung A nên Thứ Hai 7/12 là tuần tập thứ 9): mốc của chế độ nhẹ là 8 tuần có tập và 12 buổi (R17.41), giả định vừa đủ 12 buổi. Chỉ giữ mục Nhắc động tác ngắn lại; thay Tạ lên theo từng buổi và khoảng số lần theo mục tiêu bằng viên Chế độ nhẹ và câu Chủ vẫn ở chế độ nhẹ: 10–15 lần mỗi set, Khăn tăng tạ chậm. (R17.19); không đếm kỷ lục (R17.21). Nút Học kỹ thuật thêm 2 tuần vẫn có, sang khung LB (không phải khung B của người 4 tuần, L-28). Người mang bầu, sau sinh ở chế độ nhẹ thấy dáng tay buông (k8_look) thay dáng tự hào. R17.41, R17.19, R17.21; chờ D16</p>
+    <div class="phone"><div class="fit"><div class="screen w6 w68" data-who="Khăn" >
+      <div class="status"><span>07:30</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="sc2">
+      <div class="pad st68"><span class="glow"></span><span class="floor"></span><i class="fig6 f6-proud"></i><div class="bubble down bub68">Tám tuần rồi! Khăn tự hào về chủ.</div></div>
+      <div class="pad hh64"><small>Thứ Hai, 7 tháng 12</small><div class="big68"><b>8</b><span>tuần đầu<br>xong rồi</span></div><p class="sb68">12 buổi. Chủ đã quen động tác rồi.</p></div>
+      <div class="pad"><div class="card ch68"><span class="caps">Từ tuần này</span>
+          <div class="rw68 tx"><b>Nhắc động tác ngắn lại</b><small>Chủ quen tay rồi, Khăn chỉ nhắc ở set đầu mỗi bài.</small></div>
+          <div class="rw68 tx"><span class="k9">Chế độ nhẹ</span><small>Chủ vẫn ở chế độ nhẹ: 10–15 lần mỗi set, Khăn tăng tạ chậm.</small></div></div></div></div>
+      <div class="dock6"><button class="btn-main" data-go="1.1">Hiểu rồi</button><button class="linkbtn" data-ext="LB">Học kỹ thuật thêm 2 tuần</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uLB">
+    <p class="cap">Mới · chọn Học kỹ thuật thêm 2 tuần ở khung L (người ở chế độ nhẹ, cùng ngày Thứ Hai 7/12): giữ khung cũ, Khăn vẫn nhắc động tác ở mọi set; mốc của người này là 8 tuần nên hết tuần thứ 10 Khăn hỏi lại (khung B là của người 4 tuần, hỏi lại ở tuần thứ 6). Vẫn ở chế độ nhẹ: viên Chế độ nhẹ và câu 10–15 lần mỗi set, Khăn tăng tạ chậm. Mục cuối không có đường kẻ. R17.41, R17.19; chờ D16 (L-28)</p>
+    <div class="phone"><div class="fit"><div class="screen w6 w68" data-who="Khăn" >
+      <div class="status"><span>07:30</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="sc2">
+      <div class="pad st68"><span class="glow"></span><span class="floor"></span><i class="fig6 f6-note2"></i><div class="bubble down bub68">Thong thả, Khăn ghi lại rồi.</div></div>
+      <div class="pad hh64"><small>Thứ Hai, 7 tháng 12</small><h2>Học kỹ thuật thêm 2 tuần</h2><p class="sb68">Chắc tay rồi tính tiếp, không vội.</p></div>
+      <div class="pad"><div class="card ch68"><span class="caps">Thêm 2 tuần học kỹ thuật</span>
+          <div class="rw68 tx"><b>Khăn vẫn nhắc động tác ở mọi set</b><small>Hết tuần thứ 10 Khăn hỏi lại.</small></div>
+          <div class="rw68 tx"><span class="k9">Chế độ nhẹ</span><small>Chủ vẫn ở chế độ nhẹ: 10–15 lần mỗi set, Khăn tăng tạ chậm.</small></div></div></div></div>
+      <div class="dock6"><button class="btn-main" data-go="1.1">Về Hôm nay</button></div>
       <div class="toast" role="status"></div>
       <div class="home"></div>
     </div></div></div>
@@ -482,6 +555,6 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 })();
 
 
-(function(){document.querySelectorAll('.screen.w68 [data-ext]').forEach(function(b){b.addEventListener('click',function(){toast16(b.closest('.screen'),'Bản mẫu: thêm 2 tuần (khung B).')})})})();
+(function(){document.querySelectorAll('.screen.w68 [data-ext]').forEach(function(b){b.addEventListener('click',function(){toast16(b.closest('.screen'),'Bản mẫu: thêm 2 tuần (khung '+(b.dataset.ext||'B')+').')})})})();
 
 </script>

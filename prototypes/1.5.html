@@ -196,6 +196,9 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .st15 .kv .fig.on{opacity:1}
 .st15 .floor{width:150px;left:50%;margin-left:-75px}
 .st15 .bub{right:22px;top:20px;width:152px;max-width:none}
+.w15[data-bw="1"] .st15 .bub{right:20px;top:4px;width:196px;font-size:13px}   /* LN: the light-mode line in three lines (V-13) */
+.w15[data-bw="1"] .st15 .kv{left:0}
+.w15[data-bw="1"] .st15 .kv .fig{height:248px}   /* ...Khăn a little smaller, so the bubble clears the raised hand and the other hand stays in the frame */
 .saving15{margin:0;height:42px;margin-top:10px;display:flex;align-items:center;justify-content:center;font:600 14px/1 var(--body);color:var(--mint-deep)}
 .opts15{display:grid;gap:10px;margin-top:12px}
 .opt15{position:relative;display:flex;align-items:center;gap:12px;width:100%;height:78px;padding:0 54px 0 12px;border-radius:22px;background:var(--card);box-shadow:var(--sh-card);text-align:left;transition:transform .12s var(--ease-out)}
@@ -212,6 +215,30 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .w15 .dock16{padding-bottom:30px;min-height:76px}
 @media (prefers-reduced-motion:reduce){.opt15 .ef i,.opt15 .rdo svg,.st15 .kv .fig{transition:none}}
 
+
+/* ---------- shared parts K2–K13 (design/screen-shared-src/kparts.py, SCREEN-CHANGES §2) ---------- */
+:root{--warn:#A85F00;--warn-line:#F0AC20;--warn-soft:#FFF4DA}
+.k2{display:flex;align-items:center;gap:8px;margin:8px 0 0;font:700 14px/1.3 var(--body);color:var(--ink)}
+.k2 i{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--mint)}
+.k2.no i{background:var(--ink-3)}
+.k3{display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:12px;background:var(--chip);box-shadow:0 0 0 1.5px var(--line) inset;font:700 12px/1 var(--body);color:var(--ink-2);white-space:nowrap}
+.k5{display:flex;align-items:center;gap:10px;padding:6px 6px 6px 12px;border-radius:14px;background:var(--warn-soft);box-shadow:0 0 0 1.5px var(--warn-line) inset;font:600 13px/1.3 var(--body);color:var(--warn)}
+.k5 span{flex:1}
+.k5go{flex:none;height:40px;padding:0 14px;border-radius:12px;background:#fff;box-shadow:0 0 0 1.5px var(--warn-line) inset;font:800 13.5px/1 var(--body);color:var(--warn)}
+.k8{flex:1;display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:6px;row-gap:6px;align-content:center}
+.k8l{grid-column:1/-1;font:600 12.5px/1 var(--body);color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.k8l b{font-weight:800;color:var(--ink)}
+.k8s{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.k8s i{display:block;height:100%;border-radius:4px;background:var(--mint);transition:width .35s var(--ease-out)}
+.k8.nolab .k8s{height:10px;border-radius:5px}
+.k9{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:11px;background:var(--mint-soft);font:700 12px/1 var(--body);color:var(--mint-deep);white-space:nowrap}
+.k11{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border-radius:16px;background:var(--card);box-shadow:var(--sh-card);text-align:left;color:var(--ink)}
+.k11b{flex:1;display:flex;flex-direction:column;gap:2px}
+.k11b b{font:800 15px/1.2 var(--display)}
+.k11b small{font:600 12.5px/1.2 var(--body);color:var(--ink-2)}
+.k13{display:flex;align-items:center;gap:10px}
+.k13 span{flex:1}
+.k13x{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:var(--ink-2)}
 </style>
 <main class="desk">
   <header class="intro">
@@ -307,6 +334,32 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
       <div class="pad st16 st15"><div class="bubble left bub" aria-live="polite">Hộc… lau tí đã.</div><div class="kv"><i class="fig f15-gang on" data-m="base"></i><span class="floor"></span></div></div>
       <div class="pad opts15" role="group" aria-label="Buổi này thế nào"><button class="opt15" data-v="nhe" data-say16="Còn sức à? Lần sau Khăn nhích tạ lên." aria-pressed="false"><span class="ef"><i class="d-amber"></i></span><span class="tx"><b>Nhẹ</b><small>Còn dư sức, tạ hơi nhẹ</small></span><span class="rdo"><svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span></button><button class="opt15" data-v="vua" data-say16="Vừa sức là chuẩn. Giữ nhịp này nhé!" aria-pressed="false"><span class="ef"><i class="d-violet"></i><i class="d-violet"></i></span><span class="tx"><b>Vừa</b><small>Mệt nhưng ổn, đúng sức mình</small></span><span class="rdo"><svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span></button><button class="opt15" data-v="qua" data-say16="Cảm ơn chủ nói thật. Lần sau không tăng tạ." aria-pressed="false"><span class="ef"><i class="d-rose"></i><i class="d-rose"></i><i class="d-rose"></i></span><span class="tx"><b>Quá sức</b><small>Đuối, có lúc phải gồng quá</small></span><span class="rdo"><svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span></button></div>
       <div class="pad dock16"><button class="linkbtn skip15" data-go="1.6">Bỏ qua</button><p class="saving15" hidden>Đã ghi lại · đang sang tổng kết buổi…</p></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uLN">
+    <p class="cap">Chế độ nhẹ, chọn Nhẹ: "Ghi rồi. Hai buổi liền đủ 15 lần ở mọi set là Khăn tăng cho chủ." Chọn Vừa cũng cùng câu này: ở chế độ nhẹ tạ chỉ lên khi 2 buổi liền mọi set chạm đỉnh số lần (10–15 lần) và chủ chấm Nhẹ hoặc Vừa; một nấc nặng hơn 10% thì thêm số lần trước. Viên Chế độ nhẹ (K9) dưới tiêu đề; bong bóng ba dòng, Khăn nhỏ lại một chút cho bong bóng khỏi chạm tay (R17.19, R17.22, R16.3)</p>
+    <div class="phone"><div class="fit"><div class="screen w15" data-who="Khăn" data-who15="khan" data-bw="1">
+      <div class="status"><span>19:05</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar"><button class="roundbtn" aria-label="Quay lại buổi tập" data-back="1.4"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="pad hd16 hd15"><h2>Buổi này thế nào?</h2><p class="meta"><span class="k9">Chế độ nhẹ</span> · Để Khăn chỉnh tạ cho lần sau</p></div>
+      <div class="pad st16 st15"><div class="bubble left bub" aria-live="polite">Ghi rồi. Hai buổi liền đủ 15 lần ở mọi set là Khăn tăng cho chủ.</div><div class="kv"><i class="fig f15-khan" data-m="base"></i><i class="fig f15-nhe on" data-m="nhe"></i><i class="fig f15-vua" data-m="vua"></i><i class="fig f15-qua" data-m="qua"></i><span class="floor"></span></div></div>
+      <div class="pad opts15" role="group" aria-label="Buổi này thế nào"><button class="opt15 sel" data-v="nhe" data-say16="Ghi rồi. Hai buổi liền đủ 15 lần ở mọi set là Khăn tăng cho chủ." aria-pressed="true"><span class="ef"><i class="d-amber"></i></span><span class="tx"><b>Nhẹ</b><small>Còn dư sức, tạ hơi nhẹ</small></span><span class="rdo"><svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span></button><button class="opt15" data-v="vua" data-say16="Ghi rồi. Hai buổi liền đủ 15 lần ở mọi set là Khăn tăng cho chủ." aria-pressed="false"><span class="ef"><i class="d-violet"></i><i class="d-violet"></i></span><span class="tx"><b>Vừa</b><small>Mệt nhưng ổn, đúng sức mình</small></span><span class="rdo"><svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span></button><button class="opt15" data-v="qua" data-say16="Cảm ơn chủ nói thật. Lần sau không tăng tạ." aria-pressed="false"><span class="ef"><i class="d-rose"></i><i class="d-rose"></i><i class="d-rose"></i></span><span class="tx"><b>Quá sức</b><small>Đuối, có lúc phải gồng quá</small></span><span class="rdo"><svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span></button></div>
+      <div class="pad dock16"><button class="linkbtn skip15" data-go="1.6" hidden>Bỏ qua</button><p class="saving15">Đã ghi lại · đang sang tổng kết buổi…</p></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uLD">
+    <p class="cap">Buổi dò mức (lần dò thứ nhất của các bài), chọn Nhẹ: "Ghi rồi. Lần sau Khăn dò tiếp.", khớp 1.4h E. Lần dò thứ hai thì câu là "Ghi rồi. Khăn dò xong mức cho chủ." Mức lần sau đến từ câu hỏi sau mỗi set dò (1.4h), không từ câu này; vì vậy Quá sức chỉ nói "Khăn ghi lại cho lần dò sau", không hứa giữ tạ (R17.37, R16.3)</p>
+    <div class="phone"><div class="fit"><div class="screen w15" data-who="Khăn" data-who15="khan">
+      <div class="status"><span>19:05</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar"><button class="roundbtn" aria-label="Quay lại buổi tập" data-back="1.4"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="pad hd16 hd15"><h2>Buổi này thế nào?</h2><p class="meta">Buổi dò mức · Để Khăn chỉnh tạ cho lần sau</p></div>
+      <div class="pad st16 st15"><div class="bubble left bub" aria-live="polite">Ghi rồi. Lần sau Khăn dò tiếp.</div><div class="kv"><i class="fig f15-khan" data-m="base"></i><i class="fig f15-nhe on" data-m="nhe"></i><i class="fig f15-vua" data-m="vua"></i><i class="fig f15-qua" data-m="qua"></i><span class="floor"></span></div></div>
+      <div class="pad opts15" role="group" aria-label="Buổi này thế nào"><button class="opt15 sel" data-v="nhe" data-say16="Ghi rồi. Lần sau Khăn dò tiếp." aria-pressed="true"><span class="ef"><i class="d-amber"></i></span><span class="tx"><b>Nhẹ</b><small>Còn dư sức, tạ hơi nhẹ</small></span><span class="rdo"><svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span></button><button class="opt15" data-v="vua" data-say16="Vừa sức là chuẩn. Giữ nhịp này nhé!" aria-pressed="false"><span class="ef"><i class="d-violet"></i><i class="d-violet"></i></span><span class="tx"><b>Vừa</b><small>Mệt nhưng ổn, đúng sức mình</small></span><span class="rdo"><svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span></button><button class="opt15" data-v="qua" data-say16="Cảm ơn chủ nói thật. Khăn ghi lại cho lần dò sau." aria-pressed="false"><span class="ef"><i class="d-rose"></i><i class="d-rose"></i><i class="d-rose"></i></span><span class="tx"><b>Quá sức</b><small>Đuối, có lúc phải gồng quá</small></span><span class="rdo"><svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span></button></div>
+      <div class="pad dock16"><button class="linkbtn skip15" data-go="1.6" hidden>Bỏ qua</button><p class="saving15">Đã ghi lại · đang sang tổng kết buổi…</p></div>
       <div class="toast" role="status"></div>
       <div class="home"></div>
     </div></div></div>

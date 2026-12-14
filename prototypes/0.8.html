@@ -203,6 +203,7 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .yn.three .opt{min-height:84px}
 .yn.three .opt[data-i="2"]{grid-column:1/-1;min-height:58px}
 .yn.words .opt{font-size:21px;line-height:1.1;padding:0 10px;text-align:center}
+.yn.words.longw .opt{padding:24px 10px 0;font-size:19px;white-space:nowrap}   /* fix round 4 B (V-30): "Đang mang bầu" on one line, below the radio; both tiles alike */
 .yn .opt{justify-content:center;min-height:96px;border-radius:22px;background:var(--card);box-shadow:var(--sh-card);font:800 27px/1 var(--display)}
 .yn .opt.sel{background:var(--mint-soft);box-shadow:0 0 0 2.5px var(--mint) inset}
 .yn .opt .bdg{position:absolute;right:12px;top:12px;width:26px;height:26px;border-radius:50%;background:transparent;box-shadow:0 0 0 2px #D9CFBF inset;display:grid;place-items:center;transition:background-color .15s ease,box-shadow .15s ease}
@@ -214,6 +215,36 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .yn .opt.sel span.l{transform:scale(1.08)}
 .yn.busy{pointer-events:none}
 .p8{padding-top:12px}
+/* fix round 2 (FABLE L-27 part 1): a remembered câu 6 / 7 on a re-answer: no Có / Không, the line Khăn remembers and that state's own
+   confirm button; "Tiếp" goes on. Room is left under the button for a possible "Số tuần chưa đúng?" link (waits for the user) */
+.memw{display:flex;flex-direction:column;gap:0}
+.memw .ml{margin:0 2px;font:500 15.5px/1.45 var(--body);color:var(--ink);text-wrap:pretty}
+.memw .ml b{font-weight:700}
+.memw .mm{margin:5px 2px 0;font:500 13.5px/1.42 var(--body);color:var(--ink-2)}
+.memw .btn-main{margin-top:6px;min-height:56px;font-size:18px}
+.memw .mask{margin:14px 2px 0;font:500 13.5px/1.4 var(--body);color:var(--ink-2)}     /* fix round 4 (FABLE V-31) */
+.subc .pick.on1{padding:0 10px}                                               /* V-31: the "Có ✓" pill of a remembered câu */
+.memw .mlinks{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px}
+.memw .mline+.mline{margin-top:12px;padding-top:12px;box-shadow:0 -1.5px 0 #EFE7DA}      /* fix round 4 B (M-21): one line per open hold */
+.al small.tl{display:block}                                                  /* V-47: the tag on its own line, no middle dot */
+.memw .mlinks.mnew{margin-top:6px;flex-direction:column;align-items:flex-start;gap:4px}   /* fix round 5 (V-43): one link per line */
+.w8.memx .ask{height:150px}
+.memw .mlinks button{min-height:36px;padding:0 2px;font:700 14px/1.2 var(--body);color:var(--mint-deep);text-decoration:underline;text-underline-offset:3px}
+.al span small{font:600 12px/1 var(--body);color:var(--ink-3)}
+/* L-27 (user ruling): the week-edit sheet, ONE confirm before it is kept */
+.msheet{position:absolute;inset:0;z-index:20}
+.msheet .mscrim{position:absolute;inset:0;background:rgba(42,35,64,.38)}
+.msheet .mbox{position:absolute;left:0;right:0;bottom:0;padding:10px 24px 30px;border-radius:28px 28px 0 0;background:var(--card);box-shadow:0 -8px 30px rgba(42,35,64,.18)}
+.msheet .grab{width:44px;height:5px;margin:0 auto 14px;border-radius:3px;background:var(--chip)}
+.msheet h5{margin:0 0 6px;font:800 21px/1.25 var(--display);color:var(--ink);text-wrap:balance}
+.msheet .hint{margin:0 0 14px;font:500 14px/1.45 var(--body);color:var(--ink-2)}
+.msheet .mnum{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:18px}
+.msheet .mnum button{width:52px;height:52px;border-radius:50%;background:var(--chip);font:800 26px/1 var(--display);color:var(--ink)}
+.msheet .mnum label{display:flex;align-items:baseline;gap:8px;height:56px;padding:0 16px;border-radius:18px;background:#FFFEFB;box-shadow:0 0 0 2.5px var(--ink) inset}
+.msheet .mnum input{width:56px;border:0;outline:0;background:none;font:800 28px/56px var(--display);color:var(--ink);padding:0;text-align:center}
+.msheet .mnum span{font:700 15px/1 var(--body);color:var(--ink-2)}
+.msheet .kbtn{display:grid;gap:10px}
+.msheet .mlater{display:block;margin:12px auto 0;min-height:36px;padding:0 10px;font:700 14px/1.2 var(--body);color:var(--ink-2);text-decoration:underline;text-underline-offset:3px}
 .p8 .btn-main+.btn-main{display:none}
 .w8.k6end .p8 .go8{display:none}
 .w8.k6end .p8 .btn-main+.btn-main{display:flex}
@@ -251,7 +282,7 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
   </header>
   <div class="frames">
 
-  <script>window.TN08={"q": {"Nữ": [[1, "Bác sĩ đã bao giờ nói chủ có <b>bệnh tim</b> không?", "Ví dụ: mạch vành, suy tim, rối loạn nhịp, từng đột quỵ."], [2, "Bác sĩ đã bao giờ nói chủ bị <b>huyết áp cao</b> không?", "Đang uống thuốc huyết áp cũng chọn Có."], [3, "Chủ có bị <b>đau, tức ngực</b>, hoặc <b>khó thở bất thường</b> lúc ngồi yên hay lúc gắng sức nhẹ không?", "Tim hay đập loạn, hồi hộp cũng chọn Có. Mỏi cơ ngực sau buổi tập thì không tính."], [4, "Trong 12 tháng qua chủ có <b>ngất</b>, hoặc chóng mặt tới mức mất thăng bằng không?", "Tính cả lúc tập lẫn lúc bình thường."], [5, "Chủ có <b>bệnh lâu năm</b> nào khác, hoặc đang uống thuốc đều theo đơn không?", "Ví dụ: tiểu đường, bệnh thận, hen suyễn, loãng xương, thoái hoá khớp."], [6, "Trong <b>12 tháng qua</b> chủ có <b>mổ</b> không?", "Tính cả mổ nội soi và mổ đẻ."], [7, "Chủ đang <b>mang bầu</b>, hoặc sinh em bé trong 12 tháng qua?", ""], [8, "Có bác sĩ nào dặn chủ <b>hạn chế vận động</b>, hoặc chỉ tập khi có người theo dõi không?", "Kể cả lời dặn từ trước mà chủ vẫn đang theo."]], "Nam": [[1, "Bác sĩ đã bao giờ nói chủ có <b>bệnh tim</b> không?", "Ví dụ: mạch vành, suy tim, rối loạn nhịp, từng đột quỵ."], [2, "Bác sĩ đã bao giờ nói chủ bị <b>huyết áp cao</b> không?", "Đang uống thuốc huyết áp cũng chọn Có."], [3, "Chủ có bị <b>đau, tức ngực</b>, hoặc <b>khó thở bất thường</b> lúc ngồi yên hay lúc gắng sức nhẹ không?", "Tim hay đập loạn, hồi hộp cũng chọn Có. Mỏi cơ ngực sau buổi tập thì không tính."], [4, "Trong 12 tháng qua chủ có <b>ngất</b>, hoặc chóng mặt tới mức mất thăng bằng không?", "Tính cả lúc tập lẫn lúc bình thường."], [5, "Chủ có <b>bệnh lâu năm</b> nào khác, hoặc đang uống thuốc đều theo đơn không?", "Ví dụ: tiểu đường, bệnh thận, hen suyễn, loãng xương, thoái hoá khớp."], [6, "Trong <b>12 tháng qua</b> chủ có <b>mổ</b> không?", "Tính cả mổ nội soi và mổ đẻ."], [8, "Có bác sĩ nào dặn chủ <b>hạn chế vận động</b>, hoặc chỉ tập khi có người theo dõi không?", "Kể cả lời dặn từ trước mà chủ vẫn đang theo."]]}, "sub2": ["Huyết áp lúc nghỉ gần đây của chủ có từ 160/90 trở lên không?", ["Có", "Không", "Không biết"]], "sub5": ["Bệnh của chủ đang ổn chứ?", ["Ổn", "Chưa ổn", "Không chắc"]], "which": ["Tiểu đường", "Bệnh thận", "Khác"], "sub6": [["Mổ cách đây bao lâu?", ["Dưới 12 tuần", "3–12 tháng"]], ["Mổ gì?", ["Tim", "Khớp, cột sống, dây chằng", "Loại khác"]], ["Bác sĩ mổ đã cho chủ tập lại chưa?", ["Rồi", "Chưa", "Chưa hỏi"]]], "sub7": ["Đang mang bầu", "Đã sinh"], "sub7ask": "Chủ đang mang bầu, hay đã sinh em bé?", "born": [["Sinh thường hay sinh mổ?", ["Sinh thường", "Sinh mổ"]], ["Sinh cách đây mấy tuần?", null], ["Đã khám hậu sản chưa?", ["Rồi", "Chưa"]], ["Bác sĩ đã cho chủ tập lại chưa?", ["Rồi", "Chưa"]]], "week": "Chủ đang ở tuần thai thứ mấy?", "red": [1, 3, 4, 8], "yellow": [2, 5], "whichLbl": "Bệnh gì? Chọn được nhiều.", "sub5hint": "Ổn là uống thuốc đều, bác sĩ không dặn kiêng vận động.", "label": {"1": "Bệnh tim", "2": "Huyết áp cao", "3": "Đau, tức ngực, khó thở bất thường", "4": "Ngất", "5": "Bệnh lâu năm", "6": "Mổ", "7": "Mang bầu, sau sinh", "8": "Hạn chế vận động"}, "label7": {"bau": "Mang bầu", "sinh": "Sau sinh"}, "sub6weeks": "Mổ cách đây mấy tuần?"};</script>
+  <script>window.TN08={"q": {"Nữ": [[1, "Bác sĩ đã bao giờ nói chủ có <b>bệnh tim</b> không?", "Ví dụ: mạch vành, suy tim, rối loạn nhịp, từng đột quỵ."], [2, "Bác sĩ đã bao giờ nói chủ bị <b>huyết áp cao</b> không?", "Đang uống thuốc huyết áp cũng chọn Có."], [3, "Chủ có bị <b>đau, tức ngực</b>, hoặc <b>khó thở bất thường</b> lúc ngồi yên hay lúc gắng sức nhẹ không?", "Tim hay đập loạn, hồi hộp cũng chọn Có. Mỏi cơ ngực sau buổi tập thì không tính."], [4, "Trong 12 tháng qua chủ có <b>ngất</b>, hoặc chóng mặt tới mức mất thăng bằng không?", "Tính cả lúc tập lẫn lúc bình thường."], [5, "Chủ có <b>bệnh lâu năm</b> nào khác, hoặc đang uống thuốc đều theo đơn không?", "Ví dụ: tiểu đường, bệnh thận, hen suyễn, loãng xương, thoái hoá khớp."], [6, "Trong <b>12 tháng qua</b> chủ có <b>mổ</b> không?", "Tính cả mổ nội soi và mổ đẻ."], [7, "Chủ đang <b>mang bầu</b>, hoặc sinh em bé trong 12 tháng qua?", ""], [8, "Có bác sĩ nào dặn chủ <b>hạn chế vận động</b>, hoặc chỉ tập khi có người theo dõi không?", "Kể cả lời dặn từ trước mà chủ vẫn đang theo."]], "Nam": [[1, "Bác sĩ đã bao giờ nói chủ có <b>bệnh tim</b> không?", "Ví dụ: mạch vành, suy tim, rối loạn nhịp, từng đột quỵ."], [2, "Bác sĩ đã bao giờ nói chủ bị <b>huyết áp cao</b> không?", "Đang uống thuốc huyết áp cũng chọn Có."], [3, "Chủ có bị <b>đau, tức ngực</b>, hoặc <b>khó thở bất thường</b> lúc ngồi yên hay lúc gắng sức nhẹ không?", "Tim hay đập loạn, hồi hộp cũng chọn Có. Mỏi cơ ngực sau buổi tập thì không tính."], [4, "Trong 12 tháng qua chủ có <b>ngất</b>, hoặc chóng mặt tới mức mất thăng bằng không?", "Tính cả lúc tập lẫn lúc bình thường."], [5, "Chủ có <b>bệnh lâu năm</b> nào khác, hoặc đang uống thuốc đều theo đơn không?", "Ví dụ: tiểu đường, bệnh thận, hen suyễn, loãng xương, thoái hoá khớp."], [6, "Trong <b>12 tháng qua</b> chủ có <b>mổ</b> không?", "Tính cả mổ nội soi và mổ đẻ."], [8, "Có bác sĩ nào dặn chủ <b>hạn chế vận động</b>, hoặc chỉ tập khi có người theo dõi không?", "Kể cả lời dặn từ trước mà chủ vẫn đang theo."]]}, "sub2": ["Huyết áp lúc nghỉ gần đây của chủ có từ 160/90 trở lên không?", ["Có", "Không", "Không biết"]], "sub5": ["Bệnh của chủ đang ổn chứ?", ["Ổn", "Chưa ổn", "Không chắc"]], "which": ["Tiểu đường", "Bệnh thận", "Khác"], "sub6": [["Mổ cách đây bao lâu?", ["Dưới 12 tuần", "3–12 tháng"]], ["Mổ gì?", ["Tim", "Khớp, cột sống, dây chằng", "Loại khác"]], ["Bác sĩ mổ đã cho chủ tập lại chưa?", ["Rồi", "Chưa", "Chưa hỏi"]]], "sub7": ["Đang mang bầu", "Đã sinh"], "sub7ask": "Chủ đang mang bầu, hay đã sinh em bé?", "born": [["Sinh thường hay sinh mổ?", ["Sinh thường", "Sinh mổ"]], ["Sinh cách đây mấy tuần?", null], ["Đã khám hậu sản chưa?", ["Rồi", "Chưa"]], ["Bác sĩ đã cho chủ tập lại chưa?", ["Rồi", "Chưa"]]], "week": "Chủ đang ở tuần thai thứ mấy?", "red": [1, 3, 4, 8], "yellow": [2, 5], "whichLbl": "Bệnh gì? Chọn được nhiều.", "sub5hint": "Ổn là uống thuốc đều, bác sĩ không dặn kiêng vận động.", "label": {"1": "Bệnh tim", "2": "Huyết áp cao", "3": "Đau, tức ngực, khó thở bất thường", "4": "Ngất", "5": "Bệnh lâu năm", "6": "Mổ", "7": "Mang bầu, sau sinh", "8": "Hạn chế vận động"}, "label7": {"bau": "Mang bầu", "sinh": "Sau sinh"}, "sub6weeks": "Mổ cách đây mấy tuần?", "waitFor": {"bs": "chờ hỏi bác sĩ", "san": "chờ bác sĩ sản cho tập", "hs": "chờ khám hậu sản", "hs6": "chờ mốc khám hậu sản", "san2": "chờ bác sĩ sản cho tập lại", "cs": "chờ bác sĩ cho tập", "mo": "chờ bác sĩ mổ cho tập", "a61": "chờ đi khám", "rest61": "nghỉ thêm theo lời bác sĩ"}, "lbl": {"RED_YES": "Tôi đã hỏi bác sĩ, được tập", "EP_YES": "Tôi đã hỏi bác sĩ rồi", "CONFIRM_NORMAL": "Tôi đã hỏi bác sĩ, được tập bình thường", "PREG_YES": "Bác sĩ đã đồng ý cho tôi tập", "PP_YES": "Tôi đã khám hậu sản, được tập", "PP_YES_CS": "Bác sĩ đã cho tập", "MO_YES": "Bác sĩ mổ đã cho tập", "OB_BACK": "Bác sĩ sản cho tập lại", "BAU_SINH": "Tôi đã sinh em bé", "BAU_HET": "Tôi không còn mang bầu", "H61": "Bác sĩ cho tập", "N61": "Cho tập bình thường", "SANG": "Sang bài thường", "MOI_MO": "Một ca mổ khác", "MOI_BAU": "Mang bầu lần nữa", "TU_ON": "Tập ở chế độ nhẹ", "TU_OFF": "Tắt chế độ nhẹ", "REST61": "Dặn nghỉ thêm", "MOI_SINH": "Một ca sinh khác"}, "q7lifted": "chủ sinh cách đây {n} tuần, bác sĩ đã cho tập bình thường.", "q6lifted": "chủ mổ cách đây {n} tuần, bác sĩ đã cho tập bình thường.", "ppOpens": "Nút này mở từ tuần 6 sau sinh.", "thanks": "Cảm ơn chủ đã báo Khăn.", "exitNote": {"12w": "", "hold": ", ra theo mốc tuần 12", "preg": ", tới hết thai kỳ"}, "memBtn": {"hs": "Tôi đã khám hậu sản, được tập", "cs": "Bác sĩ đã cho tập", "san": "Bác sĩ đã đồng ý cho tôi tập", "san2": "Bác sĩ sản cho tập lại", "mo": "Bác sĩ mổ đã cho tập"}, "ppLeft": "Còn {n} tuần nữa tới mốc khám hậu sản.", "memAsk": {"hs": "Đã khám rồi thì báo Khăn:", "cs": "Bác sĩ cho tập rồi thì báo Khăn:", "san": "Bác sĩ sản đồng ý rồi thì báo Khăn:", "san2": "Bác sĩ sản cho tập lại rồi thì báo Khăn:", "mo": "Bác sĩ mổ cho tập rồi thì báo Khăn:"}};</script>
   <section class="unit" id="uC">
     <p class="cap">Câu 3 · chọn Không. Câu 3 mới: đau, tức ngực, khó thở bất thường lúc ngồi yên hay gắng sức nhẹ, kèm dòng giải thích tim đập loạn (R17.5, chờ D16)</p>
     <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="q:2" data-ans="n,n,n" data-sub="{}">
@@ -365,7 +396,7 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     </div></div></div>
   </section>
   <section class="unit" id="uP">
-    <p class="cap">Câu phụ của câu 7 · Đã sinh: sinh thường hay sinh mổ, sinh cách đây mấy tuần (ô số, app đếm tiếp tới mốc 6 và 12 tuần), đã khám hậu sản chưa (chỉ hỏi từ tuần 6). Sinh mổ mà câu 6 đã Có thì câu bác sĩ cho tập lại chỉ hỏi một lần, ở câu phụ của câu 6; câu 6 Không thì hỏi ở đây. Số tuần của ca sinh mổ chỉ hỏi một lần, ở đây: câu 6 không hỏi Mổ cách đây mấy tuần? cho chính ca mổ đẻ này (N-06). Người mẫu sinh mổ tuần 8. Chạm Đổi để về Đang mang bầu / Đã sinh; Đang mang bầu hỏi tuần thai thứ mấy (R17.12–R17.14, L-01, L-18, chờ D16)</p>
+    <p class="cap">Câu phụ của câu 7 · Đã sinh: sinh thường hay sinh mổ, sinh cách đây mấy tuần (ô số, app đếm tiếp tới mốc 6 và 12 tuần), đã khám hậu sản chưa (chỉ hỏi từ tuần 6, và chỉ với sinh thường: dòng sinh mổ chỉ đọc lời bác sĩ cho tập, nên người mẫu sinh mổ ở đây không thấy câu khám: lời bác sĩ mổ cho tập đứng thay cho lần khám, R17.14, R17.23, điều phối chốt 2026-12-10; câu phụ nào được hỏi thì câu trả lời đổi được sổ, bất biến 5, L-34). Sinh mổ mà câu 6 đã Có thì câu bác sĩ cho tập lại chỉ hỏi một lần, ở câu phụ của câu 6; câu 6 Không thì hỏi ở đây. Số tuần của ca sinh mổ chỉ hỏi một lần, ở đây: câu 6 không hỏi Mổ cách đây mấy tuần? cho chính ca mổ đẻ này (N-06). Người mẫu sinh mổ tuần 8. Chạm Đổi để về Đang mang bầu / Đã sinh; Đang mang bầu hỏi tuần thai thứ mấy (R17.12–R17.14, L-01, L-18, chờ D16)</p>
     <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="s7b" data-ans="n,n,n,n,n,y,y" data-sub="{&quot;s6&quot;: [&quot;Dưới 12 tuần&quot;, &quot;Loại khác&quot;, &quot;Rồi&quot;], &quot;s7&quot;: &quot;Đã sinh&quot;, &quot;born&quot;: [&quot;Sinh mổ&quot;, &quot;8&quot;, &quot;Rồi&quot;]}">
       <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
       <div class="pad topbar"><button class="roundbtn" aria-label="Quay lại"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button><div class="k8" role="progressbar" aria-label="Tiến độ bắt đầu: chặng 2 trên 3, Về chủ" aria-valuenow="56" aria-valuemin="0" aria-valuemax="100"><span class="k8l"><b>Về chủ</b> · chặng 2/3</span><span class="k8s"><i style="width:100%"></i></span><span class="k8s"><i style="width:67%"></i></span><span class="k8s"><i style="width:0%"></i></span></div></div>
@@ -413,8 +444,8 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     </div></div></div>
   </section>
   <section class="unit" id="uR">
-    <p class="cap">Mở lại từ 5.7 (Trả lời lại) · biến thể K6: không thanh tiến độ, nút lùi về 5.7, dòng đầu nói câu mới thay câu cũ. Hết câu: nhóm không đổi (hoặc toàn Không) thì Xong về 5.7; nhóm đổi thì Tiếp sang dạng mở lại của 0.8a (khung RX) (R17.11, R16.4, F24, chờ D16)</p>
-    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="q:0" data-ans="" data-sub="{}" data-k6="5.7" data-was="green">
+    <p class="cap">Mở lại từ 5.7 (Trả lời lại) · biến thể K6: không thanh tiến độ, nút lùi về 5.7, dòng đầu nói câu mới thay câu cũ. Người mẫu đang chỉ đi bộ vì câu đau, tức ngực. Khung mang sổ sức khoẻ của chủ (data-book, REANSWER-MODEL bản 2, data_all book_new): mỗi lý do một dòng, trả lời lại chỉ thêm, không xoá (luật 2); Không rồi Có là khai mới (người dùng chốt Q-A); câu phụ từ Không biết sang Không, Không chắc sang Ổn đóng dòng đỏ (M-9). Hết câu, khung kết quả theo mục 4, lấy dòng đầu khớp: câu trả lời y hệt lần trước thì Xong về 5.7 (M-12); thêm hay mở lại dòng đỏ thì RE (còn lý do khác bắt đi bộ thì REP, người mang bầu thì REB); thêm dòng giữ thì RB, RS, RT, RM, RU, RJ; từ chỉ đi bộ xuống chế độ nhẹ thì RG; thêm dòng vàng ở chế độ nhẹ thì RV (lối ra chỉ bác sĩ: RVD) hay RH; vẫn chỉ đi bộ thì RW; vẫn chế độ nhẹ do một dòng trong sổ thì RL, RK, RD hay RP; còn lại Xong. Câu 6, 7 khi app đang đếm tuần hay nhớ thai kỳ vẫn hỏi Có / Không, chỉ câu phụ thành khối Khăn vẫn nhớ (khung RN). Sổ chỉ ghi khi bấm nút cuối của khung kết quả (M-5). Bản thử bấm ở thẻ cuối: khung RW, RG, RL, RD, RK bên dưới (R16.4, R17.11, R17.7, F24, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="q:0" data-ans="" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;walk&quot;, &quot;answers&quot;: {&quot;yes&quot;: [3]}, &quot;book&quot;: [{&quot;line&quot;: &quot;q3&quot;, &quot;type&quot;: &quot;red&quot;, &quot;status&quot;: &quot;open&quot;, &quot;answer&quot;: &quot;Có&quot;, &quot;prev&quot;: null}], &quot;self_light&quot;: false, &quot;asked_ob&quot;: false}">
       <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
       <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
       <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
@@ -429,8 +460,8 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     </div></div></div>
   </section>
   <section class="unit" id="uRX">
-    <p class="cap">Trả lời lại, nhóm đổi · người mẫu trước toàn Không, nay Có ở câu đau, tức ngực: hết câu không về thẳng 5.7 mà Tiếp sang 0.8a RE (dạng mở lại của khung E) để chọn đã hỏi / sẽ hỏi; bầu sang RB, vàng sang RV, mổ sang RM, sau sinh sang RS / RT (L-01) (R17.11, R17.7, R16.4, chờ D16)</p>
-    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="end" data-ans="n,n,y,n,n,n,n,n" data-sub="{}" data-k6="5.7" data-was="green">
+    <p class="cap">Trả lời lại từ bài thường, thêm câu đỏ · người mẫu trước toàn Không, nay Có ở câu đau, tức ngực: sổ thêm một dòng đỏ, Tiếp sang 0.8a RE để chọn đã hỏi / sẽ hỏi; mang bầu sang RB, vàng sang RV, mổ sang RM, sau sinh sang RS / RT (mục 4 của REANSWER-MODEL) (R17.11, R17.7, R16.4, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="end" data-ans="n,n,y,n,n,n,n,n" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;normal&quot;, &quot;answers&quot;: {&quot;yes&quot;: []}, &quot;book&quot;: [], &quot;self_light&quot;: false, &quot;asked_ob&quot;: false}">
       <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
       <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
       <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
@@ -456,6 +487,214 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
         <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
       <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
       <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uRW">
+    <p class="cap">Bản thử bấm của khung R, đã tới thẻ cuối · trả lời lại toàn Không; khung mang sổ sức khoẻ của người mẫu (data-book). Người mẫu mang bầu, chưa hỏi bác sĩ sản, đang chỉ đi bộ: dòng mang bầu không gỡ theo câu trả lời mới (luật 2, 7), nên Tiếp sang 0.8a RW (chủ vẫn đi bộ nhẹ). Sau sinh tuần 4 và sau 6.1 cũng sang RW (oracle O-31, O-45, O-53 / O-55) (R16.4, R17.7, R17.13, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="end" data-ans="n,n,n,n,n,n,n,n" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;walk&quot;, &quot;answers&quot;: {&quot;yes&quot;: [7], &quot;preg&quot;: &quot;bau&quot;}, &quot;book&quot;: [{&quot;line&quot;: &quot;preg&quot;, &quot;type&quot;: &quot;hold&quot;, &quot;status&quot;: &quot;walk&quot;}], &quot;self_light&quot;: false, &quot;preg&quot;: &quot;bau&quot;, &quot;asked_ob&quot;: false}">
+      <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:527/680"><img data-m="ser" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn cầm sổ tay, chăm chú nghe chủ"><img data-m="ser_yes" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="ser_no" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad"><div class="card qc" aria-live="polite"><div class="qtop"><span class="caps"></span></div>
+        <p class="qt"></p><p class="qh"></p></div>
+        <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
+      <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
+      <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button><button class="btn-main" data-toast="Bản mẫu: về 5.7.">Xong</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uRG">
+    <p class="cap">Bản thử bấm của khung R, đã tới thẻ cuối · trả lời lại toàn Không; khung mang sổ sức khoẻ của người mẫu (data-book). Người mẫu như khung R, đang chỉ đi bộ vì câu đau, tức ngực, không còn lý do nào khác: dòng câu 3 thành chưa gỡ và Không (đã hạ bậc), Tiếp sang 0.8a RG, lối ra chỉ bác sĩ (O-01) (R16.4, R17.8, L-05, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="end" data-ans="n,n,n,n,n,n,n,n" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;walk&quot;, &quot;answers&quot;: {&quot;yes&quot;: [3]}, &quot;book&quot;: [{&quot;line&quot;: &quot;q3&quot;, &quot;type&quot;: &quot;red&quot;, &quot;status&quot;: &quot;open&quot;, &quot;answer&quot;: &quot;Có&quot;, &quot;prev&quot;: null}], &quot;self_light&quot;: false, &quot;asked_ob&quot;: false}">
+      <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:527/680"><img data-m="ser" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn cầm sổ tay, chăm chú nghe chủ"><img data-m="ser_yes" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="ser_no" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad"><div class="card qc" aria-live="polite"><div class="qtop"><span class="caps"></span></div>
+        <p class="qt"></p><p class="qh"></p></div>
+        <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
+      <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
+      <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button><button class="btn-main" data-toast="Bản mẫu: về 5.7.">Xong</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uRL">
+    <p class="cap">Bản thử bấm của khung R, đã tới thẻ cuối · trả lời lại toàn Không; khung mang sổ sức khoẻ của người mẫu (data-book). Người mẫu Nam 52 tuổi, ở chế độ nhẹ vì huyết áp cao (dòng vàng): Tiếp sang 0.8a RL, lối ra 12 tuần và 24 buổi (O-12) (R16.4, R17.23, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nam" data-step="end" data-ans="n,n,n,n,n,n,n" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;light&quot;, &quot;answers&quot;: {&quot;yes&quot;: [2], &quot;sub2&quot;: &quot;Không&quot;}, &quot;book&quot;: [{&quot;line&quot;: &quot;q2&quot;, &quot;type&quot;: &quot;yellow&quot;, &quot;status&quot;: &quot;on&quot;}], &quot;self_light&quot;: false, &quot;asked_ob&quot;: false}">
+      <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:527/680"><img data-m="ser" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn cầm sổ tay, chăm chú nghe chủ"><img data-m="ser_yes" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="ser_no" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad"><div class="card qc" aria-live="polite"><div class="qtop"><span class="caps"></span></div>
+        <p class="qt"></p><p class="qh"></p></div>
+        <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
+      <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
+      <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button><button class="btn-main" data-toast="Bản mẫu: về 5.7.">Xong</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uRD">
+    <p class="cap">Bản thử bấm của khung R, đã tới thẻ cuối · trả lời lại toàn Không; khung mang sổ sức khoẻ của người mẫu (data-book). Người mẫu Nam 58 tuổi, ở chế độ nhẹ vì bệnh tim (dòng đỏ đã gỡ cho chế độ nhẹ): Tiếp sang 0.8a RD, lối ra chỉ bác sĩ (O-07) (R16.4, R17.23, L-06, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nam" data-step="end" data-ans="n,n,n,n,n,n,n" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;light&quot;, &quot;answers&quot;: {&quot;yes&quot;: [1]}, &quot;book&quot;: [{&quot;line&quot;: &quot;q1&quot;, &quot;type&quot;: &quot;red&quot;, &quot;status&quot;: &quot;light&quot;, &quot;answer&quot;: &quot;Có&quot;, &quot;prev&quot;: null}], &quot;self_light&quot;: false, &quot;asked_ob&quot;: false}">
+      <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:527/680"><img data-m="ser" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn cầm sổ tay, chăm chú nghe chủ"><img data-m="ser_yes" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="ser_no" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad"><div class="card qc" aria-live="polite"><div class="qtop"><span class="caps"></span></div>
+        <p class="qt"></p><p class="qh"></p></div>
+        <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
+      <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
+      <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button><button class="btn-main" data-toast="Bản mẫu: về 5.7.">Xong</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uRK">
+    <p class="cap">Bản thử bấm của khung R, đã tới thẻ cuối · trả lời lại toàn Không; khung mang sổ sức khoẻ của người mẫu (data-book). Người mẫu sau sinh tuần 9, đã khám, đang ở chế độ nhẹ (dòng giữ): câu 7 trả lời Không, dòng sau sinh vẫn giữ (luật 2), thẻ cuối ghi Sau sinh · Khăn vẫn đếm tuần cạnh viên Không (V-34; câu nhớ trả lời Có thì ghi Khăn nhớ); Tiếp sang 0.8a RK, lối ra theo mốc tuần 12 (O-37) (R16.4, R17.23, R17.14, L-06, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="end" data-ans="n,n,n,n,n,n,n,n" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;light&quot;, &quot;answers&quot;: {&quot;yes&quot;: [7], &quot;preg&quot;: &quot;sinh&quot;, &quot;born&quot;: {&quot;how&quot;: &quot;Sinh thường&quot;, &quot;weeks&quot;: 9, &quot;checked&quot;: &quot;Rồi&quot;}}, &quot;book&quot;: [{&quot;line&quot;: &quot;born&quot;, &quot;type&quot;: &quot;hold&quot;, &quot;status&quot;: &quot;light&quot;}], &quot;self_light&quot;: false, &quot;born&quot;: {&quot;how&quot;: &quot;Sinh thường&quot;, &quot;checked&quot;: &quot;Rồi&quot;, &quot;weeks&quot;: 9}, &quot;preg&quot;: &quot;sinh&quot;, &quot;asked_ob&quot;: false}">
+      <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:527/680"><img data-m="ser" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn cầm sổ tay, chăm chú nghe chủ"><img data-m="ser_yes" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="ser_no" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad"><div class="card qc" aria-live="polite"><div class="qtop"><span class="caps"></span></div>
+        <p class="qt"></p><p class="qh"></p></div>
+        <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
+      <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
+      <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button><button class="btn-main" data-toast="Bản mẫu: về 5.7.">Xong</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uRN">
+    <p class="cap">Trả lời lại, câu 7 khi app đang đếm tuần sau sinh (sinh thường tuần 7, chưa xác nhận khám hậu sản, đang chỉ đi bộ) · câu 7 vẫn hỏi Có / Không (O-34 Không thì RW, O-35 Có như cũ thì Xong); chủ chọn Có thì câu phụ không hỏi lại mà là khối Khăn vẫn nhớ (luật 7, FABLE L-27): mỗi dòng giữ đang mở một câu, kèm nút xác nhận và liên kết sửa số của riêng nó (M-21). Vẽ ở đây: chủ sinh cách đây 7 tuần, nút Tôi đã khám hậu sản, được tập (sang 0.8a DS theo TN08.press), dòng xám Đã khám rồi thì báo Khăn: (V-31); nhãn thẻ chỉ ghi số câu, kèm viên Có ✓; bong bóng Chưa có gì mới thì chủ bấm Tiếp. Liên kết Số tuần chưa đúng? mở tấm Sửa số tuần (có Để như cũ: đóng, không lưu; V-35), bấm Lưu thì hỏi lại một lần: Chủ chắc chứ? Khăn sẽ đếm lại từ số mới. (người dùng chốt L-27); số mới là một thao tác trên bản sổ đang chờ ghi (T-SUA-TUAN, L-33), ghi vào sổ khi bấm nút cuối của khung kết quả (M-5, M-17.2). Có chuyện mới chỉ ở khối của câu 6 (Một ca mổ khác, khung RN6) và khối câu 7 của người sau sinh: Có chuyện mới: Mang bầu lần nữa mở thẳng câu tuần thai để THÊM một dòng mang bầu, dòng cũ giữ nguyên (M-10, M-26); lùi ra ở bước đó thì bỏ chuỗi, chưa lưu gì (M-17.2). Khối câu 7 của người mang bầu không có lối này mà có hai liên kết kết thúc thai kỳ (khung RNB). Không ở câu nhớ không xoá gì (luật 2). Sinh mổ chưa được cho tập: Bác sĩ đã cho tập sang 0.8a DC; sinh thường dưới 6 tuần: dòng còn mấy tuần tới mốc, không có nút. Mổ 3–12 tháng không đếm tuần nên vẫn hỏi câu phụ như cũ (R16.4, R17.10, R17.14, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="m7" data-ans="n,n,n,n,n,n,y" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;walk&quot;, &quot;answers&quot;: {&quot;yes&quot;: [7], &quot;preg&quot;: &quot;sinh&quot;, &quot;born&quot;: {&quot;how&quot;: &quot;Sinh thường&quot;, &quot;weeks&quot;: 7, &quot;checked&quot;: &quot;Chưa&quot;}}, &quot;book&quot;: [{&quot;line&quot;: &quot;born&quot;, &quot;type&quot;: &quot;hold&quot;, &quot;status&quot;: &quot;walk&quot;}], &quot;self_light&quot;: false, &quot;born&quot;: {&quot;how&quot;: &quot;Sinh thường&quot;, &quot;checked&quot;: &quot;Chưa&quot;, &quot;weeks&quot;: 7}, &quot;preg&quot;: &quot;sinh&quot;, &quot;asked_ob&quot;: false}">
+      <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:527/680"><img data-m="ser" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn cầm sổ tay, chăm chú nghe chủ"><img data-m="ser_yes" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="ser_no" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad"><div class="card qc" aria-live="polite"><div class="qtop"><span class="caps"></span></div>
+        <p class="qt"></p><p class="qh"></p></div>
+        <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
+      <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
+      <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button><button class="btn-main" data-toast="Bản mẫu: về 5.7.">Xong</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uRNB">
+    <p class="cap">Mới · trả lời lại, câu 7 của người mang bầu (tuần 20, chưa hỏi bác sĩ sản, đang chỉ đi bộ) · khối Khăn vẫn nhớ: chủ đang mang bầu tuần 20, nút Bác sĩ đã đồng ý cho tôi tập (sang 0.8a DB theo TN08.press; sau dừng ở nhóm sản khoa thì Bác sĩ sản cho tập lại sang 6.1 PR) và liên kết Số tuần chưa đúng? sửa tuần thai (M-22, người dùng chốt theo Fable). Không có Có chuyện mới, không có Đang mang bầu / Đã sinh (M-26, oracle N-24); chỉ hai liên kết kết thúc thai kỳ, cùng chuyển trạng thái với 5.7: Tôi đã sinh em bé mở thẳng câu phụ đã sinh của câu 7 (T-BAU-SINH, L-36); Tôi không còn mang bầu (T-BAU-HET) không hỏi lại câu 7 (L-45, người dùng chốt 2026-12-10): ô câu 7 thành bước có dòng Khăn không hỏi lại câu này nữa. Chủ bấm Tiếp khi sẵn sàng. (viên Không, không có dấu tích, như viên ở thẻ cuối), bong bóng Cảm ơn chủ đã báo Khăn. (K.THANKS_BAO, như 5.7 K), dáng nghiêm; chữ của bước này là chữ nháp (chờ D16); cả hai chạy trên bản sổ đang chờ ghi, sổ chỉ ghi khi bấm nút cuối của khung kết quả, lùi ra ở bước đầu của chuỗi thì về khối này, chưa lưu gì (M-17.2, bất biến 12) (R16.4, R17.10, R17.13, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="m7" data-ans="n,n,n,n,n,n,y" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;walk&quot;, &quot;answers&quot;: {&quot;yes&quot;: [7], &quot;preg&quot;: &quot;bau&quot;, &quot;week&quot;: 20}, &quot;book&quot;: [{&quot;line&quot;: &quot;preg&quot;, &quot;type&quot;: &quot;hold&quot;, &quot;status&quot;: &quot;walk&quot;}], &quot;self_light&quot;: false, &quot;preg&quot;: &quot;bau&quot;, &quot;asked_ob&quot;: false, &quot;week&quot;: 20}">
+      <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:527/680"><img data-m="ser" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn cầm sổ tay, chăm chú nghe chủ"><img data-m="ser_yes" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="ser_no" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad"><div class="card qc" aria-live="polite"><div class="qtop"><span class="caps"></span></div>
+        <p class="qt"></p><p class="qh"></p></div>
+        <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
+      <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
+      <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button><button class="btn-main" data-toast="Bản mẫu: về 5.7.">Xong</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uRN6">
+    <p class="cap">Mới · trả lời lại, câu 6 khi app đang đếm tuần sau mổ (mổ loại khác dưới 12 tuần, tuần 5, bác sĩ mổ chưa cho tập, đang chỉ đi bộ; oracle N-22) · khối Khăn vẫn nhớ: chủ mổ cách đây 5 tuần, dòng xám Bác sĩ mổ cho tập rồi thì báo Khăn:, nút Bác sĩ mổ đã cho tập (nhãn riêng của T-MO-OK, M-14; sang 0.8a RU theo TN08.press), Số tuần chưa đúng? (L-27) và Có chuyện mới: Một ca mổ khác mở câu phụ của câu 6 để THÊM một dòng mổ, dòng cũ giữ nguyên (M-10, M-26); lùi ra ở câu phụ đó thì về khối này, chưa lưu gì (M-17.2). Ca sinh mổ của câu 7 cũng hiện ở khối này, ghi (câu 7), nút của nó ở câu 7. Người mẫu Nam: 7 câu (R16.4, R17.10, R17.12, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nam" data-step="m6" data-ans="n,n,n,n,n,y" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;walk&quot;, &quot;answers&quot;: {&quot;yes&quot;: [6], &quot;surgery&quot;: {&quot;when&quot;: &quot;Dưới 12 tuần&quot;, &quot;what&quot;: &quot;Loại khác&quot;, &quot;cleared&quot;: &quot;Chưa&quot;, &quot;weeks&quot;: 5}}, &quot;book&quot;: [{&quot;line&quot;: &quot;surgery&quot;, &quot;type&quot;: &quot;hold&quot;, &quot;status&quot;: &quot;walk&quot;}], &quot;self_light&quot;: false, &quot;surgery&quot;: {&quot;when&quot;: &quot;Dưới 12 tuần&quot;, &quot;what&quot;: &quot;Loại khác&quot;, &quot;cleared&quot;: &quot;Chưa&quot;, &quot;weeks&quot;: 5}, &quot;asked_ob&quot;: false}">
+      <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:527/680"><img data-m="ser" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn cầm sổ tay, chăm chú nghe chủ"><img data-m="ser_yes" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="ser_no" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad"><div class="card qc" aria-live="polite"><div class="qtop"><span class="caps"></span></div>
+        <p class="qt"></p><p class="qh"></p></div>
+        <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
+      <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
+      <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button><button class="btn-main" data-toast="Bản mẫu: về 5.7.">Xong</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uRN2">
+    <p class="cap">Mới · khối Khăn vẫn nhớ khi câu 7 có hai dòng giữ đang mở (oracle N-25 sau bước 1: sau sinh tuần 9 đã khám, rồi Có chuyện mới: Mang bầu lần nữa, tuần 6) · mỗi dòng một câu, kèm nút xác nhận và liên kết sửa số của riêng nó (M-21): dòng sau sinh ở chế độ nhẹ không có nút; dòng mang bầu chưa hỏi bác sĩ sản có nút Bác sĩ đã đồng ý cho tôi tập (sang 0.8a DB theo TN08.press) và sửa tuần thai (M-22). Có dòng mang bầu mở nên khối không có Có chuyện mới, chỉ hai liên kết kết thúc thai kỳ (M-26). Hai dòng trở lên thì Khăn nhỏ lại để nút Tiếp còn trong màn. Tôi không còn mang bầu (L-45, người dùng chốt 2026-12-10): câu 7 không hỏi lại; dòng sau sinh còn nhớ nên ô câu 7 là khối chỉ còn dòng đó, kèm Số tuần chưa đúng?, bong bóng Cảm ơn chủ đã báo Khăn.; lượt này không có Có chuyện mới: Mang bầu lần nữa vì chủ vừa báo không còn mang bầu; kết quả RG dạng mốc giữ (0.8a RGK, oracle R5-10). Lùi ra ở bước đó thì về khối này, chưa lưu gì (M-17.2) (R16.4, R17.10, R17.13, R17.14, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="m7" data-ans="n,n,n,n,n,n,y" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;walk&quot;, &quot;answers&quot;: {&quot;yes&quot;: [7], &quot;preg&quot;: &quot;bau&quot;, &quot;week&quot;: 6}, &quot;book&quot;: [{&quot;line&quot;: &quot;born&quot;, &quot;type&quot;: &quot;hold&quot;, &quot;status&quot;: &quot;light&quot;}, {&quot;line&quot;: &quot;preg&quot;, &quot;type&quot;: &quot;hold&quot;, &quot;status&quot;: &quot;walk&quot;}], &quot;self_light&quot;: false, &quot;born&quot;: {&quot;how&quot;: &quot;Sinh thường&quot;, &quot;checked&quot;: &quot;Rồi&quot;, &quot;weeks&quot;: 9}, &quot;preg&quot;: &quot;bau&quot;, &quot;asked_ob&quot;: false, &quot;week&quot;: 6}">
+      <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:527/680"><img data-m="ser" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn cầm sổ tay, chăm chú nghe chủ"><img data-m="ser_yes" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="ser_no" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad"><div class="card qc" aria-live="polite"><div class="qtop"><span class="caps"></span></div>
+        <p class="qt"></p><p class="qh"></p></div>
+        <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
+      <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
+      <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button><button class="btn-main" data-toast="Bản mẫu: về 5.7.">Xong</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uKH7">
+    <p class="cap">Mới · từ 5.7 K (Tôi không còn mang bầu → Tiếp) vào 0.8 R, lượt mang data-ctl bau_het; người mẫu mang bầu, bác sĩ sản đã đồng ý (5.7 J) · tới ô câu 7 thì không hỏi lại (L-45, người dùng chốt 2026-12-10): bước có dòng Khăn không hỏi lại câu này nữa. Chủ bấm Tiếp khi sẵn sàng., nhãn Câu 7 / 8, viên Không không có dấu tích (lời nhẹ như 5.7 K, điều phối yêu cầu); sổ ghi câu 7 là Không; bong bóng Cảm ơn chủ đã báo Khăn. (K.THANKS_BAO, như 5.7 K), dáng nghiêm, không vui mừng; Tiếp đi tiếp câu 8. Chữ của bước này là chữ nháp (chờ D16). Không ô câu 7 nào bấm được trong lượt này, kể cả khi lùi; lùi từ đây về câu 6, từ câu 1 về 5.7 (R17.13, R16.4, M-17.2)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="h7" data-ans="n,n,n,n,n,n" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;light&quot;, &quot;answers&quot;: {&quot;yes&quot;: [7], &quot;preg&quot;: &quot;bau&quot;}, &quot;book&quot;: [{&quot;line&quot;: &quot;preg&quot;, &quot;type&quot;: &quot;hold&quot;, &quot;status&quot;: &quot;light&quot;}], &quot;self_light&quot;: false, &quot;preg&quot;: &quot;bau&quot;, &quot;asked_ob&quot;: true}" data-ctl="[{&quot;t&quot;: &quot;bau_het&quot;}]">
+      <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:527/680"><img data-m="ser" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn cầm sổ tay, chăm chú nghe chủ"><img data-m="ser_yes" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="ser_no" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad"><div class="card qc" aria-live="polite"><div class="qtop"><span class="caps"></span></div>
+        <p class="qt"></p><p class="qh"></p></div>
+        <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
+      <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
+      <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button><button class="btn-main" data-toast="Bản mẫu: về 5.7.">Xong</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uKHE">
+    <p class="cap">Mới · thẻ cuối của cùng lượt KH7 (toàn Không, oracle N-27 / N-54) · câu 7 ghi Không, kèm chữ nhỏ · đã báo Khăn (L-45, V-47); Tiếp sang 0.8a RD: chế độ nhẹ, lối ra chỉ bằng bác sĩ, vì dòng sau thai kỳ (R17.13, M-17.3); sổ chỉ ghi khi bấm nút cuối của khung kết quả (M-17.2) (R17.13, R16.4, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="end" data-ans="n,n,n,n,n,n,n,n" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;light&quot;, &quot;answers&quot;: {&quot;yes&quot;: [7], &quot;preg&quot;: &quot;bau&quot;}, &quot;book&quot;: [{&quot;line&quot;: &quot;preg&quot;, &quot;type&quot;: &quot;hold&quot;, &quot;status&quot;: &quot;light&quot;}], &quot;self_light&quot;: false, &quot;preg&quot;: &quot;bau&quot;, &quot;asked_ob&quot;: true}" data-ctl="[{&quot;t&quot;: &quot;bau_het&quot;}]">
+      <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:527/680"><img data-m="ser" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn cầm sổ tay, chăm chú nghe chủ"><img data-m="ser_yes" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="ser_no" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad"><div class="card qc" aria-live="polite"><div class="qtop"><span class="caps"></span></div>
+        <p class="qt"></p><p class="qh"></p></div>
+        <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
+      <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
+      <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button><button class="btn-main" data-toast="Bản mẫu: về 5.7.">Xong</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uKM7">
+    <p class="cap">Mới · từ 5.7 K khi sổ còn nhớ một ca sinh (oracle R5-09: sau sinh tuần 16 đã khám, chế độ nhẹ, cùng mang bầu tuần 4 đã được bác sĩ sản đồng ý) · Tôi không còn mang bầu, câu 7 không hỏi lại (L-45, người dùng chốt 2026-12-10): ô câu 7 là khối Khăn vẫn nhớ chỉ còn dòng sau sinh, kèm Số tuần chưa đúng?; bong bóng Cảm ơn chủ đã báo Khăn.; lượt này không có Có chuyện mới: Mang bầu lần nữa vì chủ vừa báo không còn mang bầu. Kết quả 0.8a RK: chế độ nhẹ, mốc giữ, 5.7 JP (R17.13, R17.14, R16.4, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="m7" data-ans="n,n,n,n,n,n,y" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;light&quot;, &quot;answers&quot;: {&quot;yes&quot;: [7], &quot;preg&quot;: &quot;bau&quot;, &quot;week&quot;: 4}, &quot;book&quot;: [{&quot;line&quot;: &quot;born&quot;, &quot;type&quot;: &quot;hold&quot;, &quot;status&quot;: &quot;light&quot;}, {&quot;line&quot;: &quot;preg&quot;, &quot;type&quot;: &quot;hold&quot;, &quot;status&quot;: &quot;light&quot;}], &quot;self_light&quot;: false, &quot;born&quot;: {&quot;how&quot;: &quot;Sinh thường&quot;, &quot;checked&quot;: &quot;Rồi&quot;, &quot;weeks&quot;: 16}, &quot;preg&quot;: &quot;bau&quot;, &quot;asked_ob&quot;: true, &quot;week&quot;: 4}" data-ctl="[{&quot;t&quot;: &quot;bau_het&quot;}]">
+      <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:527/680"><img data-m="ser" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn cầm sổ tay, chăm chú nghe chủ"><img data-m="ser_yes" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="ser_no" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad"><div class="card qc" aria-live="polite"><div class="qtop"><span class="caps"></span></div>
+        <p class="qt"></p><p class="qh"></p></div>
+        <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
+      <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
+      <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button><button class="btn-main" data-toast="Bản mẫu: về 5.7.">Xong</button></div>
+      <div class="toast" role="status"></div>
+      <div class="home"></div>
+    </div></div></div>
+  </section>
+  <section class="unit" id="uRNL">
+    <p class="cap">Mới · trả lời lại, câu 7 khi sổ còn nhớ một ca sinh đã được bác sĩ cho tập bình thường (T-BT ở tuần 14; oracle R6-40, R6-49; L-55, Phụ lục mục 12, 16, 17) · ô câu 7 là khối Khăn vẫn nhớ: chủ sinh cách đây 14 tuần, bác sĩ đã cho tập bình thường (K.Q7_LIFTED), không hỏi câu phụ, không có nút bác sĩ; có Số tuần chưa đúng? (sửa xuống dưới tuần 12 thì lần cho tập không còn tính, dòng mở lại ở chế độ nhẹ, L-48) và Có chuyện mới: Mang bầu lần nữa / Một ca sinh khác. Khai lại đúng ca cũ thì không ghi gì, ra Xong (P6). Tới tuần 52 còn nhớ; từ tuần 53 dòng hết hạn, câu 7 hỏi mới như thường (R17.14, R16.4, chờ D16)</p>
+    <div class="phone"><div class="fit"><div class="screen w8" data-who="Khăn" data-sex="Nữ" data-step="m7" data-ans="n,n,n,n,n,n,y" data-sub="{}" data-k6="5.7" data-book="{&quot;mode&quot;: &quot;normal&quot;, &quot;answers&quot;: {&quot;yes&quot;: [7]}, &quot;book&quot;: [{&quot;line&quot;: &quot;born&quot;, &quot;type&quot;: &quot;hold&quot;, &quot;status&quot;: &quot;normal&quot;, &quot;lifted_at_weeks&quot;: 14}], &quot;self_light&quot;: false, &quot;born&quot;: {&quot;how&quot;: &quot;Sinh thường&quot;, &quot;checked&quot;: &quot;Rồi&quot;, &quot;weeks&quot;: 14}, &quot;preg&quot;: &quot;sinh&quot;, &quot;asked_ob&quot;: false}">
+      <div class="status"><span>17:49</span><svg width="68" height="14" viewBox="0 0 68 14" fill="#2A2340" aria-hidden="true"><rect x="0" y="9" width="4" height="5" rx="1.5"/><rect x="6" y="6" width="4" height="8" rx="1.5"/><rect x="12" y="3" width="4" height="11" rx="1.5"/><rect x="18" y="0" width="4" height="14" rx="1.5"/><path d="M36 3.2c3 0 5.6 1.2 7.5 3.1l-1.900 1.900A7.900 7.900 0 0 0 36 6c-2.200 0-4.200.900-5.600 2.200l-1.900-1.900A10.600 10.600 0 0 1 36 3.200zm0 5.300c1.500 0 2.900.600 3.900 1.600L36 14l-3.900-3.900c1-1 2.400-1.600 3.900-1.600z"/><rect x="48" y="1" width="20" height="12" rx="4"/></svg></div>
+      <div class="pad topbar k6"><button class="roundbtn" aria-label="Quay lại" data-k7="5.7"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#2A2340" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5 5 8l5.500 5.500"/></svg></button></div>
+      <div class="hd8"><h2>Vài câu về sức khoẻ</h2></div>
+      <div class="pad ask"><div class="v" style="--ar:527/680"><img data-m="ser" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt="Khăn cầm sổ tay, chăm chú nghe chủ"><img data-m="ser_yes" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="1" alt=""><img data-m="ser_no" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-dref="0" alt=""></div><div class="bubble left" aria-live="polite"></div></div>
+      <div class="pad"><div class="card qc" aria-live="polite"><div class="qtop"><span class="caps"></span></div>
+        <p class="qt"></p><p class="qh"></p></div>
+        <div class="card subc" aria-live="polite" hidden><div class="qtop"><span class="caps"></span><span class="pick"></span></div><div class="rows"></div></div></div>
+      <div class="yn" role="group" aria-label="Trả lời"><button class="opt" data-i="0" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Có</span></button><button class="opt" data-i="1" aria-pressed="false"><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l">Không</span></button><button class="opt" data-i="2" aria-pressed="false" hidden><span class="bdg"><svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FFFFFF" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5l2.5 2.500 4.500-5.500"/></svg></span><span class="l"></span></button></div>
+      <div class="pad panel p8" hidden><button class="btn-main go8">Tiếp</button><button class="btn-main" data-toast="Bản mẫu: về 5.7.">Xong</button></div>
       <div class="toast" role="status"></div>
       <div class="home"></div>
     </div></div></div>
@@ -513,24 +752,329 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     return out;
   }
   function afterConfirm(yes,S,done){return walkUntil(yes,S).filter(function(r){return r!==done}).length?'walk':'light'}
-  /* which 0.8a variant the end card opens (onboarding id, K6 id when reopened from 5.7); app.html routes by screen id only */
-  function variant(yes,S){
-    var g=group(yes,S),h=hold(yes,S),w=walkUntil(yes,S);
+  /* which 0.8a variant the end card opens (onboarding id, K6 id when reopened from 5.7); app.html routes by screen id only.
+     One table fed by (group, hold, walk reasons) of the onboarding answers. A K6 re-answer is routed by the health record (bkResult) */
+  function variantOf(g,h,w){
     if(g==='red'){
       if(h.indexOf('bau')>=0)return ['B','RB','mang bầu, chờ bác sĩ sản'];
       /* N-01: red answer plus another walking reason (e.g. vaginal birth before week 6): after "đã hỏi bác sĩ" she still walks */
-      if(w.indexOf('bs')>=0)return afterConfirm(yes,S,'bs')==='walk'?['EP','RE','nhóm đỏ, hỏi bác sĩ xong vẫn chỉ đi bộ tới mốc']:['E','RE','nhóm đỏ'];
+      if(w.indexOf('bs')>=0)return w.some(function(r){return r!=='bs'})?['EP','RE','nhóm đỏ, hỏi bác sĩ xong vẫn chỉ đi bộ tới mốc']:['E','RE','nhóm đỏ'];
       if(w.indexOf('mo')>=0)return ['M','RM','mới mổ, chưa được cho tập'];
       if(w.indexOf('hs6')>=0)return ['S','RS','sau sinh, chỉ đi bộ tới mốc khám hậu sản'];
       if(w.indexOf('cs')>=0)return ['SC','RS','sinh mổ, chờ bác sĩ cho tập'];   /* C-section not cleared: no week count; K6 form RS */
       return ['SW','RS','sau sinh, chờ khám hậu sản'];      /* 'hs' (N-07); the K6 form RS */
     }
     if(g==='yellow')return h.length?['VH','RH','nhóm vàng, giữ chế độ nhẹ tới mốc']:['V','RV','nhóm vàng'];
+    if(g==='light'&&h.indexOf('bau')>=0)return null;        /* pregnant, obstetrician agreed: light the whole pregnancy, no form */
     if(g==='light'){if(h.indexOf('sinh')>=0)return ['T','RT','sau sinh, chế độ nhẹ'];
       if(h.indexOf('mo')>=0)return ['U','RU','mới mổ, chế độ nhẹ tới hết tuần 12'];
       return ['UJ','RJ','mổ 3–12 tháng, chế độ nhẹ tới khi được tập bình thường']}   /* R17.12 row 2, cleared: no week mark */
     return null;
   }
+  function variant(yes,S){return variantOf(group(yes,S),hold(yes,S),walkUntil(yes,S))}
+  /* ===== fix round 4 phase B (fix16\REANSWER-MODEL.md BẢN 3, 2026-12-10): ONE health record ("sổ sức khoẻ") for every re-answer of 0.8
+     and every record-writing button (§6). Written from the model's §1–§7, apart from data_all t_*; check08 runs both against
+     t\oracle_reanswer.json and t\oracle_reanswer_r3.json. A book is the oracle's `start` object: {mode, answers, book: [rows],
+     self_light, preg, week, born, surgery, asked_ob, ob_stop, after61, after61_cleared}. Rows: red q1 q3 q4 q8 q2sub q5sub (open / light /
+     normal / closed; answer, prev); yellow q2 q5 q6 (on / out, reached; q5's `which` only grows); hold preg born surgery (walk / light
+     derived from the details, R17.12–R17.14, or the STORED past = created past its week-12 mark and examined, forces nothing (T-TAO) /
+     closed = pregnancy ended, an old birth row replaced (M-21); a second row of a kind is <kind><N> with its own `det`); event after61
+     ob_stop postpreg (open / light / normal / closed). User rulings: Q-A, M-9, L-27, M-12, Q-B, Q-C, "follow Fable" on M-13 … M-27 */
+  var BK={red:{1:'q1',3:'q3',4:'q4',8:'q8'},docRed:['q1','q8'],docWhich:['Tiểu đường','Bệnh thận'],order:['preg','hold','doctor','12w']};
+  function bkClone(o){return JSON.parse(JSON.stringify(o==null?{}:o))}
+  function bkRows(b){return b.book||(b.book=[])}
+  function bkRow(b,line){return b?bkRows(b).filter(function(r){return r.line===line})[0]:null}
+  function bkKind(r){return r.line.replace(/\d+$/,'')}
+  function bkHas(a,n){return ((a&&a.yes)||[]).indexOf(n)>=0}
+  function bkPick(o,keys){var r={};(keys||['how','when','what','cleared','checked','weeks']).forEach(function(k){if(o&&o[k]!==undefined&&o[k]!==null)r[k]=o[k]});return r}
+  function bkDet(b,r){if(!r)return null;if(r.det)return r.det;var k=bkKind(r);
+    return k==='preg'?{asked_ob:!!b.asked_ob,week:b.week}:k==='born'?(b.born||null):k==='surgery'?(b.surgery||null):null}
+  /* R17.12–R17.14: a hold row walks or is light from its details, unless it is stored past / closed. Past week 12 a row that was light or
+     walking stays light: it leaves only by its own exit (R17.23, then 6.17), never by a re-answer or a week fix (§2 rule 2) */
+  function bkHoldStatus(b,r){if(r.status==='past'||r.status==='closed'||r.status==='normal'||r.status==='expired')return r.status;var d=bkDet(b,r),k=bkKind(r);if(!d)return r.status;
+    if(k==='preg')return d.asked_ob?'light':'walk';
+    if(k==='born'){if(d.how==='Sinh mổ')return (d.cleared||(!r.det&&b.surgery||{}).cleared)!=='Rồi'?'walk':'light';
+      return !(d.weeks>=6)||d.checked!=='Rồi'?'walk':'light'}
+    return d.cleared!=='Rồi'?'walk':'light'}
+  /* the hold that has a week-12 mark (birth, surgery under 12 weeks), and whether it is past it */
+  function bkHasMark(b,r){var k=bkKind(r);return k==='born'||(k==='surgery'&&(bkDet(b,r)||{}).when==='Dưới 12 tuần')}
+  function bkPastMark(b,r){var d=bkDet(b,r)||{};return bkHasMark(b,r)&&d.weeks!=null&&d.weeks>=12}
+  /* T-TAO: a birth / surgery row created past its mark AND examined (C-section, surgery: cleared) forces nothing (L-31, M-16) */
+  function bkBornPast(b,r){var d=bkDet(b,r)||{};if(!bkPastMark(b,r))return false;var k=bkKind(r);
+    return k==='born'?(d.how==='Sinh mổ'?(d.cleared||(!r.det&&b.surgery||{}).cleared)==='Rồi':d.checked==='Rồi'):d.cleared==='Rồi'}
+  /* fix round 6 (L-55, items 12, 17, 22, 25): a row that forces nothing (a birth lifted by T-BT or created past its mark; a surgery under
+     12 weeks lifted by T-BT) is remembered until week 52; from week 53 it is expired. A row still walking or light never expires */
+  function bkMemOld(b,r){var k=bkKind(r);if(k!=='born'&&k!=='surgery')return false;if(r.status==='expired')return true;var d=bkDet(b,r);
+    if(k==='born')return (r.status==='normal'||r.status==='past')&&!!d&&+d.weeks>52;
+    return r.status==='normal'&&!!d&&d.when==='Dưới 12 tuần'&&+(d.weeks||0)>52}
+  /* before its week-12 mark: a birth, or a surgery under 12 weeks, under week 12 */
+  function bkBeforeMark(b,r){var d=bkDet(b,r)||{},k=bkKind(r);if(k==='born')return +d.weeks<12;return k==='surgery'&&d.when==='Dưới 12 tuần'&&+(d.weeks||0)<12}
+  function bkOpenPreg(b){return bkRows(b).filter(function(r){return r.type==='hold'&&bkKind(r)==='preg'&&r.status!=='closed'})[0]||null}
+  function bkForce(b,r){
+    if(r.type==='red')return r.status==='open'?(r.answer==='Không'?'light':'walk'):r.status==='light'?'light':null;
+    if(r.type==='yellow')return r.status==='on'?'light':null;
+    if(r.type==='hold'){var s=bkHoldStatus(b,r);return s==='walk'||s==='light'?s:null}
+    if(r.type==='event'){if(r.status==='closed'||r.status==='normal')return null;if(r.line==='postpreg')return 'light';
+      return r.status==='open'?'walk':'light'}
+    return null}
+  /* §3: walk if a row forces walking; else light if a row forces light or the chủ chose it; else normal */
+  function bkMode(b){var f=bkRows(b).map(function(r){return bkForce(b,r)});
+    return f.indexOf('walk')>=0?'walk':(f.indexOf('light')>=0||b.self_light)?'light':'normal'}
+  /* §3: the exit a row sets in light mode; lift = an open red Có row or an open event counted as confirmed (exit_when_light) */
+  function bkRowExit(b,r,lift){
+    if(r.type==='red'){if(r.status==='open'&&r.answer==='Không')return 'doctor';          /* stepped down: only the doctor (L-05) */
+      if(r.status==='light'||(lift&&r.status==='open'))return BK.docRed.indexOf(r.line)>=0?'doctor':'12w';return null}
+    if(r.type==='yellow'){if(r.status!=='on')return null;return (r.which||[]).some(function(w){return BK.docWhich.indexOf(w)>=0})?'doctor':'12w'}
+    if(r.type==='hold'){var s=bkHoldStatus(b,r);if(!(s==='light'||(lift&&s==='walk')))return null;var k=bkKind(r);
+      if(k==='preg')return 'preg';return bkHasMark(b,r)?'hold':'doctor'}               /* "mổ đặc biệt" 3–12 months: doctor */
+    if(r.type==='event'){if(r.status==='closed'||r.status==='normal')return null;if(r.line==='postpreg')return 'doctor';
+      return r.line==='after61'&&(r.status==='light'||lift)?'12w':null}
+    return null}
+  function bkStrict(xs){for(var i=0;i<BK.order.length;i++)if(xs.indexOf(BK.order[i])>=0)return BK.order[i];return 'none'}
+  /* fix round 6 (item 9, L-51, P3): preg · hold+doctor (a hold before its mark and a doctor-only row) · hold (before the mark) · doctor
+     (even beside holds past their mark) · hold (past the mark) · 12w; none when walking, normal, or light only by the chủ's own choice */
+  function bkExit(b){if(bkMode(b)!=='light')return 'none';var L=bkRows(b).filter(function(r){return bkForce(b,r)==='light'});if(!L.length)return 'none';
+    var ks=L.map(function(r){return bkRowExit(b,r)}),mh=function(bf){return L.some(function(r){return r.type==='hold'&&bkKind(r)!=='preg'&&bkHasMark(b,r)&&bkBeforeMark(b,r)===bf})};
+    if(ks.indexOf('preg')>=0)return 'preg';if(mh(true))return ks.indexOf('doctor')>=0?'hold+doctor':'hold';
+    if(ks.indexOf('doctor')>=0)return 'doctor';return mh(false)?'hold':'12w'}
+  /* exit_when_light: what the rows other than the holds would give in light mode (open red Có rows and open events as confirmed) */
+  function bkEwl(b){return bkStrict(bkRows(b).filter(function(r){return r.type!=='hold'}).map(function(r){return bkRowExit(b,r,true)}))}
+  function bkRedOpen(b,ans){return bkRows(b).some(function(r){return r.type==='red'&&r.status==='open'&&r.answer===ans})}
+  function bkHold(b,k,s,f){return bkRows(b).filter(function(r){return r.type==='hold'&&bkKind(r)===k&&bkHoldStatus(b,r)===s&&(!f||f(bkDet(b,r)||{}))})[0]}
+  /* the 5.7 family (BẢN 3 names: E-bs, I-61, I-mo, JM, IR, IR2) */
+  function bkF57(b){var m=bkMode(b),pg=bkOpenPreg(b),ev=function(l){var r=bkRow(b,l);return !!r&&r.status==='open'};
+    if(m==='normal')return 'A';
+    if(m==='walk'){
+      if(bkRedOpen(b,'Có')){                                                  /* L-44 (R17.8, R17.14): the other walking reason names the card */
+        if(pg){if(bkHoldStatus(b,pg)==='walk')return 'IR2';
+          return ev('ob_stop')||ev('after61')||bkRows(b).some(function(r){return r.type==='hold'&&r!==pg&&bkHoldStatus(b,r)==='walk'})?'IRO':'IR'}
+        return bkHold(b,'born','walk')?'IS2':bkHold(b,'surgery','walk')?'I2M':ev('after61')?'I26':'I'}
+      if(ev('after61'))return 'I-61';if(ev('ob_stop'))return 'IO';
+      if(bkHold(b,'preg','walk'))return 'IB';
+      var bw=bkHold(b,'born','walk');if(bw){var d=bkDet(b,bw)||{};return d.how==='Sinh mổ'?'IC':!(d.weeks>=6)?'IQ':'IP'}
+      if(bkHold(b,'surgery','walk'))return 'I-mo';
+      return 'I'}
+    if(bkHold(b,'preg','light'))return 'J';if(bkHold(b,'born','light'))return 'JP';
+    if(bkHold(b,'surgery','light',function(d){return d.when==='Dưới 12 tuần'}))return 'JM';
+    var x=bkExit(b);
+    if(x==='none')return 'G';
+    if(x==='doctor')return bkRedOpen(b,'Không')?'ES':'E-bs';
+    var w=bkRows(b).filter(function(r){return bkRowExit(b,r)==='12w'});
+    return w.length&&w.every(function(r){return r.reached})?'EM':'E'}
+  /* rule 7: câu 7 is remembered with an open pregnancy or a birth row; câu 6 with a surgery row under 12 weeks, or a C-section */
+  /* rule 7 as data_all.book_remembered (L-55, items 12, 25): a lifted birth / surgery under 12 weeks is remembered until week 52 */
+  function bkRem7(b){return !!(bkOpenPreg(b)||bkRows(b).some(function(r){return r.type==='hold'&&bkKind(r)==='born'&&r.status!=='closed'&&r.status!=='expired'&&!bkMemOld(b,r)}))}
+  function bkRem6(b){return bkRows(b).some(function(r){if(r.type!=='hold'||r.status==='closed'||r.status==='expired'||bkMemOld(b,r))return false;var k=bkKind(r),d=bkDet(b,r)||{};
+    if(r.status==='normal')return (k==='surgery'&&d.when==='Dưới 12 tuần')||(k==='born'&&d.how==='Sinh mổ');   /* items 25, 26 */
+    return (k==='surgery'&&d.when==='Dưới 12 tuần')||(k==='born'&&d.how==='Sinh mổ')})}
+  /* M-12: identical answers. A remembered câu 6 / 7 answered Có carries no câu phụ, so its details are not compared */
+  function bkNorm(b,a){a=a||{};var y=(a.yes||[]).slice().sort(function(p,q){return p-q}),o=[y];
+    if(y.indexOf(2)>=0)o.push(a.sub2||'');
+    if(y.indexOf(5)>=0)o.push(a.sub5||'',(a.which||[]).slice().sort());
+    if(y.indexOf(6)>=0&&(!bkRem6(b)||(a.surgery&&a.surgery.new)))o.push(bkPick(a.surgery||{},['when','what','cleared','weeks','new']));
+    if(y.indexOf(7)>=0&&(!bkRem7(b)||a.new))o.push(a.preg||'',a.week||'',bkPick(a.born||{}),!!a.new);
+    return JSON.stringify(o)}
+  function bkSame(b,a){return bkNorm(b,b.answers||{yes:[]})===bkNorm(b,a)}
+  /* the answers a book keeps: never the week fix (L-33), never the "Có chuyện mới" marks (an operation, like the fix) */
+  function bkKeep(a){var k=bkClone(a||{yes:[]});delete k.fix;delete k.new;if(k.surgery)delete k.surgery.new;return k}
+  /* the controls of one turn, applied in order on the pending copy BEFORE the answers (§6 M-17.2): T-SUA-TUAN fix, T-BAU-SINH, T-BAU-HET */
+  function bkControls(b,ctl,inf){inf.dropped=inf.dropped||[];inf.reopened=inf.reopened||[];(ctl||[]).forEach(function(c){
+    if(c.t==='fix'){var r=c.line==='preg'?(bkOpenPreg(b)||bkRow(b,'preg')):bkRow(b,c.line);if(!r)return;var k=bkKind(r),d;inf.fix=r.line;inf.fixWas=bkHoldStatus(b,r);
+      if(k==='preg'){if(r.det)r.det.week=+c.weeks;else b.week=+c.weeks;return}                       /* M-22: the pregnancy week */
+      d=r.det||(k==='born'?b.born:b.surgery);if(!d)return;d.weeks=+c.weeks;
+      if(k==='born'&&d.how!=='Sinh mổ'&&d.weeks<6){if(d.checked==='Rồi')inf.dropped.push('checked');d.checked='Chưa'}   /* Q-C: asked again from week 6 */
+      /* M-18; L-55, items 12, 21: back before the mark a past row, or a lifted birth / surgery under 12 weeks, reopens (the lift no
+         longer counts: nothing exits before the mark, not even the doctor, L-48; a surgeon's clearance is kept: light). P15 */
+      if((r.status==='past'||r.status==='normal')&&d.weeks<12&&bkHasMark(b,r)){if(r.status==='normal'){inf.dropped.push('lift');delete r.lifted_at_weeks}
+        inf.reopened.push(r.line);delete r.status}}
+    else if(c.t==='bau_sinh'||c.t==='bau_het'){var p=bkOpenPreg(b),o=bkRow(b,'ob_stop');inf.chain=c.t;
+      if(p)p.status='closed';if(o&&o.status!=='closed')o.status='closed';                           /* M-17.1 */
+      if(c.t==='bau_het'){var e=bkRow(b,'postpreg');if(e){if(e.status!=='open')(e.history=e.history||[]).push({status:e.status});e.status='open'}else b.book.push({line:'postpreg',type:'event',status:'open'})}}})}   /* a second pregnancy end reopens it */
+  /* §2 and §6: write the controls, then the new answers, into a pending copy (only add, never delete, never lower a status) */
+  function bkApply(b0,a,ctl){a=a||{yes:[]};ctl=(ctl||[]).slice();if(a.fix)ctl.push({t:'fix',line:a.fix.line,weeks:a.fix.weeks});
+    var b=bkClone(b0),pa=b0.answers||{yes:[]},before=bkMode(b0),
+        inf={newRed:[],reopen:[],newYellow:[],newHold:[],closed:[],fix:null,chain:null,mook:null,dropped:[],reopened:[],expired:[],ran:ctl.length>0||!!a.new||!!(a.surgery&&a.surgery.new)},
+        put=function(r,v){r.prev=r.answer===undefined?null:r.answer;r.answer=v},nth=function(k){return k+(bkRows(b).length+1)};
+    bkRows(b);bkControls(b,ctl,inf);
+    bkRows(b).forEach(function(r){if(r.type==='hold'&&(r.status==='normal'||r.status==='past')&&bkMemOld(b,r)){r.status='expired';inf.expired.push(r.line)}});   /* item 17 */
+    var r6=bkRem6(b),r7=bkRem7(b)&&inf.chain!=='bau_sinh';
+    var red={};[1,3,4,8].forEach(function(n){red[BK.red[n]]=bkHas(a,n)?'Có':'Không'});
+    red.q2sub=bkHas(a,2)&&(a.sub2==='Có'||a.sub2==='Không biết')?'Có':'Không';
+    red.q5sub=bkHas(a,5)&&(a.sub5==='Chưa ổn'||a.sub5==='Không chắc')?'Có':'Không';
+    Object.keys(red).forEach(function(line){var v=red[line],r=bkRow(b,line),was=r?(r.answer||'Có'):null;
+      if(!r){if(v==='Có'){b.book.push({line:line,type:'red',status:'open',answer:'Có',prev:null});inf.newRed.push(line)}return}
+      /* rule 4 (user ruling M-9): "Không biết" -> "Không" (câu 2) / "Không chắc" -> "Ổn" (câu 5) closes the red câu phụ row */
+      if(was==='Có'&&((line==='q2sub'&&pa.sub2==='Không biết'&&bkHas(a,2)&&a.sub2==='Không')||(line==='q5sub'&&pa.sub5==='Không chắc'&&bkHas(a,5)&&a.sub5==='Ổn'))){
+        r.status='closed';put(r,'Không');inf.closed.push(line==='q2sub'?'q2':'q5');return}
+      /* rule 3 (user ruling Q-A): "Không" then "Có" is a new declaration, whatever the status was */
+      if(was==='Không'&&v==='Có'){r.status='open';put(r,'Có');inf.reopen.push(line);return}
+      put(r,v)});
+    var addY=function(line,extra){var r=bkRow(b,line);if(r)return r;r={line:line,type:'yellow',status:'on'};for(var k in extra||{})r[k]=extra[k];
+      b.book.push(r);inf.newYellow.push(line);return r};
+    if(bkHas(a,2)&&a.sub2==='Không')addY('q2');
+    if(bkHas(a,5)&&a.sub5==='Ổn'){var y5=bkRow(b,'q5');if(!y5)addY('q5',{which:(a.which||[]).slice()});
+      else (a.which||[]).forEach(function(w){y5.which=y5.which||[];if(y5.which.indexOf(w)<0)y5.which.push(w)})}   /* M-7.5: only grows */
+    /* N-06 (fix round 6, item 9): câu 6 "Loại khác" is the C-section of câu 7 when this turn declares one, or when câu 7 is a memory
+       block holding a C-section birth: no yellow q6 row, no surgery row */
+    var csBorn=(a.born&&a.born.how==='Sinh mổ')||(bkRem7(b)&&!a.new&&bkRows(b).some(function(r){return r.type==='hold'&&bkKind(r)==='born'&&r.status!=='closed'&&r.status!=='expired'&&!bkMemOld(b,r)&&(bkDet(b,r)||{}).how==='Sinh mổ'}));
+    if(bkHas(a,6)&&a.surgery&&!(csBorn&&a.surgery.what==='Loại khác'&&!a.surgery.new)&&(!r6||a.surgery.new)){   /* "Một ca mổ khác" always adds a row */var s=a.surgery,ps=pa.surgery||{};
+      if(s.when==='3–12 tháng'&&s.what==='Loại khác'){var y6=bkRow(b,'q6');
+        /* T-MO-OK via câu phụ (L-34, M-15, M-25, L-42): the q6 row in the BOOK (it keeps no surgery details) + "Rồi": the row is out */
+        if(y6&&y6.status==='on'&&s.cleared==='Rồi'){y6.status='out';inf.mook='q6'}
+        else if(s.cleared!=='Rồi')addY('q6')}                                                       /* R17.12: yellow */
+      else{var sg=bkRows(b).filter(function(r){var x=bkDet(b,r)||{};return r.type==='hold'&&bkKind(r)==='surgery'&&x.when===s.when&&x.what===s.what})[0],sd=sg&&bkDet(b,sg);   /* the same surgery (rule 2) */
+        if(s.new||!sg){if(!bkRow(b,'surgery')){b.surgery=bkPick(s);b.book.push({line:'surgery',type:'hold'});inf.newHold.push('surgery')}
+          else{var n6=nth('surgery');b.book.push({line:n6,type:'hold',det:bkPick(s)});inf.newHold.push(n6)}}          /* M-10 */
+        else if(sg.status!=='normal'&&sg.status!=='closed'&&sd.cleared!=='Rồi'&&s.cleared==='Rồi'){sd.cleared='Rồi';inf.mook=sg.line}}}   /* T-MO-OK, L-34 */
+    if(bkHas(a,7)&&a.preg&&(!r7||a.new)){
+      if(a.preg==='bau'){if(!bkOpenPreg(b)){                                                       /* invariant 3: one open pregnancy */
+          if(!bkRow(b,'preg')){b.book.push({line:'preg',type:'hold'});b.preg='bau';b.asked_ob=false;if(a.week)b.week=a.week;inf.newHold.push('preg')}
+          else{var n7=nth('preg');b.book.push({line:n7,type:'hold',det:{asked_ob:false,week:a.week}});inf.newHold.push(n7)}}}
+      else if(a.preg==='sinh'&&a.born){var old=bkRows(b).filter(function(r){return r.type==='hold'&&bkKind(r)==='born'&&r.status!=='closed'&&r.status!=='expired'});   /* a lifted one too */
+        if(!bkRow(b,'born')){b.born=bkPick(a.born);if(!bkOpenPreg(b))b.preg='sinh';b.book.push({line:'born',type:'hold'});inf.newHold.push('born')}
+        else{var n8=nth('born');b.book.push({line:n8,type:'hold',det:bkPick(a.born)});inf.newHold.push(n8)}
+        old.forEach(function(r){r.status='closed'})}}                                             /* M-21: a new birth row replaces the old */
+    /* T-TAO (L-31, M-16): a new birth / surgery row past its mark and examined forces nothing ... unless that leaves a chủ who was light or
+       walking with no reason (Q-B): then the row is light, exit by R17.23 */
+    var made=inf.newHold.map(function(l){return bkRow(b,l)}).filter(function(r){return bkBornPast(b,r)});
+    made.forEach(function(r){r.status='past'});
+    if(made.length&&before!=='normal'&&bkMode(b)==='normal')made.forEach(function(r){delete r.status});
+    if(inf.mook)inf.ran=true;
+    bkSync(b);b.answers=bkKeep(a);return {book:b,info:inf}}
+  function bkSync(b){bkRows(b).forEach(function(r){if(r.type==='hold'&&r.status!=='past'&&r.status!=='closed'&&r.status!=='normal'&&r.status!=='expired')r.status=bkHoldStatus(b,r)});
+    var e=bkRow(b,'after61'),o=bkRow(b,'ob_stop');if(e){b.after61=e.status==='open';if(e.status!=='open')b.after61_cleared=e.status}
+    if(o)b.ob_stop=o.status==='open';b.mode=bkMode(b)}
+  function bkLightFam(b){var x=bkExit(b);return x==='preg'?'RL-preg':(x==='hold'||x==='hold+doctor')?'RK':x==='doctor'?'RD':'RL'}   /* L-51 */
+  function bkRGFam(b){var x=bkExit(b);return x==='preg'?'RG-preg':(x==='hold'||x==='hold+doctor')?'RG-giu':x==='doctor'?'RG':'RG-12w'}   /* L-37, M-20 */
+  /* §4 on the pending book: the result frame, the first row that matches */
+  var BK_FRAME={RE:'RE','RE-EP':'REP',RB:'RB',RS:'RS',RT:'RT',RM:'RM',RU:'RU',RJ:'RJ',RG:'RG','RG-12w':'RGW','RG-preg':'RGP','RG-giu':'RGK',
+    RV:'RV',RH:'RH',RW:'RW',RL:'RL',RK:'RK',RD:'RD','RL-preg':'RP','RX-ghi':'RXG','RX-bt':'RXB'};
+  function bkTurn(b0,a,ctl){var ap=bkApply(b0,a,ctl),b=ap.book,inf=ap.info;
+    if(!inf.ran&&bkSame(b0,a))return {fam:'Xong',frame:null,extra:[],ewl:bkEwl(b0)};                       /* 1 (M-12, M-24) */
+    var before=bkMode(b0),after=bkMode(b),fam,frame=null,
+        extra=inf.newYellow.filter(function(l){return inf.closed.indexOf(l)<0}).map(function(l){return l+' yellow on'});
+    if(inf.newRed.length||inf.reopen.length){                                   /* 2: a new / reopened red row, before everything */
+      var c=bkClone(b);bkRows(c).forEach(function(r){if(r.type==='red'&&r.status==='open'&&r.answer==='Có')r.status='light'});
+      fam=bkMode(c)==='walk'?'RE-EP':'RE';if(fam==='RE'&&bkOpenPreg(b))frame='REB'}
+    else if(inf.newHold.length&&!(bkHoldStatus(b,bkRow(b,inf.newHold[0]))==='past'&&after!==before)){var h=bkRow(b,inf.newHold[0]),k=bkKind(h),s=bkHoldStatus(b,h);   /* 3 */
+      if(s==='past')fam='RX-ghi';                                         /* created past its mark, mode unchanged (L-43) */
+      else if(k==='preg'){fam='RB';if(bkRedOpen(b,'Có'))frame='RBR'}
+      else if(k==='born')fam=s==='walk'?'RS':'RT';
+      else fam=s==='walk'?'RM':bkHasMark(b,h)?'RU':'RJ'}
+    else if(inf.mook){                                                          /* T-MO-OK via câu phụ (L-34, M-15, M-25) */
+      if(inf.mook==='q6')fam=after==='normal'?'RX-bt':after==='walk'?'RW':bkLightFam(b);
+      else fam=bkHasMark(b,bkRow(b,inf.mook))?'RU':'RJ'}
+    else if(inf.fix&&(after===before||bkHoldStatus(b,bkRow(b,inf.fix))!==inf.fixWas)){var fr=bkRow(b,inf.fix),fk=bkKind(fr),fs=bkHoldStatus(b,fr);   /* T-SUA-TUAN (L-49) */
+      if(after===before)fam=after==='walk'?'RW':after==='light'?bkLightFam(b):'RX-ghi';
+      else fam=fk==='born'?(fs==='walk'?'RS':'RT'):(fs==='walk'?'RM':'RU')}
+    /* a pregnancy-week fix never changes the mode itself: when the mode changes, another answer did it, and rows 4-8 name it (inv. 6) */
+    else if(before==='walk'&&after==='light')fam=bkRGFam(b);                   /* 4 (M-1: extra) */
+    else if(inf.newYellow.length&&after==='light'){                              /* 5 */
+      var lh=bkRows(b).filter(function(r){return r.type==='hold'&&bkHoldStatus(b,r)==='light'}),lk=function(k,f){return lh.some(function(r){return bkKind(r)===k&&(!f||f(r))})};
+      fam=lh.length?'RH':'RV';if(fam==='RV'&&bkExit(b)==='doctor')frame='RVD';
+      if(fam==='RH')frame=lk('preg')?'RHB':lk('born')?null:lk('surgery',function(r){return bkHasMark(b,r)})?'RHM':'RHJ'}   /* L-40: the strictest hold's line */
+    else if(after==='walk')fam='RW';                                            /* 6 (M-2: extra) */
+    else if(after==='light'&&bkRows(b).some(function(r){return bkForce(b,r)==='light'}))fam=bkLightFam(b);   /* 7 */
+    else fam=inf.ran?'RX-ghi':'Xong';                                           /* 8 (M-3, M-4); a writing control always gets a frame (M-24) */
+    if(bkOpenPreg(b)&&(fam==='RU'||fam==='RJ'||fam==='RM'))frame=fam==='RU'?'RUB':fam==='RJ'?'RJB':'RMB';     /* L-40, L-37: a pregnant chủ's exit line is the pregnancy's (N-24) */
+    if(['RG','RG-12w','RG-preg','RG-giu','RW'].indexOf(fam)<0)extra=[];         /* the extra lines are RG's and RW's (M-1, M-2) */
+    if(/^(RU|RT|RJ)$/.test(fam)&&after==='walk'){fam='RW';frame=null}   /* fix round 7 (item 29, L-57): still walking -> RW */
+    if(fam==='RK'&&bkExit(b)==='hold+doctor')frame='RKD';                                        /* L-51: both conditions */
+    if(fam==='RW'&&inf.fix)frame='RWF';                                                            /* L-52: what the fix wrote */
+    var noted=inf.newHold.some(function(l){return bkHoldStatus(b,bkRow(b,l))==='past'})&&fam!=='RX-ghi'&&fam!=='Xong';   /* L-43 */
+    return {fam:fam,frame:fam==='Xong'?null:(frame||BK_FRAME[fam]),extra:extra,ewl:bkEwl(b),noted:noted}}
+  /* M-5, M-17.2: the book is written only by the result frame's last button; "Quay lại" writes nothing. Prefix-matched action labels */
+  function bkCommit(b0,a,action,ctl){action=action||'Xong';if(/^Quay lại/.test(action))return bkClone(b0);
+    var b=bkApply(b0,a,ctl).book;bkAct(b,action);bkSync(b);return b}
+  /* the record-writing transitions a label runs (§6 M-14: one label, one transition) */
+  function bkAct(b,label){var rs=bkRows(b),L=T.lbl;
+    if(label===L.TU_ON||label===L.TU_OFF){b.self_light=label===L.TU_ON;return 'T-TU'}                /* L-46, R17.25 */
+    if(label.indexOf(L.CONFIRM_NORMAL)===0){rs.forEach(function(r){                                    /* T-BT (M-13) */
+        if(r.type==='red')r.status='normal';else if(r.type==='yellow')r.status='out';
+        else if(r.type==='event'&&(r.line==='postpreg'||(r.line==='after61'&&r.status==='light')))r.status='normal';
+        else if(r.type==='hold'&&bkKind(r)!=='preg'&&bkHoldStatus(b,r)==='light'&&(!bkHasMark(b,r)||bkPastMark(b,r))){r.status='normal';if(bkKind(r)==='born')r.lifted_at_weeks=+(bkDet(b,r)||{}).weeks}});return 'T-BT'}   /* L-55 */
+    if(label.indexOf(L.RED_YES)===0||label.indexOf(L.EP_YES)===0){rs.forEach(function(r){if(r.type==='red'&&r.status==='open'&&r.answer==='Có')r.status='light'});return 'T-DO'}
+    if(label.indexOf(L.PREG_YES)===0){var p=bkOpenPreg(b);if(p){if(p.det)p.det.asked_ob=true;else b.asked_ob=true}return 'T-BAU-OK'}
+    if(label.indexOf(L.PP_YES_CS)===0){rs.forEach(function(r){var d=bkDet(b,r);if(r.type==='hold'&&bkKind(r)==='born'&&bkHoldStatus(b,r)==='walk'&&d&&d.how==='Sinh mổ')d.cleared='Rồi'});return 'T-SINHMO-OK'}
+    if(label.indexOf(L.PP_YES)===0){rs.forEach(function(r){var d=bkDet(b,r);if(r.type==='hold'&&bkKind(r)==='born'&&bkHoldStatus(b,r)==='walk'&&d&&d.how!=='Sinh mổ'&&d.weeks>=6)d.checked='Rồi'});return 'T-SINH-KHAM'}
+    if(label.indexOf(L.MO_YES)===0){rs.forEach(function(r){var d=bkDet(b,r);
+        if(r.type==='hold'&&bkKind(r)==='surgery'&&['closed','normal','expired'].indexOf(r.status)<0&&d&&d.cleared!=='Rồi')d.cleared='Rồi'});
+        /* the yellow 3–12 months row only when no surgery hold is open (the button clears that hold first) */
+        var q6=bkRow(b,'q6');if(q6&&q6.status==='on')q6.status='out';return 'T-MO-OK'}                 /* item 8: beside any surgery row */
+    if(label.indexOf(L.OB_BACK)===0){var o=bkRow(b,'ob_stop');if(o&&o.status==='open')o.status='light';return 'T-61'}
+    if(label.indexOf(L.H61)===0){var e=bkRow(b,'after61');if(e&&e.status==='open'){e.status='light';delete b.after61_rest}return 'T-61'}
+    if(label.indexOf(L.N61)===0){var e2=bkRow(b,'after61');if(e2&&(e2.status==='open'||e2.status==='light')){e2.status='normal';delete b.after61_rest}return 'T-61'}
+    if(label.indexOf(L.REST61)===0){var e3=bkRow(b,'after61');if(e3&&e3.status==='open')b.after61_rest=true;return 'T-61-NGHI'}   /* item 24 */
+    return null}                                                               /* Xong, Tôi sẽ hỏi, Tập ở chế độ nhẹ: nothing more */
+  /* §6: the labels a state shows at 5.7, in this order (invariants 11, 13) */
+  function bkCanBT(b){if(bkMode(b)!=='light'||bkOpenPreg(b))return false;
+    if(bkRows(b).some(function(r){var s=r.type==='hold'?bkHoldStatus(b,r):null;return (s==='walk'||s==='light')&&bkHasMark(b,r)&&!bkPastMark(b,r)}))return false;
+    return bkRows(b).some(function(r){return bkForce(b,r)==='light'})}
+  function bkButtons(b){var L=T.lbl,out=[],pg=bkOpenPreg(b),walkRows=function(k,f){return bkRows(b).some(function(r){var d=bkDet(b,r)||{};return r.type==='hold'&&bkKind(r)===k&&bkHoldStatus(b,r)==='walk'&&(!f||f(d))})};
+    if(bkRedOpen(b,'Có')){var c=bkClone(b);bkRows(c).forEach(function(r){if(r.type==='red'&&r.status==='open'&&r.answer==='Có')r.status='light'});out.push(bkMode(c)==='walk'?L.EP_YES:L.RED_YES)}
+    if(bkMode(b)==='light'&&b.self_light&&!bkRows(b).some(function(r){return bkForce(b,r)}))out.push(L.TU_OFF);   /* light only by her own choice */
+    if(bkCanBT(b))out.push(bkF57(b)==='EM'?L.SANG:L.CONFIRM_NORMAL);                            /* 5.7 EM: the mark is met, T-617 in place of T-BT */
+    if(pg&&bkHoldStatus(b,pg)==='walk')out.push(L.PREG_YES);
+    if(walkRows('born',function(d){return d.how!=='Sinh mổ'&&d.weeks>=6}))out.push(L.PP_YES);
+    if(walkRows('born',function(d){return d.how==='Sinh mổ'}))out.push(L.PP_YES_CS);
+    if(walkRows('surgery')||(bkRow(b,'q6')||{}).status==='on')out.push(L.MO_YES);
+    var e=bkRow(b,'after61');if(e&&e.status==='open')out.push(L.H61);                    /* 5.7 I-61 has one button; "Cho tập bình thường" lives on 6.1 */
+    var o=bkRow(b,'ob_stop');if(o&&o.status==='open')out.push(L.OB_BACK);
+    if(pg)out.push(L.BAU_SINH,L.BAU_HET);
+    return out}
+  /* one press at 5.7 / 1.1 / 6.1 / 0.8a C; dest names the frame it opens (T-BAU-SINH / T-BAU-HET only start a chain on 0.8) */
+  function bkPress(b0,label){var L=T.lbl,b=bkClone(b0),before=bkMode(b0),dest=null,frame=null;bkRows(b);
+    if(label===L.BAU_SINH||label===L.BAU_HET)return {book:bkClone(b0),dest:'0.8',frame:'0.8'};
+    if(label===L.SANG)return {book:bkClone(b0),dest:'6.17',frame:'6.17'};                 /* T-617: 6.17 runs R17.23 / R17.25, the book is not written here */
+    var hadRedWalk=label===L.RED_YES||label===L.EP_YES,kind=bkAct(b,label);bkSync(b);var after=bkMode(b);
+    if(kind==='T-DO')dest=after==='walk'?'DP':'D';
+    else if(kind==='T-BT')dest=before==='normal'?'RV':after==='normal'?'6.17 B':bkLightFam(b);
+    else if(kind==='T-61-NGHI')dest='6.1 S';                                       /* item 30: the 6.1 S sheet, then 1.1 HS */
+    else if(kind==='T-BAU-OK'){dest='DB';if(bkRedOpen(b,'Có'))frame='DBR'}
+    else if(kind==='T-SINH-KHAM'){dest='DS';if(after==='walk')frame='DSR'}                      /* R6-21: another reason still walks */
+    else if(kind==='T-SINHMO-OK')dest='DC';
+    else if(kind==='T-MO-OK'){var q6=(bkRow(b0,'q6')||{}).status==='on'&&(bkRow(b,'q6')||{}).status==='out',
+        sg=bkRows(b0).filter(function(r){return r.type==='hold'&&bkKind(r)==='surgery'&&bkHoldStatus(b0,r)==='walk'})[0];
+      dest=after==='walk'?'RW':sg?(bkHasMark(b0,sg)?'RU':'RJ'):after==='normal'?'RX-bt':bkLightFam(b)}   /* item 29 (R7-11): still walking -> RW */
+    else if(kind==='T-TU')dest=label===L.TU_ON?'5.8 E':after==='normal'?'6.17 B':after==='light'?bkLightFam(b):null;   /* off: through 6.17 B */
+    else if(kind==='T-61')dest=label===L.OB_BACK?'6.1 PR':label.indexOf(L.H61)===0?'6.1 H':after==='normal'?'6.17 B':after==='light'?bkLightFam(b):null;
+    if(kind==='T-DO'&&dest==='DP'&&bkOpenPreg(b))frame='DPB';
+    if(dest==='RU'&&bkOpenPreg(b))frame='RUB';if(dest==='RJ'&&bkOpenPreg(b))frame='RJB';
+    return {book:b,dest:dest,frame:frame||BK_FRAME[dest]||dest}}
+  function bkState(b){return {mode:bkMode(b),exit:bkExit(b),f57:bkF57(b),ewl:bkEwl(b)}}
+  T.turn=function(b,a,ctl){return bkTurn(b,a,ctl)};
+  T.result=function(b,a){return bkTurn(b,a,[])};
+  T.commit=function(b,a,action,ctl){var nb=bkCommit(b,a,action,ctl),s=bkState(nb);return {book:nb,mode:s.mode,exit:s.exit,f57:s.f57,ewl:s.ewl}};
+  T.press=function(b,label){var p=bkPress(b,label),s=bkState(p.book);return {book:p.book,dest:p.dest,frame:p.frame,mode:s.mode,exit:s.exit,f57:s.f57,ewl:s.ewl}};
+  T.buttons=function(b){return bkButtons(b)};
+  T.state=bkState;
+  /* invariant 7: the onboarding book (its mode equals group() of the same answers) */
+  T.onboard=function(a){var b=bkApply({mode:'normal',answers:{yes:[]},book:[],self_light:false,asked_ob:false},a,[]).book;return b};
+  /* RW names the first reason that keeps the chủ walking, in the 5.7 order (M-27: after 6.1 "chờ đi khám") */
+  function bkWait(b){
+    if(bkRedOpen(b,'Có'))return T.waitFor.bs;
+    var e=bkRow(b,'after61');if(e&&e.status==='open')return b.after61_rest?T.waitFor.rest61:T.waitFor.a61;   /* item 30 (L-58) */
+    var o=bkRow(b,'ob_stop');if(o&&o.status==='open')return T.waitFor.san2;
+    var p=bkOpenPreg(b);if(p&&bkHoldStatus(b,p)==='walk')return T.waitFor.san;
+    var n=bkHold(b,'born','walk');if(n){var d=bkDet(b,n)||{};return T.waitFor[d.how==='Sinh mổ'?'cs':!(d.weeks>=6)?'hs6':'hs']}
+    return T.waitFor.mo}
+  var BK_SAY={RE:'nhóm đỏ','RE-EP':'nhóm đỏ, xác nhận xong vẫn chỉ đi bộ vì lý do khác',RB:'mang bầu, chờ bác sĩ sản',RS:'sau sinh, chỉ đi bộ',
+    RT:'sau sinh, chế độ nhẹ',RM:'mới mổ, chưa được cho tập',RU:'mới mổ, chế độ nhẹ tới hết tuần 12',RJ:'mổ 3–12 tháng, chế độ nhẹ tới khi được tập bình thường',
+    RG:'Khăn chuyển chủ sang chế độ nhẹ, ra khi bác sĩ cho tập bình thường',
+    'RG-12w':'Khăn chuyển chủ sang chế độ nhẹ, ra sau 12 tuần và 24 buổi hoặc khi bác sĩ cho tập bình thường',
+    'RG-preg':'Khăn chuyển chủ sang chế độ nhẹ, tới hết thai kỳ','RG-giu':'Khăn chuyển chủ sang chế độ nhẹ, ra theo mốc tuần 12',
+    RV:'nhóm vàng',RH:'nhóm vàng, giữ chế độ nhẹ tới mốc',RL:'chủ vẫn ở chế độ nhẹ, ra sau 12 tuần và 24 buổi hoặc khi bác sĩ cho tập bình thường',
+    RK:'chủ vẫn ở chế độ nhẹ, ra theo mốc tuần 12',RD:'chủ vẫn ở chế độ nhẹ, ra khi bác sĩ cho tập bình thường','RL-preg':'chủ vẫn ở chế độ nhẹ, tới hết thai kỳ',
+    'RX-ghi':'Khăn ghi lại dòng đã qua mốc; dòng này không đổi chế độ','RX-bt':'bác sĩ mổ đã cho tập, sang bài thường qua 2 tuần chuyển tiếp (Xong sang 6.17 B)',RUB:'mới mổ, chế độ nhẹ tới hết thai kỳ'};
+  /* the end card's toast: "toàn Không" only when it is true (go item 6) */
+  function bkToast(b,a,R,ctl){var y=(a.yes||[]),rem=y.length&&y.every(function(n){return (n===7&&bkRem7(b)&&!(a.new&&a.preg))||(n===6&&bkRem6(b)&&!(a.surgery&&a.surgery.new))});
+    var t=(!y.length?'trả lời lại toàn Không: ':rem?'trả lời lại, chỉ còn Có ở câu Khăn nhớ: ':'trả lời lại: ')
+        +(R.fam==='RW'?'chủ vẫn đi bộ nhẹ, '+bkWait(bkApply(b,a,ctl).book):(R.fam==='RK'||R.fam==='RG-giu')&&bkExit(bkApply(b,a,ctl).book)==='hold+doctor'?
+          (R.fam==='RK'?'chủ vẫn ở chế độ nhẹ':'Khăn chuyển chủ sang chế độ nhẹ')+', ra khi qua tuần 12 và bác sĩ cho tập bình thường':BK_SAY[R.frame==='RUB'?'RUB':R.fam]);
+    if(R.noted)t+='; Khăn cũng đã ghi ca sinh (đã qua tuần 12, đã được cho tập), ca sinh không đổi bài'
+    if(R.extra.length)t+='; thêm dòng vàng: '+R.extra.map(function(e){return (T.label[+e.charAt(1)]||e).toLowerCase()}).join(', ');
+    return 'Bản mẫu: sang 0.8a ('+t+', khung '+R.frame+').'}
+  /* onboarding (no record): the 0.8a variant of the answers */
   function route(yes,S,k6){var v=variant(yes,S);return v?'Bản mẫu: sang 0.8a ('+v[2]+', khung '+(k6?v[1]:v[0])+').':'Bản mẫu: sang 0.9.'}
   function plain(h){return h.replace(/<[^>]+>/g,'')}
   /* one short name per question for every summary card (kparts q_label, FABLE V-29): question 7 by the chủ's state */
@@ -542,8 +1086,99 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
         tiles=[].slice.call(sc.querySelectorAll('.yn .opt')),faces=[].slice.call(sc.querySelectorAll('.ask .v img')),
         Q=T.q[sc.dataset.sex]||T.q['Nữ'],N=Q.length,k6=sc.dataset.k6||'',S=JSON.parse(sc.dataset.sub||'{}'),
         ans=(sc.dataset.ans||'').split(',').map(function(c){return c==='y'||c==='n'?c:null}),step=sc.dataset.step,first=true,t,
-        was=sc.dataset.was||'';
+        book=sc.dataset.book?JSON.parse(sc.dataset.book):null;           /* fix round 3: the health record (REANSWER-MODEL BẢN 2) */
     while(ans.length<N)ans.push(null);
+    /* fix round 4 B (REANSWER-MODEL BẢN 3 §6, M-17.2): the chains of one turn (T-SUA-TUAN, T-BAU-SINH, T-BAU-HET; T-MOI rides in the
+       answers) run on a PENDING copy of the book; the book is written only by the result frame's last button, and backing out of a chain
+       leaves it as it was (invariant 12). data-ctl (a JSON list of controls) opens a frame inside a chain: bau_sinh at câu 7's "đã sinh"
+       câu phụ; bau_het, the turn after "Tôi không còn mang bầu" (L-45, user ruling 2026-12-10: câu 7 is not asked again) */
+    S.ctl=JSON.parse(sc.dataset.ctl||'[]');var sheet=null,outMsg=null,ctl0=S.ctl.map(function(c){return c.t});   /* ctl0: brought from 5.7 */
+    function has(t){return S.ctl.some(function(c){return c.t===t})}
+    function pendBook(){var b=bkClone(book);bkRows(b);bkControls(b,S.ctl,{});return b}
+    /* rule 7 on the pending copy: câu 6 / 7 are still asked Có / Không; when the app counts weeks or remembers a pregnancy their câu phụ
+       is replaced by the "Khăn vẫn nhớ" block (step m6 / m7). T-BAU-SINH opens "đã sinh" (L-36). After T-BAU-HET câu 7 is never asked
+       (L-45): its slot is h7 (Không, Khăn wrote it) or, while a birth row is still remembered, m7 with that row only */
+    function rem6(){return !!k6&&!!book&&bkRem6(pendBook())}
+    /* L-45: in a T-BAU-HET turn câu 7's slot is h7 (no birth row remembered: Không) or m7 (a birth row remembered: Có, that row only) */
+    function hetStep(){return bkRem7(pendBook())?'m7':'h7'}
+    function applyHet(){var p7=posOf(7);if(p7<0)return;ans[p7]=hetStep()==='m7'?'y':'n';delete S.s7;delete S.born;delete S.week;delete S.new7}
+    function rem7(){return !!k6&&!!book&&!has('bau_sinh')&&bkRem7(pendBook())}
+    /* M-21: one line per open hold, each with its own confirm (V-31: the grey line says what it confirms; where it goes is TN08.press)
+       and its own "Số tuần chưa đúng?" (L-27; M-22: the pregnancy week too) */
+    function memLines(n){var b=pendBook(),out=[];
+      bkRows(b).forEach(function(r){if(r.type!=='hold'||r.status==='closed'||r.status==='expired'||bkMemOld(b,r))return;var k=bkKind(r),d=bkDet(b,r)||{},st=bkHoldStatus(b,r),o={line:r.line};
+        if(st==='normal'&&!(k==='born'&&(n===7||d.how==='Sinh mổ'))&&!(k==='surgery'&&n===6&&d.when==='Dưới 12 tuần'))return;
+        if(st==='normal'){o.text=(k==='born'?T.q7lifted:T.q6lifted).replace('{n}',d.weeks);if(d.weeks!=null)o.fix={line:r.line,weeks:d.weeks,ask:k==='born'?T.born[1][0]:T.sub6weeks};out.push(o);return}   /* L-55 */
+        if(n===7){
+          if(k==='preg'){o.text='chủ đang mang bầu'+(d.week?' tuần '+d.week:'')+'.';var ob=bkRow(b,'ob_stop');
+            if(ob&&ob.status==='open')o.key='san2';else if(st==='walk')o.key='san';
+            if(d.week!=null)o.fix={line:'preg',weeks:d.week,ask:T.week}}
+          else if(k==='born'){var cs=d.how==='Sinh mổ';o.text='chủ sinh '+(cs?'mổ ':'')+'cách đây '+d.weeks+' tuần.';
+            if(st==='walk'){if(cs)o.key='cs';else if(!(d.weeks>=6)){o.more=T.ppLeft.replace('{n}',6-d.weeks);o.off=T.lbl.PP_YES}else o.key='hs'}   /* P13: the disabled button and when it opens */
+            o.fix={line:r.line,weeks:d.weeks,ask:T.born[1][0]}}
+          else return}
+        else{
+          if(k==='surgery'&&d.when==='Dưới 12 tuần'){o.text='chủ mổ cách đây '+(d.weeks!=null?d.weeks+' tuần.':'chưa tới 12 tuần.');
+            if(st==='walk')o.key='mo';if(d.weeks!=null)o.fix={line:r.line,weeks:d.weeks,ask:T.sub6weeks}}
+          else if(k==='born'&&d.how==='Sinh mổ'){o.text='chủ sinh mổ cách đây '+d.weeks+' tuần.';if(st==='walk')o.key='cs';   /* item 26, P10: the same birth row */
+            o.fix={line:r.line,weeks:d.weeks,ask:T.born[1][0]}}
+          else return}
+        if(o.key){o.btn=T.memBtn[o.key];o.ask=T.memAsk[o.key];var p=T.press(b,o.btn);o.go=/^\d/.test(p.frame||'')?p.frame:'0.8a '+p.frame}
+        out.push(o)});
+      return out}
+    /* M-26: "Có chuyện mới" only in the câu 6 block ("Một ca mổ khác") and the postpartum câu 7 block ("Mang bầu lần nữa", hidden while a
+       pregnancy is open); the pregnant câu 7 block has only the two links that end a pregnancy (T-BAU-SINH, T-BAU-HET, as 5.7) */
+    function memHtml(n){var L=T.lbl,pg=!!bkOpenPreg(pendBook()),h='<div class="memw">';
+      memLines(n).forEach(function(o){h+='<div class="mline"><p class="ml"><b>Khăn vẫn nhớ:</b> '+esc(o.text)+'</p>'+(o.more?'<p class="mm">'+esc(o.more)+'</p>':'')
+        +(o.ask?'<p class="mask">'+esc(o.ask)+'</p>':'')+(o.off?'<button class="btn-main quiet long" disabled aria-disabled="true">'+esc(o.off)+'</button><p class="mm">'+esc(T.ppOpens)+'</p>':'')
+        +(o.btn?'<button class="btn-main quiet long" data-k="memok" data-line="'+o.line+'" data-toast="Bản mẫu: sang '+o.go+' ('+esc(o.btn)+').">'+esc(o.btn)+'</button>':'')
+        +(o.fix?'<div class="mlinks"><button data-k="memfix" data-line="'+o.line+'">Số tuần chưa đúng?</button></div>':'')+'</div>'});
+      var pl=memLines(n).some(function(o){var r=bkRow(pendBook(),o.line);return r&&bkKind(r)==='born'&&(r.status==='past'||r.status==='normal')});
+      var lk=n===6?[['memnew6','Có chuyện mới: '+L.MOI_MO]]:pg?[['membsinh',L.BAU_SINH],['membhet',L.BAU_HET]]:has('bau_het')?[]:
+        [['memnew7','Có chuyện mới: '+L.MOI_BAU]].concat(pl?[['memnew7s','Có chuyện mới: '+L.MOI_SINH]]:[]);   /* P10 table; L-45; item 16 */
+      return h+(lk.length?'<div class="mlinks mnew">':'<div class="mlinks mnew" hidden>')+lk.map(function(x){return '<button data-k="'+x[0]+'">'+esc(x[1])+'</button>'}).join('')+'</div></div>'}
+    /* M-17.2, invariant 12: backing out at a chain's first step drops that chain; nothing was written */
+    function chainOut(){var p7=posOf(7),to=null;
+      /* a chain started at 5.7 (data-ctl) backs out to 5.7 itself, the book untouched */
+      if(step==='s7b'&&has('bau_sinh')&&ctl0.indexOf('bau_sinh')>=0){toast(ts,'Bản mẫu: về '+(k6||'5.7')+', chưa lưu gì.');return true}
+      if(step==='s7b'&&has('bau_sinh')){S.ctl=S.ctl.filter(function(c){return c.t!=='bau_sinh'});delete S.s7;delete S.born;to='m7'}
+      else if((step==='h7'||step==='m7')&&has('bau_het')&&ctl0.indexOf('bau_het')<0){S.ctl=S.ctl.filter(function(c){return c.t!=='bau_het'});ans[p7]='y';to='m7'}
+      else if((step==='s7w'||step==='s7b')&&S.new7){delete S.new7;delete S.s7;delete S.week;delete S.born;to='m7'}
+      else if(step==='s6'&&S.new6){delete S.new6;delete S.s6;delete S.s6w;to='m6'}
+      if(!to)return false;
+      goTo(to,-1);outMsg='Chưa lưu gì đâu. '+who+' vẫn nhớ như cũ.';render();
+      toast(ts,'Bản mẫu: lùi ra, chưa lưu gì.');return true}
+    /* L-27 (user ruling): "Số tuần chưa đúng?" opens a sheet with the number, then ONE confirm; kept on the result frame's last button (M-5) */
+    function openSheet(o){if(!sheet){sheet=document.createElement('div');sheet.className='msheet';sc.appendChild(sheet);
+        sheet.addEventListener('click',function(e){var b=e.target.closest('[data-k]');if(!b)return;var k=b.dataset.k,inp=sheet.querySelector('[data-k="memweeks"]'),v=+(inp.value||0);
+          if(k==='memminus')inp.value=Math.max(0,v-1);
+          if(k==='memplus')inp.value=Math.min(52,v+1);
+          if(k==='memsave'){sheet.querySelector('.ms1').hidden=true;sheet.querySelector('.ms2').hidden=false}
+          if(k==='memback'){sheet.querySelector('.ms1').hidden=false;sheet.querySelector('.ms2').hidden=true}
+          if(k==='memsure'){var ln=sheet.dataset.line;S.ctl=S.ctl.filter(function(c){return !(c.t==='fix'&&c.line===ln)});S.ctl.push({t:'fix',line:ln,weeks:v});
+            sheet.hidden=true;first=false;render();
+            toast(ts,'Bản mẫu: đếm lại từ '+v+' tuần, ghi khi bấm nút cuối.')}
+          if(k==='memclose')sheet.hidden=true})}
+      sheet.dataset.line=o.fix.line;sheet.hidden=false;
+      sheet.innerHTML='<div class="mscrim" data-k="memclose"></div><div class="mbox" role="dialog" aria-label="Sửa số tuần"><div class="grab"></div>'
+        +'<div class="ms1"><h5>Sửa số tuần</h5><p class="hint">'+esc(o.fix.ask)+'</p><div class="mnum"><button data-k="memminus" aria-label="Bớt một tuần">−</button>'
+        +'<label><input type="text" inputmode="numeric" data-k="memweeks" value="'+o.fix.weeks+'" aria-label="'+(o.fix.line==='preg'?'Tuần thai':'Số tuần')+'" autocomplete="off"><span>tuần</span></label>'
+        +'<button data-k="memplus" aria-label="Thêm một tuần">+</button></div><button class="btn-main" data-k="memsave">Lưu số mới</button><button class="mlater" data-k="memclose">Để như cũ</button></div>'
+        +'<div class="ms2" hidden><h5>Chủ chắc chứ? Khăn sẽ đếm lại từ số mới.</h5><div class="kbtn"><button class="btn-main" data-k="memsure">Chắc rồi</button>'
+        +'<button class="btn-main quiet" data-k="memback">Để xem lại</button></div></div></div>'}
+    /* the answers the taps collected, in data_all's shape (the oracle's step answers): a remembered câu 6 / 7 answered Có carries no
+       câu phụ unless "Có chuyện mới" opened it (M-10: answers.new for câu 7, answers.surgery.new for câu 6); the chain controls (S.ctl)
+       go to TN08.turn beside the answers, never inside them (L-33) */
+    function pageAnswers(){var y=yes().slice().sort(function(p,q){return p-q}),a={yes:y};
+      if(y.indexOf(2)>=0&&S.s2)a.sub2=S.s2;
+      if(y.indexOf(5)>=0){if(S.s5)a.sub5=S.s5;if(S.which&&S.which.length)a.which=S.which.slice()}
+      if(y.indexOf(6)>=0&&(!rem6()||S.new6)&&S.s6){a.surgery={when:S.s6[0],what:S.s6[1],cleared:S.s6[2]};
+        if(S.s6w!==undefined&&S.s6w!=='')a.surgery.weeks=+S.s6w;if(rem6()){a.surgery.new=true;a.new=true}}          /* T-MOI ran (answers.new); the new row is câu 6's (surgery.new) */
+      if(y.indexOf(7)>=0&&(!rem7()||S.new7)){if(S.s7===T.sub7[0]){a.preg='bau';if(S.week)a.week=+S.week}
+        else if(S.s7===T.sub7[1]){var b=S.born||[];a.preg='sinh';a.born={how:b[0],weeks:bornWeeks(S)};if(b[2]&&b[0]!=='Sinh mổ')a.born.checked=b[2];if(b[3])a.born.cleared=b[3];
+          else if(b[0]==='Sinh mổ'&&a.surgery&&a.surgery.cleared)a.born.cleared=a.surgery.cleared}   /* ruling 4: asked once, at câu 6 */
+        if(rem7())a.new=true}
+      return a}
     function num(pos){return Q[pos][0]}
     function yes(){return ans.map(function(a,i){return a==='y'?num(i):0}).filter(Boolean)}
     /* the order of the steps for the answers so far: every question, its câu phụ right after a Có, then the end card */
@@ -553,11 +1188,15 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
       return !(S.s7===T.sub7[1]&&(S.born||[])[0]==='Sinh mổ'&&s6[1]===T.sub6[1][1][2])}
     function seq(){
       var out=[],has7=posOf(7)>=0,y6=function(){return posOf(6)>=0&&ans[posOf(6)]==='y'};
-      for(var i=0;i<N;i++){out.push('q:'+i);var n=num(i);
+      for(var i=0;i<N;i++){var n=num(i);
+        if(n===7&&has('bau_het')){out.push(hetStep());if(y6()&&(!rem6()||S.new6)&&s6wWanted())out.push('s6w');continue}   /* L-45 */
+        out.push('q:'+i);
         if(ans[i]==='y'){
-          if(n===2)out.push('s2');if(n===5)out.push('s5');if(n===6){out.push('s6');if(!has7&&s6wWanted())out.push('s6w')}
-          if(n===7){out.push('s7');if(S.s7===T.sub7[0])out.push('s7w');else if(S.s7===T.sub7[1])out.push('s7b')}}
-        if(n===7&&y6()&&s6wWanted())out.push('s6w')}
+          if(n===2)out.push('s2');if(n===5)out.push('s5');
+          if(n===6){if(rem6()&&!S.new6)out.push('m6');else{out.push('s6');if(!has7&&s6wWanted())out.push('s6w')}}
+          /* T-BAU-SINH opens straight at "đã sinh"; "Mang bầu lần nữa" straight at the pregnancy week (M-26) */
+          if(n===7){if(rem7()&&!S.new7)out.push('m7');else if(has('bau_sinh'))out.push('s7b');else if(S.new7)out.push(S.new7==='sinh'?'s7b':'s7w');else{out.push('s7');if(S.s7===T.sub7[0])out.push('s7w');else if(S.s7===T.sub7[1])out.push('s7b')}}}
+        if(n===7&&y6()&&(!rem6()||S.new6)&&s6wWanted())out.push('s6w')}
       out.push('end');return out;
     }
     function pos(){return step.charAt(0)==='q'?+step.slice(2):-1}
@@ -566,8 +1205,8 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     function mood(m){faces.forEach(function(f){f.classList.toggle('on',f.dataset.m===m)})}
     function speak(line){if(say.textContent!==line){say.textContent=line;if(!first&&!reduce&&say.animate)say.animate([{transform:'scale(.95)',opacity:.4},{transform:'none',opacity:1}],{duration:240,easing:'cubic-bezier(.23,1,.32,1)'})}}
     function setTiles(labels,picked){
-      yn.classList.toggle('three',labels.length===3);yn.classList.toggle('words',labels.length===2&&labels.some(function(l){return l.length>6}));
-      tiles.forEach(function(b,i){b.hidden=i>=labels.length;if(i<labels.length){b.querySelector('.l').textContent=labels[i];b.dataset.v=labels[i]}
+      yn.classList.toggle('three',labels.length===3);yn.classList.toggle('words',labels.length===2&&labels.some(function(l){return l.length>6}));yn.classList.toggle('longw',labels.length===2&&labels.some(function(l){return l.length>9}));
+      tiles.forEach(function(b,i){b.hidden=i>=labels.length;b.classList.toggle('long',i<labels.length&&labels[i].length>9);if(i<labels.length){b.querySelector('.l').textContent=labels[i];b.dataset.v=labels[i]}
         var on=i<labels.length&&labels[i]===picked;b.classList.toggle('sel',on);b.setAttribute('aria-pressed',on?'true':'false')});
     }
     function numRow(lbl,val,key,aria,cls){
@@ -584,14 +1223,14 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
       if(step==='s5')return !!S.s5;
       if(step==='s6')return (S.s6||[]).filter(Boolean).length===3;
       if(step==='s6w'){var m=S.s6w;return m!==undefined&&m!==''&&+m>=0&&+m<12}
-      if(step==='s7b'){var b=S.born||[],w=bornWeeks(S);if(!b[0]||!(w>=0&&w<=52))return false;if(w>=6&&!b[2])return false;
+      if(step==='s7b'){var b=S.born||[],w=bornWeeks(S);if(!b[0]||!(w>=0&&w<=52))return false;if(w>=6&&b[0]!=='Sinh mổ'&&!b[2])return false;
         return !askCleared()||!!b[3]}
       if(step==='s7w'){var w=+S.week;return w>=1&&w<=42}
       return true;
     }
     function render(){
       var p=pos(),line,m='ser',isQ=p>=0,isTile=isQ||step==='s2'||step==='s7';
-      card.hidden=!isTile;sub.hidden=isTile;yn.hidden=!isTile;panel.hidden=isTile;sc.classList.remove('k6end');
+      card.hidden=!isTile;sub.hidden=isTile;yn.hidden=!isTile;panel.hidden=isTile;sc.classList.remove('k6end');sc.classList.remove('memx');
       if(isQ){
         var a=ans[p];cnt.textContent=label(p);qt.innerHTML=Q[p][1];qh.textContent=Q[p][2];setTiles(['Có','Không'],a==='y'?'Có':a==='n'?'Không':null);
         if(a==='y'){m='ser_yes';line=[2,5,6,7].indexOf(num(p))>=0?who+' ghi lại rồi. '+who+' hỏi thêm một chút nhé.':who+' ghi lại rồi. Hết các câu, '+who+' nói chủ nghe nên làm gì.'}
@@ -608,42 +1247,61 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
         line=who+' hỏi thêm một ý thôi.';
       }else{
         var h='',pk='';
+        if(step==='h7'){scnt.textContent=label(posOf(7));pk='Không';h='<div class="memw"><p class="ml">'+esc(who)+' không hỏi lại câu này nữa. Chủ bấm Tiếp khi sẵn sàng.</p></div>'}   /* L-45: gentle, no tick */
+        if(step==='m6'||step==='m7'){scnt.textContent=label(posOf(step==='m6'?6:7));pk='Có ✓';h=memHtml(step==='m6'?6:7);
+          sc.classList.toggle('memx',memLines(step==='m6'?6:7).length>1)}            /* M-21: two open holds, Khăn smaller so Tiếp stays in view */
         if(step==='s5'){scnt.textContent=label(posOf(5),1);h=row(esc(T.sub5[0]),T.sub5[1],S.s5,'s5','lead',T.sub5hint)+row(esc(T.whichLbl).replace('? ','? <small>')+'</small>',T.which,S.which,'which','multi')}
         if(step==='s6'){scnt.textContent=label(posOf(6),1);h=T.sub6.map(function(r,i){return row(esc(r[0]),r[1],(S.s6||[])[i],'s6:'+i)}).join('')}
         if(step==='s6w'){scnt.textContent=label(posOf(6),1);pk=esc(T.sub6[0][1][0])+'<button data-k="s6back">Đổi</button>';
           h=numRow(T.sub6weeks,S.s6w,'s6w','Số tuần sau mổ','lead')}
-        if(step==='s7b'){scnt.textContent=label(posOf(7),1);pk=esc(T.sub7[1])+'<button data-k="s7back">Đổi</button>';
+        if(step==='s7b'){scnt.textContent=label(posOf(7),1);pk=esc(T.sub7[1])+(has('bau_sinh')||S.new7?'':'<button data-k="s7back">Đổi</button>');   /* a chain's pick is fixed */
           /* the number of weeks (L-01); "Đã khám hậu sản chưa?" from week 6 only; the C-section clearance once (ruling 4) */
-          var b=S.born||[],w=bornWeeks(S);h=T.born.map(function(r,i){if(i===2&&!(w>=6))return '';if(i===3&&!askCleared())return '';
+          var b=S.born||[],w=bornWeeks(S);/* fix round 4 B (invariant 5, L-34): "Đã khám hậu sản chưa?" only for a vaginal birth; a C-section's row reads the clearance only */
+          h=T.born.map(function(r,i){if(i===2&&!(w>=6&&b[0]!=='Sinh mổ'))return '';if(i===3&&!askCleared())return '';
             return r[1]?row(esc(r[0]),r[1],b[i],'born:'+i):numRow(r[0],b[1],'bornw','Số tuần sau sinh')}).join('')}
-        if(step==='s7w'){scnt.textContent=label(posOf(7),1);pk=esc(T.sub7[0])+'<button data-k="s7back">Đổi</button>';
+        if(step==='s7w'){scnt.textContent=label(posOf(7),1);pk=esc(T.sub7[0])+(S.new7?'':'<button data-k="s7back">Đổi</button>');
           h='<div class="sr"><p class="sl lead">'+esc(T.week)+'</p><div class="wk"><label><input type="text" inputmode="numeric" data-k="week" value="'+esc(S.week||'')+'" aria-label="Tuần thai" autocomplete="off"><span>tuần</span></label></div></div>'}
         if(step==='end'){
           scnt.textContent='Xong '+N+' câu';
-          h='<ul class="al">'+Q.map(function(x,i){var y=ans[i]==='y';return '<li class="'+(y?'y':'')+'"><i>'+(i+1)+'</i><span>'+esc(qlabel(x[0],S))+'</span><em>'+(y?'Có':'Không')+'</em></li>'}).join('')+'</ul>';
-          /* reopened from 5.7 (K6, FABLE L-03): the same group, or all Không, saves and goes back ("Xong"); a changed group goes on
-             ("Tiếp") to the K6 form of the matching 0.8a variant */
-          if(k6&&(!variant(yes(),S)||group(yes(),S)===was))sc.classList.add('k6end');
-          m='ser_no';line='Xong rồi. Cảm ơn chủ đã trả lời thật.';
+          var r6=rem6(),r7=rem7(),pg=!!book&&!!bkOpenPreg(pendBook());
+          h='<ul class="al">'+Q.map(function(x,i){var y=ans[i]==='y',n=x[0],mm=(n===7&&r7&&!S.new7)||(n===6&&r6&&!S.new6),
+              lb=n===7&&r7&&!S.new7?(pg?T.label7.bau:T.label7.sinh):qlabel(n,S);
+            var tag=!mm?(n===7&&has('bau_het')&&!y?'đã báo Khăn':''):y?'Khăn nhớ':n===7&&pg?'Khăn vẫn nhớ thai kỳ':'Khăn vẫn đếm tuần';   /* L-45 */
+            return '<li class="'+(y?'y':'')+'"><i>'+(i+1)+'</i><span>'+esc(lb)+(tag==='đã báo Khăn'?'<small class="tl">'+tag+'</small>':tag?' <small>· '+tag+'</small>':'')+'</span><em>'+(y?'Có':'Không')+'</em></li>'}).join('')+'</ul>';
+          /* reopened from 5.7 (K6): the health record decides (bkResult, REANSWER-MODEL §4): "Tiếp" to the result frame it names, or
+             "Xong" back to the origin (identical answers, or nothing new); the end card keeps what the taps collected (check08) */
+          if(k6&&book){var A=pageAnswers(),R=T.turn(book,A,S.ctl);sc.dataset.answers=JSON.stringify(A);sc.dataset.ctl=sc.dataset.controls=JSON.stringify(S.ctl);   /* the controls this turn ran (check08 reads data-ctl) */sc.dataset.result=JSON.stringify(R);if(R.fam==='Xong')sc.classList.add('k6end');}
+          m='ser_no';line=k6&&book&&JSON.parse(sc.dataset.result||'{}').noted?'Xong rồi. '+who+' đã ghi ca sinh này của chủ.':'Xong rồi. Cảm ơn chủ đã trả lời thật.';   /* L-43: on screen */
         }
-        spick.innerHTML=pk;rows.innerHTML=h;
-        if(step!=='end'){var ok=ready();if(ok){m='ser_no';line=who+' ghi lại rồi.'}else line=step==='s5'||step==='s7w'||step==='s6w'?who+' hỏi thêm một ý thôi.':'Chủ chọn ý gần đúng nhất nhé.'}
+        spick.innerHTML=pk;spick.classList.toggle('on1',step==='m6'||step==='m7'||step==='h7');rows.innerHTML=h;
+        if(step!=='end'){var ok=ready();if(ok){m='ser_no';line=step==='m6'||step==='m7'?(outMsg||'Chưa có gì mới thì chủ bấm Tiếp.'):who+' ghi lại rồi.'}else line=step==='s5'||step==='s7w'||step==='s6w'?who+' hỏi thêm một ý thôi.':'Chủ chọn ý gần đúng nhất nhé.';
+          if((step==='h7'||step==='m7')&&has('bau_het')&&!outMsg){m='ser';line=T.thanks}}                 /* L-45: K.THANKS_BAO, a serious face */
         go.disabled=!ready();
       }
       mood(m);speak(line);
     }
-    function goTo(k,dir){step=k;var n=pos()>=0||k==='s2'||k==='s7'?card:sub;
+    function goTo(k,dir){step=k;if(dir>0)outMsg=null;var n=pos()>=0||k==='s2'||k==='s7'?card:sub;
       n.classList.remove('moved');void n.offsetWidth;n.classList.toggle('back',dir<0);n.classList.add('moved');first=false;render()}
-    function next(){var s=seq(),i=s.indexOf(step);if(i<s.length-1)goTo(s[i+1],1)}
+    /* T-BAU-SINH from 5.7: the other answers are kept, so after câu 7's "đã sinh" the turn goes on to the end card (questions skipped) */
+    function fromBS(){return has('bau_sinh')&&ctl0.indexOf('bau_sinh')>=0}
+    function next(){var s=seq(),j=s.indexOf(step)+1;if(fromBS())while(j<s.length-1&&/^q:/.test(s[j])&&s.indexOf('s7b')<j)j++;if(j<s.length)goTo(s[j],1)}
     tiles.forEach(function(b){b.addEventListener('click',function(){
       var v=b.dataset.v,p=pos();
-      if(p>=0){ans[p]=v==='Có'?'y':'n';if(ans[p]==='n'){var n=num(p);if(n===2)delete S.s2;if(n===5){delete S.s5;delete S.which}if(n===6){delete S.s6;delete S.s6w}if(n===7){delete S.s7;delete S.born;delete S.week}}}
+      if(p>=0){ans[p]=v==='Có'?'y':'n';if(ans[p]==='n'){var n=num(p);if(n===2)delete S.s2;if(n===5){delete S.s5;delete S.which}if(n===6){delete S.s6;delete S.s6w;delete S.new6}if(n===7){delete S.s7;delete S.born;delete S.week;delete S.new7}
+        if(n===6||n===7)S.ctl=S.ctl.filter(function(c){return c.t!=='fix'||!(n===6?/^surgery/:/^(born|preg)/).test(c.line)})}}
       else if(step==='s2')S.s2=v;
       else if(step==='s7'){if(S.s7!==v){delete S.born;delete S.week}S.s7=v}
       first=false;render();yn.classList.add('busy');clearTimeout(t);
       t=setTimeout(function(){yn.classList.remove('busy');next()},BEAT)})});
     rows.addEventListener('click',function(e){
       var b=e.target.closest('button[data-k]');if(!b)return;var k=b.dataset.k,v=b.dataset.v;
+      if(k==='memfix'){var o=memLines(step==='m6'?6:7).filter(function(x){return x.line===b.dataset.line})[0];if(o&&o.fix)openSheet(o);return}
+      if(k==='memnew6'){S.new6=true;goTo('s6',1);return}                       /* M-10, M-26: ADD a new hold row */
+      if(k==='memnew7'){S.new7='bau';S.s7=T.sub7[0];delete S.born;goTo('s7w',1);return}
+      if(k==='memnew7s'){S.new7='sinh';S.s7=T.sub7[1];delete S.born;delete S.week;goTo('s7b',1);return}   /* item 16 (R6-46) */
+      if(k==='membsinh'){S.ctl.push({t:'bau_sinh'});S.s7=T.sub7[1];delete S.born;goTo('s7b',1);return}      /* T-BAU-SINH (L-36) */
+      if(k==='membhet'){S.ctl.push({t:'bau_het'});applyHet();goTo(hetStep(),1);return}   /* T-BAU-HET; L-45: câu 7 not asked again */
+      if(k==='memok')return;                                                   /* the toast is the [data-toast] handler's */
       if(k==='s5')S.s5=v;
       else if(k==='which'){S.which=S.which||[];var i=S.which.indexOf(v);if(i>=0)S.which.splice(i,1);else S.which.push(v)}
       else if(k.indexOf('s6:')===0){S.s6=S.s6||[null,null,null];S.s6[+k.slice(3)]=v;if(S.s6[0]!==T.sub6[0][1][0])delete S.s6w}
@@ -657,10 +1315,20 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
         if((bornWeeks(S)>=6)!==was){render();var n=rows.querySelector('[data-k="bornw"]');if(n){n.focus();n.setSelectionRange(n.value.length,n.value.length)}}
         else go.disabled=!ready()}});
     spick.addEventListener('click',function(e){if(e.target.closest('[data-k="s7back"]'))goTo('s7',-1);if(e.target.closest('[data-k="s6back"]'))goTo('s6',-1)});
-    go.addEventListener('click',function(){if(step==='end'){toast(ts,route(yes(),S,k6))}else next()});
+    go.addEventListener('click',function(){if(step==='end'){toast(ts,k6&&book?bkToast(book,pageAnswers(),JSON.parse(sc.dataset.result),S.ctl):route(yes(),S,k6))}else next()});
     sc.addEventListener('click',function(e){var b=e.target.closest('[data-toast]');if(b)toast(ts,b.dataset.toast)});
-    back.addEventListener('click',function(){clearTimeout(t);yn.classList.remove('busy');var s=seq(),i=s.indexOf(step);
-      if(i>0)goTo(s[i-1],-1);else toast(ts,'Bản mẫu: về '+(k6||'0.7')+'.')});
+    back.addEventListener('click',function(){clearTimeout(t);yn.classList.remove('busy');if(chainOut())return;var s=seq(),i=s.indexOf(step);
+      var j=i-1;if(fromBS())while(j>s.indexOf('s7b')&&/^q:/.test(s[j]))j--;
+      if(j>=0)goTo(s[j],-1);else toast(ts,'Bản mẫu: về '+(k6||'0.7')+'.')});
+    /* data-ctl: a frame opened inside a chain (check08) */
+    /* T-BAU-SINH from 5.7 opens at câu 7's "đã sinh" with the other answers kept: the book's stored answers fill what the frame
+       does not carry (never a Không to a question still answered Có) */
+    if(has('bau_sinh')&&posOf(7)>=0&&book&&ctl0.indexOf('bau_sinh')>=0){var A0=book.answers||{yes:[]},y0=A0.yes||[];
+      for(var i0=0;i0<N;i0++)if(ans[i0]==null)ans[i0]=y0.indexOf(num(i0))>=0?'y':'n';
+      if(A0.sub2&&S.s2==null)S.s2=A0.sub2;if(A0.sub5&&S.s5==null){S.s5=A0.sub5;S.which=(A0.which||[]).slice()}
+      if(A0.surgery&&!S.s6){S.s6=[A0.surgery.when,A0.surgery.what,A0.surgery.cleared];if(A0.surgery.weeks!=null)S.s6w=String(A0.surgery.weeks)}}
+    if(has('bau_sinh')&&posOf(7)>=0){ans[posOf(7)]='y';S.s7=T.sub7[1];step='s7b'}
+    else if(has('bau_het')&&posOf(7)>=0)applyHet();                         /* L-45 */
     render();
   });
 })();

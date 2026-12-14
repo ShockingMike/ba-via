@@ -710,7 +710,7 @@
         "B đang mang bầu: thẻ nhắc và dấu hiệu dừng (mới)"
       ],
       "entry_vi": "1.1",
-      "exit_vi": "→ 1.3; → 1.2b (rất mệt); → 1.1 C (nghỉ hôm nay); → 6.3 F (xin nghỉ cả tuần); → 1.7",
+      "exit_vi": "→ 1.3; → 1.2b (rất mệt); → 1.1 (nghỉ hôm nay); → 6.3 F (xin nghỉ cả tuần); → 1.7",
       "via_moment_vi": "Bạn đồng hành hỏi nhỏ nhẹ; vùng là một chấm nhỏ trên chip, không đổi màu cả màn",
       "art_needed_vi": "Có sẵn: kh_ready, kh_expr_tired, \"Khăn hỏi nhỏ nhẹ hôm nay chủ thế nào\". Không cần render mới",
       "priority": "MVP",
@@ -778,7 +778,7 @@
         "T vừa mở vì thấy rất tệ",
         "S vì hai đêm ngủ ít, chọn buổi rút gọn",
         "W chọn đi bộ",
-        "R chọn nghỉ (sang 1.1 C)",
+        "R chọn nghỉ (về 1.1)",
         "dòng \"tính gì\" đổi khi tuần đã đủ (Tập thêm), khi tuần Nghỉ ốm (không có mảnh), khi đã có buổi tính hôm nay (Tập thêm)"
       ],
       "entry_vi": "1.2",

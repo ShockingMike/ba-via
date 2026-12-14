@@ -1,6 +1,6 @@
 # 12 — Luật hệ thống của Tạ Nhỏ
 
-Ngày: 2026-12-06. Sửa lần 5: 2026-12-09 (mục 22). **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `CLAUDE.md` giữ các quyết định chính; tài liệu 06, 08, 11 và các bản mẫu nói khác thì theo tài liệu này.
+Ngày: 2026-12-06. Sửa lần 5: 2026-12-09; lần 6: 2026-12-15 (mục 22). **Từ 2026-12-06 đây là nguồn chuẩn về luật.** `CLAUDE.md` giữ các quyết định chính; tài liệu 06, 08, 11 và các bản mẫu nói khác thì theo tài liệu này.
 
 **Tài liệu này gộp:**
 - các quyết định đã chốt trong `CLAUDE.md`;
@@ -30,6 +30,7 @@ Ngày: 2026-12-06. Sửa lần 5: 2026-12-09 (mục 22). **Từ 2026-12-06 đây
 |---|---|
 | Lời hứa (N) | Số buổi tạ mỗi tuần mà chủ tự chọn, từ 1 tới 6 |
 | Buổi tạ | Buổi tập theo bài app ra. Đi bộ không phải buổi tạ |
+| Set | Một lần làm liền nhiều lần của một bài rồi nghỉ. Trên màn luôn viết "set", không viết "lượt" hay "hiệp"; "lần lượt", "tới lượt" vẫn dùng như thường (2026-12-10, soát Đợt 2) |
 | Xong một bài | Đã ghi đủ số set của bài đó, theo kế hoạch buổi |
 | Kế hoạch buổi | Danh sách bài app ra cho buổi, sau khi đã chỉnh theo check-in, thời lượng và đổi bài |
 | Buổi trọn | Buổi kết thúc theo đường thường, tức là sau bài cuối của kế hoạch buổi |
@@ -72,7 +73,7 @@ Ngày: 2026-12-06. Sửa lần 5: 2026-12-09 (mục 22). **Từ 2026-12-06 đây
 - **R2.6** (đổi 2026-12-06) Buổi dừng vì an toàn có mảnh như buổi trọn, và không bao giờ bị coi là tự bỏ dở. Buổi dừng là vì an toàn khi có một trong bốn điều sau trong chính buổi đó:
   - đã báo đau ở 1.4b từ mức 3 trở lên;
   - đã báo đau nhói, buốt, tê hoặc lan, ở mức nào cũng vậy;
-  - app đã bảo dừng bài hoặc dừng vùng: đau tăng dần sau mỗi lượt (R17.26), dấu hiệu sau sinh ở 1.4b (R17.14), hoặc nút "Chỉ dừng chỗ đang đau" của 6.1 nhóm ba (R17.34);
+  - app đã bảo dừng bài hoặc dừng vùng: đau tăng dần sau mỗi set (R17.26), dấu hiệu sau sinh ở 1.4b (R17.14), hoặc nút "Chỉ dừng chỗ đang đau" của 6.1 nhóm ba (R17.34);
   - buổi kết thúc qua 6.1, kể cả nút "Kết thúc buổi" riêng của nhóm sản khoa (R17.13, R17.34).
   
   Không ai được thưởng vì giấu đau, và cũng không ai lấy được mảnh bằng cách báo "hơi ê" rồi dừng: báo từ mức 3 hay đau tăng dần đều kéo theo hạ tạ hoặc đổi bài ở buổi sau (R17.31), còn mức 1–2 không tăng thì không. [Q1; chốt 2026-12-06 (CN2): ngưỡng mức 3; lần 4 (N1): điều thứ ba; lần 5: tên nút nhóm ba, nút của nhóm sản khoa (L-04)]
@@ -612,7 +613,7 @@ Ngày: 2026-12-06. Sửa lần 5: 2026-12-09 (mục 22). **Từ 2026-12-06 đây
   Câu hỏi hằng tuần của tuần "chỉ đi bộ" (R17.10) không phải màn tự hiện và không phải dải: nó là một thẻ trong thẻ đi bộ ở 1.1 và một ô trong thẻ chờ ở 5.7, nên không chiếm suất nào ở trên. [lần 5 (L22)]
 - **R16.3** 1.5 là một bước riêng: chạm một lần rồi tự sang. Sửa câu trả lời được ở 1.6 hoặc 4.3. [CLAUDE, F44]
 - **R16.4** Nút lùi về màn vừa rời. Màn onboarding mở lại từ mục Tôi thì không có thanh tiến độ, nút cuối "Xong" về màn gốc. [F25, F24]
-  - 0.8 mở lại ("Trả lời lại"): nhóm không đổi thì "Xong" về màn gốc. Ra toàn Không mà chủ đang chỉ đi bộ hoặc ở chế độ nhẹ do sàng lọc thì HẠ TỪNG BẬC (người dùng chốt 2026-12-10): đang chỉ đi bộ thì sang chế độ nhẹ, như đã xác nhận bác sĩ (R17.8); đang ở chế độ nhẹ thì vẫn ở chế độ nhẹ, ra theo R17.23, R17.24. Không ai về thẳng bài thường chỉ vì trả lời lại. Nút cuối là "Tiếp" sang một khung báo kết quả ở dạng mở lại (Đợt 2), rồi "Xong" về màn gốc. Lý do chỉ đi bộ khác còn lại (sau sinh, mổ, sản khoa) vẫn giữ theo R17.7 (bên chặt hơn thắng). Nhóm đổi thì nút cuối là "Tiếp", sang dạng mở lại của biến thể 0.8a tương ứng (RE, RV, RB, RM, RS, RT, RU, RH, RJ), để chủ được báo và được chọn như lúc onboarding; nút cuối của 0.8a mới là "Xong" về màn gốc. [lần 5 (L-03)]
+  - 0.8 mở lại ("Trả lời lại"): nhóm không đổi thì "Xong" về màn gốc. Ra toàn Không mà chủ đang chỉ đi bộ hoặc ở chế độ nhẹ do sàng lọc thì HẠ TỪNG BẬC (người dùng chốt 2026-12-10): đang chỉ đi bộ thì sang chế độ nhẹ (0.8a RG); đang ở chế độ nhẹ thì vẫn ở chế độ nhẹ, ra theo R17.23, R17.24. Không ai về thẳng bài thường chỉ vì trả lời lại. Người sang chế độ nhẹ theo cách này (từ chỉ đi bộ) chỉ ra bằng xác nhận bác sĩ (R17.23; người dùng chốt 2026-12-10, L-05). Hạ từng bậc áp cho mọi lần trả lời lại mà kết quả không còn lý do chỉ đi bộ hay chế độ nhẹ nào (toàn Không, hoặc có "Có" nhưng ra nhóm xanh), không chỉ khi toàn Không. Nhóm và câu trả lời app tự nhớ được gộp với câu trả lời mới ở MỌI lần trả lời lại. Trả lời lại thêm một lý do mới (phải hỏi bác sĩ hay phải chỉ đi bộ) thì mở dạng mở lại của lý do mới để chủ được báo, kể cả khi nhóm không đổi; "Xong" về màn gốc chỉ khi các lý do không đổi. (2026-12-10, soát Đợt 2) Nút cuối là "Tiếp" sang một khung báo kết quả ở dạng mở lại (Đợt 2), rồi "Xong" về màn gốc. Lý do chỉ đi bộ khác còn lại vẫn giữ theo R17.7 (bên chặt hơn thắng), vì app nhớ chúng ngoài 8 câu: sau sinh và sau mổ (app dùng số tuần đang đếm, không dùng câu trả lời mới của câu 6, 7), mang bầu (chỉ kết thúc bằng hai nút ở 5.7, R17.13), dấu hiệu sản khoa (R17.13), và sau 6.1 (R17.35: chỉ gỡ bằng "Bác sĩ cho tập" hoặc "Cho tập bình thường"). Khi đó khung báo kết quả nói chủ vẫn đi bộ nhẹ, kèm lý do còn lại và đúng nút xác nhận của lý do đó. (2026-12-10, soát Đợt 2 L-01) Nhóm đổi thì nút cuối là "Tiếp", sang dạng mở lại của biến thể 0.8a tương ứng (RE, RV, RB, RM, RS, RT, RU, RH, RJ), để chủ được báo và được chọn như lúc onboarding; nút cuối của 0.8a mới là "Xong" về màn gốc. [lần 5 (L-03)]
   - Màn xác nhận mở từ câu hỏi hằng tuần ("Rồi" ở 1.1) hoặc từ nút ở 5.7 thì đã chọn sẵn câu trả lời đó, nút Xong bấm được ngay, và có nút lùi về màn vừa rời, để bấm nhầm thì lùi lại được, không phải khai sai (6.1 PR; 6.1 PH cũng có nút lùi). [lần 5 (N-03)]
 - **R16.5** Tấm trượt lưu ngay khi bấm xác nhận. Riêng 5.3 có nút Lưu, và 4.3 có nút "Lưu thay đổi". [CLAUDE, TONG-HOP mục 5]
 - **R16.6** Kiểm số nhập: [F12, F22]
@@ -639,7 +640,7 @@ Ngày 2026-12-08 người dùng chốt thêm hai điểm (ghi cả ở `CLAUDE.m
 
 - **R17.1** D16: vợ người dùng rà phần đau và câu hỏi sức khoẻ. Mọi câu chữ ở 0.8, 0.8a, 0.9, 1.2a, 1.4b, 6.1, 6.2 và khung "Nghỉ ốm" phải qua D16 trước khi vào app. [D16, Q2]
 - **R17.2** Dừng vì an toàn không bao giờ làm thiệt thưởng (R2.6). [Q1]
-- **R17.3** Gợi ý kỹ thuật sau 6.8 chỉ hiện ở hiệp đầu. [CLAUDE]
+- **R17.3** Gợi ý kỹ thuật sau 6.8 chỉ hiện ở set đầu. [CLAUDE]
 
 ### Sàng lọc (0.5, 0.8, 0.8a, 0.9)
 
@@ -671,10 +672,10 @@ Ngày 2026-12-08 người dùng chốt thêm hai điểm (ghi cả ở `CLAUDE.m
 - **R17.8** Nhóm đỏ:
   - 0.8a ghi "Chủ nên hỏi bác sĩ trước khi tập tạ", kèm hai nút: "Tôi đã hỏi bác sĩ, được tập" và "Tôi sẽ hỏi. Trong lúc chờ, cho tôi đi bộ".
   - Chưa xác nhận thì chỉ có buổi đi bộ nhẹ (1.7) và bài hướng dẫn kỹ thuật không tạ. Bản đầu chưa có thư viện bài (4.9 để bản 1.1), nên "học động tác" là xem trước các bài của buổi đầu ở 1.3 và mở hướng dẫn 1.4a của từng bài, không ghi set. (chốt 2026-12-06, theo đề xuất kế hoạch màn)
-  - "Học động tác không tạ" chỉ dành cho nhóm đỏ. Người mang bầu hay sau sinh đang chỉ đi bộ, kể cả khi cũng có câu trả lời đỏ, chỉ có đi bộ nhẹ (R17.13, R17.14). (lần 5, L-17, M-03)
-  - Đã xác nhận thì vào chế độ nhẹ (R17.17). Chủ xác nhận được bất cứ lúc nào (R17.10): ở 0.8a W, "Tôi sẽ hỏi" hứa rằng hỏi xong thì chủ bấm "Tôi đã hỏi bác sĩ, được tập"; nút đúng tên này nằm ở thẻ chờ của 5.7, và thẻ đó giữ nó ở dạng liên kết nhỏ cả khi câu hỏi hằng tuần đã bắt đầu. Ở 1.1, thẻ đi bộ có nút viền "Đã hỏi bác sĩ rồi?". Cả hai mở 0.8a D. (lần 5, V-31)
+  - "Học động tác không tạ" chỉ dành cho nhóm đỏ (kể cả mổ chưa được bác sĩ mổ cho tập, R17.12). Ba trường hợp chỉ có đi bộ nhẹ, kể cả khi cũng có câu trả lời đỏ (điều chặt hơn thắng): người mang bầu (R17.13), người sau sinh đang chỉ đi bộ (R17.14), và người sau 6.1, cả lúc chờ đi khám lẫn sau "Dặn nghỉ thêm" (R17.35). Màn xác nhận và màn kết quả nói đúng việc chủ làm sau nút: "Chủ vẫn …" khi không đổi, "Từ giờ chủ …" khi đổi. (lần 5, L-17, M-03; người dùng chốt 2026-12-15: sau 6.1 không có học động tác)
+  - Đã xác nhận thì vào chế độ nhẹ (R17.17). Chủ xác nhận được bất cứ lúc nào (R17.10): ở 0.8a W, "Tôi sẽ hỏi" ghi "Hỏi xong, chủ báo Khăn ở Tôi › Sức khoẻ."; nút "Tôi đã hỏi bác sĩ, được tập" nằm ở thẻ chờ của 5.7. Khi câu hỏi hằng tuần đã bắt đầu, "Rồi" của câu hỏi chính là nút xác nhận đó, nên nút không lặp lại bên dưới (V-49). Ở 1.1, thẻ đi bộ có nút viền "Đã hỏi bác sĩ rồi?". Cả hai mở 0.8a D. (lần 5, V-31)
   - Đỏ kèm một lý do chỉ đi bộ khác (sinh thường dưới 6 tuần hoặc chưa khám hậu sản, sinh mổ hay mổ chưa được cho tập): xác nhận chỉ gỡ lý do đỏ, chủ vẫn chỉ đi bộ tới khi gỡ hết (R17.10, R17.14). Nút xác nhận khi đó chỉ nói việc đã làm: "Tôi đã hỏi bác sĩ rồi" (0.8a EP, DP). Thẻ Hôm nay (1.1), thẻ chờ ở 5.7 và dòng Sức khoẻ ở 5.1 đổi theo lý do còn lại, ví dụ "Đang chờ mốc khám hậu sản · đi bộ nhẹ". (lần 5, N-01, M-01, M-02, M-04)
-  - Chữ chờ theo lý do, dùng chung ở 0.15 W, 1.1, 1.7, 5.1, 5.7 và 0.8a: nhóm đỏ "chờ hỏi bác sĩ"; sau 6.1 nhóm gọi 115 hay nhóm hai "chờ đi khám"; mang bầu "chờ bác sĩ sản cho tập", sau khi dừng ở nhóm sản khoa "chờ bác sĩ sản cho tập lại"; sau sinh thường "chờ mốc khám hậu sản" (dưới 6 tuần, kèm "Còn {n} tuần nữa tới mốc khám hậu sản.") hay "chờ khám hậu sản" (từ tuần 6); sinh mổ "chờ bác sĩ cho tập"; mổ "chờ bác sĩ mổ cho tập". Không màn nào nói "chờ hỏi bác sĩ" với người không chờ bác sĩ. (lần 5, L-17)
+  - Chữ chờ theo lý do, dùng chung ở 0.15 W, 1.1, 1.7, 5.1, 5.7 và 0.8a: nhóm đỏ "chờ hỏi bác sĩ"; sau 6.1 nhóm gọi 115 hay nhóm hai "chờ đi khám", sau khi chọn "Dặn nghỉ thêm" ở 6.1 "nghỉ thêm theo lời bác sĩ" (không kèm "Chủ nên đi khám trước khi tập tạ lại"); mang bầu "chờ bác sĩ sản cho tập", sau khi dừng ở nhóm sản khoa "chờ bác sĩ sản cho tập lại"; sau sinh thường "chờ mốc khám hậu sản" (dưới 6 tuần, kèm "Còn {n} tuần nữa tới mốc khám hậu sản.") hay "chờ khám hậu sản" (từ tuần 6); sinh mổ "chờ bác sĩ cho tập"; mổ "chờ bác sĩ mổ cho tập". Không màn nào nói "chờ hỏi bác sĩ" với người không chờ bác sĩ. (lần 5, L-17)
   - Trước khi chủ chọn, 0.8a báo luôn nhãn hội (R17.10). Lúc onboarding, tuần đầu là tuần làm quen (R7.1) và nhãn "Tuần làm quen" thắng (R8.17), nên câu là: "Từ tuần sau, hội thấy chủ có nhãn Nghỉ ốm. Không ai thấy lý do." Dạng mở lại từ 5.7 (0.8a RE, RB, RM, RS) có nhãn ngay tuần này: "Trong lúc chờ, trong hội chủ có nhãn Nghỉ ốm. Không ai thấy lý do." Xong onboarding đúng Thứ Hai thì tuần đầu là tuần thường (R7.2), và dùng câu thứ hai. (lần 5, L-15, M-07)
   - Mọi màn chỉ đi bộ viết "Khăn chỉ xếp buổi đi bộ nhẹ", không viết "chỉ ra". (lần 5, M-07)
   
@@ -707,7 +708,7 @@ Ngày 2026-12-08 người dùng chốt thêm hai điểm (ghi cả ở `CLAUDE.m
     - mang bầu sau khi dừng ở nhóm sản khoa: "Bác sĩ sản cho tập lại chưa?".
   - Câu này là một thẻ trong thẻ đi bộ ở 1.1 và một ô trong thẻ chờ ở 5.7, không phải màn tự hiện (R16.2). Lúc chưa trả lời, chip tuần ghi "chờ chủ trả lời", kèm dòng "Chủ trả lời trong tuần này để Khăn giữ chuỗi nhé." Thẻ nằm đó tới Chủ nhật.
   - "Chưa": Khăn nói "Được, tuần này Khăn vẫn giữ chuỗi cho chủ." rồi thẻ nhường chỗ cho thẻ đi bộ.
-  - "Rồi" mở đúng màn xác nhận của trạng thái đó: nhóm đỏ 0.8a D (đỏ kèm lý do khác: DP); mang bầu 0.8a DB; sinh thường 0.8a DS; sinh mổ 0.8a DC; sau 6.1 là 6.1 H (người có "giữ": HH); mang bầu sau nhóm sản khoa 6.1 PR. Màn xác nhận chọn sẵn câu trả lời và có nút lùi (R16.4).
+  - "Rồi" là nút xác nhận của chính lý do đang được hỏi, và mở đúng màn xác nhận của nó: nhóm đỏ 0.8a D (đỏ kèm lý do khác: DP); mổ chưa được cho tập: nút "Bác sĩ mổ đã cho tập" (còn mở cùng câu trả lời đỏ thì chỉ có một câu hỏi, của câu đỏ); mang bầu 0.8a DB; sinh thường 0.8a DS; sinh mổ 0.8a DC; sau 6.1 là 6.1 H (người có "giữ": HH); mang bầu sau nhóm sản khoa 6.1 PR. Màn xác nhận chọn sẵn câu trả lời và có nút lùi (R16.4).
   - Tuần đã có câu hỏi chỉ được che khi chủ trả lời ("Rồi" hay "Chưa") trong tuần. Tuần chưa có câu hỏi (hai tuần chỉ đi bộ đầu, hay sinh thường dưới 6 tuần) được che như thường, không cần trả lời.
   
   Xác nhận bất cứ lúc nào: chủ không phải chờ câu hỏi hằng tuần. Nút xác nhận của trạng thái bấm được ở mọi tuần: ở thẻ chờ của 5.7, ở nút viền trong thẻ đi bộ của 1.1, và ở màn hỏi thăm sau 6.1 (khung E, PE, PX). Có hai chỗ chưa bấm được: sinh thường dưới 6 tuần (nút "Tôi đã khám hậu sản, được tập" chỉ mở từ tuần 6, R17.14), và chính ngày dừng ở nhóm sản khoa (lối xác nhận mở từ hôm sau, R17.13). (chờ người rà chuyên môn xác nhận) [lần 5 (L-01, L-04, L22)]
@@ -750,7 +751,7 @@ Ngày 2026-12-08 người dùng chốt thêm hai điểm (ghi cả ở `CLAUDE.m
     - Xác nhận xong: về chế độ nhẹ tới hết thai kỳ. Không bao giờ có "Cho tập bình thường".
   - Người mang bầu rời 6.1 bằng "Gọi 115" hay bằng "Kết thúc buổi" của nhóm chóng mặt thì R17.35 vẫn áp (chỉ đi bộ tới khi xác nhận), nhưng lời và lối ra là của riêng chị: lần mở sau là 6.1 PX, hỏi chung "Chủ đi khám chưa?" kèm câu "Chủ nên đi khám trước khi tập tạ lại" của R17.35. Rời bằng nút của nhóm sản khoa thì lần mở sau là 6.1 PE, hỏi về "bác sĩ sản". Không lối nào qua 6.1 E hay H. Cả hai đường: cho tập lại thì về chế độ nhẹ tới hết thai kỳ; không có "Cho tập bình thường". (lần 5, L-04, M-08) (chờ người rà chuyên môn xác nhận)
 - **R17.14** Sau sinh: (chờ người rà chuyên môn xác nhận các mốc 6 tuần và 12 tuần, và mọi lời mới của lần 5) [Q22, Q23; người dùng chốt 2026-12-08 (L-01); lần 5 (L-18, N-01, N-04, N-06, N-07, M-01, M-03)]
-  - Hỏi và đếm: câu 7 "Đã sinh" hỏi "Sinh thường hay sinh mổ?" và "Sinh cách đây mấy tuần?" (ô số, như tuần thai). App tự đếm tiếp từ số đó tới mốc 6 tuần và 12 tuần. "Đã khám hậu sản chưa?" chỉ hỏi khi đã từ tuần 6. Sinh mổ thì hỏi thêm "Bác sĩ đã cho chủ tập lại chưa?", chỉ một lần (R17.12). Số tuần của ca sinh mổ cũng chỉ hỏi một lần, ở câu 7 (R17.12). (người dùng chốt 2026-12-08)
+  - Hỏi và đếm: câu 7 "Đã sinh" hỏi "Sinh thường hay sinh mổ?" và "Sinh cách đây mấy tuần?" (ô số, như tuần thai). App tự đếm tiếp từ số đó tới mốc 6 tuần và 12 tuần. "Đã khám hậu sản chưa?" chỉ hỏi người sinh thường, khi đã từ tuần 6. Sinh mổ không hỏi câu này mà hỏi "Bác sĩ đã cho chủ tập lại chưa?", chỉ một lần (R17.12), vì lời bác sĩ mổ thắng. Số tuần của ca sinh mổ cũng chỉ hỏi một lần, ở câu 7 (R17.12). (người dùng chốt 2026-12-08)
   - Chỉ đi bộ nhẹ và tập cơ đáy chậu trong ba trường hợp dưới. Bài cơ đáy chậu theo cùng điều kiện ở R17.13: chưa có thì app chỉ nói "đi bộ nhẹ". Không có "Học trước động tác", kể cả khi chủ cũng đang chờ hỏi bác sĩ vì câu trả lời đỏ (R17.8).
     - **Sinh thường dưới 6 tuần.** Mọi màn chỉ đi bộ ghi "Còn {n} tuần nữa tới mốc khám hậu sản." Chưa có câu hỏi hằng tuần; nút "Tôi đã khám hậu sản, được tập" ở 5.7 chưa bấm được, dòng nhỏ nói nút mở từ tuần 6.
     - **Sinh thường từ tuần 6, chưa xác nhận khám hậu sản.** Màn chỉ đi bộ không đếm tuần nữa mà ghi "Chủ khám hậu sản xong thì báo Khăn ở Hôm nay hoặc Tôi › Sức khoẻ." (0.8a SW). Câu hỏi hằng tuần "Chủ đã khám hậu sản chưa?" bắt đầu từ ngày qua mốc 6 tuần, đếm từ số tuần chủ nhập ở 0.8 (mẫu: sinh 28/10, mốc 9/12, thẻ đầu ở Hôm nay Thứ Hai 14/12). Tuần chứa mốc có phải trả lời hay không còn để hở (mục 20). Nút "Tôi đã khám hậu sản, được tập" dùng được bất cứ lúc nào từ mốc đó (5.7, 1.1; mở 0.8a DS).
@@ -819,9 +820,12 @@ Ngày 2026-12-08 người dùng chốt thêm hai điểm (ghi cả ở `CLAUDE.m
 - **R17.23** Ra khỏi chế độ nhẹ: [Q22; người dùng chốt 2026-12-06]
   - Bệnh tim, tiểu đường, bệnh thận, câu 8: chỉ ra khi chủ xác nhận "Tôi đã hỏi bác sĩ, được tập bình thường".
   - Huyết áp cao, bệnh lâu năm khác, thuốc đều, và người từng ở nhóm đỏ vì câu 3, 4 hoặc câu phụ (đã hỏi bác sĩ): ra khi xác nhận bác sĩ cho tập, hoặc khi đủ 12 tuần và 24 buổi không lần nào mở 6.1 và không báo triệu chứng. Khi đủ mốc, app hỏi một lần: "Chủ muốn sang bài thường không? Vẫn nên hỏi bác sĩ khi tiện." (chờ người rà chuyên môn xác nhận việc huyết áp cao tự ra sau 12 tuần)
+  - Người sang chế độ nhẹ vì trả lời lại toàn Không lúc đang chỉ đi bộ do câu trả lời đỏ (R16.4, 0.8a RG): chỉ ra khi chủ xác nhận "Tôi đã hỏi bác sĩ, được tập bình thường". Không có lối 12 tuần và 24 buổi, 6.17 không tự hiện cho họ. (người dùng chốt 2026-12-10, soát Đợt 2 L-05)
+  - Đã đủ mốc 12 tuần và 24 buổi mà chọn "Ở lại chế độ nhẹ" (6.17 C): sau đó ra bằng nút "Sang bài thường" ở 5.7 (khung EM), không cần khai đã hỏi bác sĩ. (2026-12-10, soát Đợt 2 L-03)
   - Mang bầu: không ra trong thai kỳ.
-  - Sau sinh: ra khi qua tuần 12, đã khám và 8 buổi gần nhất không báo dấu hiệu sau sinh (R17.14). (lần 5) (chờ người rà chuyên môn xác nhận)
-  - Sau mổ dưới 12 tuần: ra khi qua mốc tuần 12 sau mổ, đã khám, và 8 buổi gần nhất không có triệu chứng. (chờ người rà chuyên môn xác nhận)
+  - Sau sinh: ra khi qua tuần 12, đã khám và 8 buổi gần nhất không báo dấu hiệu sau sinh (R17.14). "Đã khám" là lần xác nhận khám hậu sản (sinh mổ: lời bác sĩ mổ cho tập) lúc vào chế độ nhẹ; không đòi khám thêm sau tuần 12. Khi đủ mốc, 6.17 D hỏi như 6.17 A. (người dùng chốt 2026-12-10, soát Đợt 2 L-02) (lần 5) (chờ người rà chuyên môn xác nhận)
+  - Sau mổ dưới 12 tuần: ra khi qua mốc tuần 12 sau mổ, đã khám, và 8 buổi gần nhất không có triệu chứng. "Đã khám" là lời bác sĩ mổ cho tập lúc vào chế độ nhẹ. (chờ người rà chuyên môn xác nhận)
+  - Dòng sau sinh và dòng mổ dưới 12 tuần đã qua mốc tuần 12: lời bác sĩ ("Tôi đã hỏi bác sĩ, được tập bình thường") cho ra ngay, qua 6.17 B (R17.25), không cần đủ 8 buổi. Điều kiện 8 buổi gần nhất chỉ áp khi chưa có bác sĩ nào cho tập bình thường. Trước mốc tuần 12 vẫn không có lối ra, kể cả bằng bác sĩ (dòng "giữ" dưới). (người dùng chốt 2026-12-10, L-48: tin bác sĩ) (chờ người rà chuyên môn xác nhận)
   - Mổ tim, khớp, cột sống, dây chằng trong 3–12 tháng: chỉ ra khi chủ xác nhận "được tập bình thường" (R17.12). (lần 5) (chờ người rà chuyên môn xác nhận)
   - Người có "giữ" (R17.7), kể cả nhóm vàng (R17.9), không có lối ra trước mốc của lý do giữ, kể cả bằng xác nhận bác sĩ. (lần 5, L-09) (chờ người rà chuyên môn xác nhận)
   - Người có nhiều lý do ở chế độ nhẹ thì ra khi đủ điều kiện ra của mọi lý do; điều kiện chặt hơn thắng, như R17.10. (mới, lần 5) (chờ người rà chuyên môn xác nhận)
@@ -831,7 +835,7 @@ Ngày 2026-12-08 người dùng chốt thêm hai điểm (ghi cả ở `CLAUDE.m
   - Người tự chọn chế độ nhẹ thì tắt lúc nào cũng được.
   
   [người dùng chốt 2026-12-06; mới: phần người tự chọn; lần 5: người có "giữ"]
-- **R17.25** Mọi lần ra khỏi chế độ nhẹ đều qua 2 tuần chuyển tiếp: 8–12 lần mỗi set, tạ giữ nguyên, dừng khi còn 3 lần. [Q22; người dùng chốt 2026-12-06]
+- **R17.25** Mọi lần ra khỏi chế độ nhẹ đều qua 2 tuần chuyển tiếp: 8–12 lần mỗi set, tạ giữ nguyên, dừng khi còn làm nổi 3 lần nữa. Người đang tập bài thường mà xác nhận "được tập bình thường" thì ở lại bài thường, không qua 2 tuần này. [Q22; người dùng chốt 2026-12-06; chữ trên màn: soát Đợt 2]
 
 ### Đau (1.2a, 1.4b)
 
@@ -840,7 +844,7 @@ Ngày 2026-12-08 người dùng chốt thêm hai điểm (ghi cả ở `CLAUDE.m
   - Đầu tấm 1.2a và 1.4b có dòng màu hổ phách: "Đau ngực, chóng mặt, khó thở, tim đập loạn? **Dừng ngay**".
   - Nút "Ngực" ở 1.2a và 1.4b sang thẳng 6.1, không qua bước chọn mức và kiểu đau.
   - Đau nhói, buốt, tê hoặc lan: dừng vùng đó, ở mọi mức.
-  - Đau tăng dần sau mỗi lượt: xử lý ít nhất như mức 5–6, ở mọi mức. Tăng dần ở mức 7–8 hay 9–10 thì theo hàng của mức đó, vì hàng nghiêm hơn thắng. (lần 5, phán 5a) (chờ người rà chuyên môn xác nhận)
+  - Đau tăng dần sau mỗi set: xử lý ít nhất như mức 5–6, ở mọi mức. Tăng dần ở mức 7–8 hay 9–10 thì theo hàng của mức đó, vì hàng nghiêm hơn thắng. (lần 5, phán 5a) (chờ người rà chuyên môn xác nhận)
   
   [Q24, F6; người dùng chốt 2026-12-06; lần 5: "ít nhất"]
 - **R17.27** Trước buổi (1.2a): (chờ người rà chuyên môn xác nhận mọi ngưỡng) [Q24; người dùng chốt thang 2026-12-06]
@@ -914,11 +918,11 @@ Ngày 2026-12-08 người dùng chốt thêm hai điểm (ghi cả ở `CLAUDE.m
     - mọi lối ra khác, kể cả đóng app ở màn này mà không chọn gì, đều kích hoạt R17.35. Đau ngực không bao giờ lặng lẽ tập tiếp.
 - **R17.35** Sau một lần vào 6.1 vì đau ngực, chóng mặt, khó thở quá mức, tim đập loạn hoặc ngất:
   - Lần mở app sau, kể cả khi chủ chọn "Ổn rồi", app vẫn nói "Chủ nên đi khám trước khi tập tạ lại". Màn đó là 6.1 E; mở từ 1.2a (chưa có buổi) thì là khung EA; người mang bầu thì là khung PX (R17.13).
-  - Chủ thành nhóm đỏ, chỉ đi bộ (R17.8, R17.10), tới khi chọn "Bác sĩ cho tập" hoặc "Cho tập bình thường" ở dưới. Người có "giữ" (R17.7) và người mang bầu không bao giờ thấy "Cho tập bình thường" (lần 5) (chờ người rà chuyên môn xác nhận). Hội thấy nhãn "Nghỉ ốm" (R8.17, R17.10).
+  - Chủ chỉ đi bộ nhẹ (R17.10), tới khi chọn "Bác sĩ cho tập" hoặc "Cho tập bình thường" ở dưới. Trong lúc này không có "Học động tác không tạ", kể cả khi chủ cũng có câu trả lời đỏ (R17.8; người dùng chốt 2026-12-15). Chữ chờ: "chờ đi khám". Người có "giữ" (R17.7) và người mang bầu không bao giờ thấy "Cho tập bình thường" (lần 5) (chờ người rà chuyên môn xác nhận). Hội thấy nhãn "Nghỉ ốm" (R8.17, R17.10).
   - "Đã đi khám" ở 6.1 (khung H) có ba lựa chọn: (chốt 2026-12-06, theo đề xuất kế hoạch màn)
     - "Bác sĩ cho tập": vào chế độ nhẹ (R17.8), ra theo dòng thứ hai của R17.23 (cùng nhóm dấu hiệu với câu 3, 4 của 0.8);
     - "Cho tập bình thường": ra ngay, qua 2 tuần chuyển tiếp (R17.25);
-    - "Dặn nghỉ thêm": không qua 6.3. App hiện một tấm xác nhận ngắn (khung S): "Khăn giữ chuỗi cho chủ, không tốn phép." Chủ vẫn ở trạng thái chỉ đi bộ, nên các tuần tới đó tính theo R17.10: không tốn phép, không chọn tuần, không xét lại hạn R6.3, hội thấy "Nghỉ ốm". Tuần vào không còn kịp thì tấm là khung SL: "Từ Thứ Hai, Khăn giữ chuỗi cho chủ, không tốn phép." Sau đó, câu hỏi hằng tuần ở 1.1 là "Bác sĩ cho tập lại chưa?" (khung HS); "Rồi" sang 6.1 H để chọn một trong hai lựa chọn trên. Chủ cũng báo được bất cứ lúc nào bằng nút trong thẻ đi bộ (R17.10). (mới: không tốn phép, để người nghe lời bác sĩ không thiệt hơn người chưa đi khám; lần 4: tấm xác nhận thay cho 6.3; lần 5 (L-20): câu hỏi hằng tuần)
+    - "Dặn nghỉ thêm": không qua 6.3. App hiện một tấm xác nhận ngắn (khung S): "Khăn giữ chuỗi cho chủ, không tốn phép." Chủ vẫn chỉ đi bộ nhẹ, chữ chờ là "nghỉ thêm theo lời bác sĩ" (R17.8), nên các tuần tới đó tính theo R17.10: không tốn phép, không chọn tuần, không xét lại hạn R6.3, hội thấy "Nghỉ ốm". Tuần vào không còn kịp thì tấm là khung SL: "Từ Thứ Hai, Khăn giữ chuỗi cho chủ, không tốn phép." Sau đó, câu hỏi hằng tuần ở 1.1 là "Bác sĩ cho tập lại chưa?" (khung HS); "Rồi" sang 6.1 H để chọn một trong hai lựa chọn trên. Chủ cũng báo được bất cứ lúc nào bằng nút trong thẻ đi bộ (R17.10). (mới: không tốn phép, để người nghe lời bác sĩ không thiệt hơn người chưa đi khám; lần 4: tấm xác nhận thay cho 6.3; lần 5 (L-20): câu hỏi hằng tuần)
   - Người có "giữ" (sau sinh hay mới mổ chưa qua tuần 12) thấy khung HH thay cho H: chỉ hai lựa chọn, "Bác sĩ cho tập" (dòng phụ ghi thẳng: chế độ nhẹ tới ít nhất tuần 12 sau sinh; người mới mổ: tới hết tuần 12 sau mổ) và "Dặn nghỉ thêm". Không có "Cho tập bình thường", vì chủ chưa ra khỏi chế độ nhẹ được trước mốc (R17.23). (lần 5, L-04 vòng 2, M-09) (chờ người rà chuyên môn xác nhận)
   - Người mang bầu không đi qua H: đường của chị là 6.1 PE hoặc PX rồi PH (hai lựa chọn "Bác sĩ (sản) cho tập lại", "Dặn nghỉ thêm"), theo R17.13. (lần 5) (chờ người rà chuyên môn xác nhận)
   
@@ -1264,3 +1268,18 @@ Về mã: L-01…L-21, N-01…N-09, M-01…M-10 và V-xx là mục Fable tìm kh
 11. R17.13 cũ (lần 4, V9): sau "Tôi không còn mang bầu" thì luôn ở chế độ nhẹ. L24: ra đỏ thì chỉ đi bộ.
 12. Chỗ hở "mổ tim, khớp 3–12 tháng đã được cho tập đi qua 0.8a U (lời U viết cho dưới 12 tuần)" mà phần đầu của RULES-WORDING còn ghi: đã đóng trong cùng vòng bằng khung 0.8a UJ (mở lại RJ), chính dòng R17.12 của phần đầu đã trỏ tới UJ. Không ghi ở mục 20.
 13. "Dừng chỗ này" (R2.6, R17.34) đổi thành "Chỉ dừng chỗ đang đau"; "Không, quay lại" (R17.34) đổi thành "Tôi có đau ngực". Các dòng lần 3 và lần 4 ở trên giữ chữ cũ vì là bản ghi lịch sử.
+
+### Lần 6 (2026-12-15): sau khi dựng Đợt 2 (gọn)
+
+Người dùng chốt "Chốt gọn Đợt 2": phần y tế bản đầu không đi sâu hơn. Lần này chỉ ghi các phán đã có; từ đây mô hình sức khoẻ đóng băng, phần chuyên môn để D16. Chi tiết: `blender/out/via/n1203/fix16/RULES-WORDING.md` và `REANSWER-MODEL.md`.
+
+| Mục | Sửa gì | Luật |
+|---|---|---|
+| Phụ lục mục 34 (người dùng chốt 2026-12-15) | Sau 6.1 chỉ đi bộ nhẹ, không có học động tác, cả lúc chờ đi khám lẫn sau "Dặn nghỉ thêm", kể cả khi có câu đỏ. R17.35 bỏ câu "Chủ thành nhóm đỏ" | R17.8, R17.35 |
+| Phụ lục mục 30 (L-58) | Sau "Dặn nghỉ thêm": chữ chờ "nghỉ thêm theo lời bác sĩ", không kèm "Chủ nên đi khám trước khi tập tạ lại" | R17.8, R17.35 |
+| Phụ lục mục 33 (L-61) | Màn xác nhận và màn kết quả nói đúng việc chủ làm sau nút: "Chủ vẫn …" khi không đổi, "Từ giờ chủ …" khi đổi | R17.8 |
+| V-49, P14 | 0.8a W không gọi tên nút xác nhận; "Rồi" của câu hỏi hằng tuần là nút xác nhận của chính lý do đang hỏi, nút không lặp lại; thêm lối của mổ | R17.8, R17.10 |
+| L-48 (người dùng chốt 2026-12-10) | Dòng sau sinh, mổ dưới 12 tuần đã qua mốc: lời bác sĩ cho ra ngay qua 6.17 B, không cần 8 buổi | R17.23 |
+| L-05 | 0.8a RG không phải "như đã xác nhận bác sĩ": người sang chế độ nhẹ theo cách này chỉ ra bằng xác nhận bác sĩ | R16.4 |
+| Điều phối 2026-12-10 | Sinh mổ không hỏi "Đã khám hậu sản chưa?"; "đã khám" của sau mổ là lời bác sĩ mổ cho tập lúc vào | R17.14, R17.23 |
+| Chữ trên màn | "dừng khi còn làm nổi 3 lần nữa"; người đang bài thường xác nhận "được tập bình thường" không qua 2 tuần chuyển tiếp (O-19); thuật ngữ "set" thay "lượt", "hiệp" | R17.25, R17.3, R17.26, Thuật ngữ |
