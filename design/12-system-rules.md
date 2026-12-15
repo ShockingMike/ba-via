@@ -814,7 +814,7 @@ Ngày 2026-12-08 người dùng chốt thêm hai điểm (ghi cả ở `CLAUDE.m
 - **R17.22** Chủ thấy chế độ nhẹ đang chạy:
   - nhãn nhỏ ở 1.1;
   - 1.3 ghi "Chế độ nhẹ: tạ nhẹ hơn, nghỉ lâu hơn, dừng sớm";
-  - câu đích ở 1.4 là "dừng khi còn dư 4 lần".
+  - câu đích ở 1.4 là "dừng khi còn làm nổi 4 lần nữa".
   
   Hội không thấy nhãn chế độ nhẹ. [Q22]
 - **R17.23** Ra khỏi chế độ nhẹ: [Q22; người dùng chốt 2026-12-06]
@@ -947,7 +947,7 @@ Ngày 2026-12-08 người dùng chốt thêm hai điểm (ghi cả ở `CLAUDE.m
     - "Nặng: còn 0–1 lần, hoặc động tác bị xấu đi": set sau xuống một nấc.
   - Mỗi bài lên tối đa 2 nấc trong một buổi, và tập tối đa 2 set.
   - Hai lần dò này không để set nào rơi vào "Nặng".
-- **R17.38** Từ lần tập thứ ba của bài đó, theo `01-programming.md` (8–12 lần, còn 2–3 lần, tăng tạ theo double progression). Mức cuối của lần dò là mốc gốc của bài (R11.1); kỷ lục chỉ tính từ lần tập thứ ba. [Q25, Q19]
+- **R17.38** Từ lần tập thứ ba của bài đó, theo `01-programming.md` (còn 2–3 lần, tăng tạ theo double progression khi mọi set chạm đỉnh khoảng số lần). Khoảng số lần theo `01-programming.md` bảng 2.2: trong giai đoạn học kỹ thuật (R17.41) mọi bài 8–12; sau đó bài chính của Tăng cơ và Giảm mỡ 6–10, của Khoẻ tổng quát 8–12; bài phụ của Tăng cơ 10–20 (bảng 5.2 ghi 12–15, nằm trong khoảng này), của Giảm mỡ và Khoẻ tổng quát 10–15. Sức mạnh (người mới): bài chính 5–8, bài phụ 8–12, như 5.2 và 6.8 D đang hiện; mức 3–6 vẫn khoá theo R17.20. "Bài chính" là ba bài đầu của buổi (ô 3 set); gập hông ở buổi A (2 set, "HINGE nhẹ" theo `01-programming.md` mục 3.4) bản mẫu đang giữ 8–12; chưa màn nào hiện ô này sau 9/11, xếp vào dòng nào sẽ chốt khi gộp dữ liệu mẫu (F16/K1). Chế độ nhẹ theo R17.19 (10–15), 2 tuần chuyển tiếp theo R17.25 (8–12). (2026-12-15, soát Đợt 2: trước đây ghi 8–12 cho mọi bài) Mức cuối của lần dò là mốc gốc của bài (R11.1); kỷ lục chỉ tính từ lần tập thứ ba. [Q25, Q19]
 - **R17.39** Người chọn "Đã tập": [Q25]
   - 0.6 hỏi thêm "Lần gần nhất chủ tập đều là khi nào?". Câu trả lời chọn dòng của bảng R17.44 (tính như số ngày trễ):
     - Nghỉ dưới 8 tuần: lần đầu gặp mỗi bài chính, app hỏi "Gần đây chủ làm bài này mấy kg, mấy lần?". Bắt đầu ở mức chủ khai trừ một nấc; buổi đầu dừng khi còn 3 lần.
